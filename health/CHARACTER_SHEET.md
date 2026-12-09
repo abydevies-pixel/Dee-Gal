@@ -45,13 +45,13 @@ The references guide the art style. The channel's characters have their own acce
 
 | Scenario | Outfit | Used in |
 |---|---|---|
-| Work | a formal work outfit: a fitted navy suit jacket and trousers, a crisp white shirt, a sky-blue tie and polished black shoes | ep01, ep02 |
+| Work | a formal work outfit: a fitted navy suit jacket and trousers, a crisp white shirt, a sky-blue tie and polished black shoes | ep01, ep02, ep03 |
 | Work Relaxed | the formal work outfit with the suit jacket off and the tie loosened: crisp white shirt, sky-blue tie, navy trousers and black shoes | ep01, ep02 |
-| Bed | plain sky-blue pyjamas | ep01, ep02 |
+| Bed | plain sky-blue pyjamas | ep01, ep02, ep03 |
 | Gym | a leaf-green T-shirt, black joggers and white trainers | ep02 |
 | Rain | a sunny-yellow raincoat with the hood up, dark jeans and white trainers | — |
 | Hospital | a pale-blue patient gown and grey slippers | — |
-| Weekend | a coral T-shirt, blue jeans and white trainers | ep02 |
+| Weekend | a coral T-shirt, blue jeans and white trainers | ep02, ep03 |
 
 ### Recurring cast
 
@@ -63,7 +63,29 @@ The references guide the art style. The channel's characters have their own acce
 | **Old friend** | Long box braids tied back, a mustard-yellow denim jacket over a white T-shirt and blue jeans (first used ep02) |
 | **Mum** | Short grey curly hair, round gold-rimmed glasses, a lavender cardigan over a cream blouse (first used ep02) |
 | **Pizza volunteers** (ep01 only) | Lanky man with a thin grey moustache in a sky-blue T-shirt; stocky bald man with a short grey beard in a leaf-green T-shirt |
+| **Manager** | Short neat grey-streaked hair, thin black-rimmed glasses, a charcoal blazer over a lilac shirt (first used ep03) |
+| **Your dog** | A friendly golden-brown cartoon dog with floppy ears, big white eyes and a blue collar (first used ep03) |
 | **Ayurvedic physician** (ep01 only) | Neat white beard, small saffron mark on the forehead, white cotton kurta with a cream shawl |
+
+### Episode 3 history cast (ep03 only)
+
+Same chunky figure as everyone else (deep matte-black skin and face, white oval eyes, thick white eyebrows), dressed for their period.
+
+| Character | Description |
+|---|---|
+| **Greek physician** | Short curly grey beard, white draped chiton with a blue border, leather sandals |
+| **Medieval villager** | Brown wool tunic, rope belt, linen cap |
+| **Villager in old India** | Cream kurta and an orange turban |
+| **Michel de Montaigne** | Neat short dark beard, large white pleated ruff collar, black doublet, small black cap |
+| **Renaissance gentleman** | Burgundy velvet doublet with puffed sleeves, black feathered cap |
+| **Young George Washington** | Reddish-brown hair tied back with a black ribbon, dark-green 18th-century coat with brass buttons, white cravat and breeches |
+| **Victorian lady** | Hair in a neat bun, high-collared plum dress, cameo brooch |
+| **Johannes de Gorter** | White powdered wig, long dark-brown coat with gold buttons, lace cravat |
+| **Robert Provine (1987)** | Short side-parted brown hair, neat moustache, big 1980s glasses, tan corduroy jacket over a pale-blue shirt |
+| **Student volunteer** | Short black afro, red 1980s sweatshirt and jeans |
+| **Paratrooper** | Olive-green jumpsuit, helmet, parachute pack |
+| **Violinist** | Hair in a sleek low bun, long black concert dress |
+| **Sprinter** | Blue running vest with a race number, black shorts, red spikes |
 
 ## Organ characters
 
@@ -72,13 +94,13 @@ The references guide the art style. The channel's characters have their own acce
 | Organ | Natural colour and shape | Accessory | Personality | Voice (see `VOICES.md`) | First used |
 |---|---|---|---|---|---|
 | **Stomach** | Plump J-shape, soft peachy pink with pinker folds, digestive-juice level with bubbles | Small white chef's hat | Busy kitchen manager, cheerfully bossy | Slightly lower and rounder than the narrator; hearty, practical | ep01 (speaks, beat 57) |
-| **Brain** | Soft pinkish grey with clear folds | Slim black headset with mic | Control-room manager, overthinker | Clear, slightly higher and quicker; precise | ep01 |
+| **Brain** | Soft pinkish grey with clear folds | Slim black headset with mic | Control-room manager, overthinker | Clear, slightly higher and quicker; precise | ep01 (first spoken line ep03) |
 | **Pancreas** | Long, slightly lumpy, pale creamy yellow-pink | Round reading glasses, pencil | Careful accountant of blood sugar | Light, polite, measured | ep01 |
 | **Intestines** | Coiled small intestine in salmon pink, framed by a deeper dusty-pink large intestine | Small orange hard hat | Non-stop worker | Quick, chatty, upbeat | ep01 |
 | **Tooth** | A single molar, natural ivory-white enamel, natural coral-pink gum at the base | Tiny blue sailor cap | Proud of its shine, a bit sensitive | Bright, clean, slightly prim | ep02 |
 | **Heart** | Deep red, short blue artery on top | — (calm half-lidded eyes) | Steady and reliable | Deep, steady, calm | ep02 |
 | **Liver** | Wedge shape, reddish brown | Tiny white coffee mug, droopy eyelids | Overworked filter that has seen it all | Low-mid, slow, dry, a little weary | — |
-| **Lungs** | A pair, light pink, spongy texture | One shared long sky-blue scarf | Calm and patient | Soft, airy, unhurried | — |
+| **Lungs** | A pair, light pink, spongy texture | One shared long sky-blue scarf | Calm and patient | Soft, airy, unhurried | ep03 |
 | **Kidneys** | A pair of beans, reddish brown | Small yellow rubber gloves | Neat cleaners | Brisk, tidy, matter-of-fact | — |
 
 ## Prompts to generate your own reference sheets
