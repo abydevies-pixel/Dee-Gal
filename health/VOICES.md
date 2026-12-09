@@ -58,3 +58,4 @@ New organs or characters get a row here before their first line is written.
 | Episode | Voice | Line |
 |---|---|---|
 | ep01 Food Coma | STOMACH | "Hey, food has arrived, we've got work to do." |
+| ep03 Yawning | BRAIN | "Okay, big stretch. Let's wake things up in here." |

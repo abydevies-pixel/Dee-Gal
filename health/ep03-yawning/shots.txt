@@ -1,0 +1,181 @@
+1|meeting|W|tense|{YOU} sitting among colleagues at a long table while {MANAGER} presents at a big screen
+2|meeting|M|dull|{MANAGER} pointing at a crowded bar chart on the screen, a corner label reading "SLIDE 23 OF 60"
+3|meeting|C|uneasy|{YOU} stiffening in the chair, eyes widening slightly
+4|meeting|ECU|uneasy|{YOU}'s throat with small wavy lines rising up from it
+5|meeting|ECU|comic|{YOU}'s face with the jaw clenched and nostrils flared wide
+6|meeting|ECU|comic|one of your big white eyes welling up with a single shiny tear
+7|meeting|C|comic|{YOU} with lips pressed tight, cheeks puffed and eyes darting sideways
+8|meeting|C|comic|{YOU}'s mouth bursting open into a huge yawn
+9|meeting|M|awkward|{MANAGER} frozen mid-sentence, pointer lowered, staring at you as colleagues turn their heads
+10|meeting|C|awkward|{YOU} with both hands half-raised and an innocent face
+11|meeting|C|awkward|{YOU} finishing a yawn with a hand raised a moment too late
+12|meeting|M|awkward|{MANAGER} looking offended, a small cracked-heart icon floating above
+13|meeting|M|curious|the meeting room frozen like a paused frame, a big question mark floating above your head
+14|graphic|M|explanatory|a simple diagram: a lightning bolt running from a small cartoon brain to a wide-open yawning face, labelled "REFLEX"
+15|graphic|C|tender|a soft ultrasound-style image of an unborn baby yawning inside the womb
+16|graphic|M|curious|a yawning face icon with a small gear beside it labelled "AUTOMATIC"
+17|graphic|M|comic|a leaderboard titled "RUDEST THINGS IN PUBLIC" with a yawning face near the top, between a phone ringing in a cinema and a loud burp
+18|livingroom|M|playful|{YOU} on a sofa watching a screen, raising one eyebrow at the viewer
+19|graphic|C|playful|a video progress bar with a little yawning-face icon sitting partway along it
+20|graphic|M|curious|a title card reading "WHAT IS A YAWN?" with a big friendly yawning face
+21|graphic|C|explanatory|a side-view diagram of a cartoon head with the jaw opening wide and a curved arrow at the jaw hinge
+22|body|M|explanatory|{LUNGS} swelling wide as big air arrows pour in, the scarf fluttering
+23|office|ECU|comic|{YOU}'s eyes squeezed tightly shut mid-yawn
+24|body|M|calm|{LUNGS} gently shrinking back with a small puff of air out, looking relaxed
+25|graphic|M|explanatory|a stopwatch stopped at 6 seconds beside a yawning face
+26|graphic|W|playful|a long line-up of cartoon animals stretching off to the edges of the frame
+27|graphic|M|playful|a dog, a cat and a chimpanzee yawning side by side
+28|graphic|M|playful|a parrot, a lizard and a fish yawning side by side
+29|clinic|M|tender|an ultrasound monitor screen showing an unborn baby mid-yawn
+30|graphic|M|explanatory|a pregnancy timeline split into three trimester bands, with a marker at the end of the first band
+31|graphic|M|wonder|a long timeline arrow with an ancient fish yawning at the far left end
+32|graphic|M|wry|the same timeline with a tiny etiquette book sitting at the very far right end
+33|graphic|M|curious|a yawning face with a red "RUDE" stamp hovering above it, surrounded by question marks
+34|graphic|M|intrigue|an old parchment scroll showing a yawning face, with the word "RUDE" crossed out
+35|graphic|W|intrigue|a calendar spinning backwards, its pages flying, landing on "500 BC"
+36|greece|W|wonder|a sunny courtyard with marble columns and olive trees
+37|greece|M|explanatory|{GREEK} writing on a papyrus scroll with a reed pen
+38|greece|M|explanatory|{GREEK} pointing at a yawning patient on a couch, with small red heat waves rising from the patient
+39|graphic|M|explanatory|an old-fashioned parchment diagram of a human figure with swirling air puffs gathering in the belly
+40|graphic|M|comic|the swirling air rushing upward through the figure and popping its mouth wide open
+41|greece|C|explanatory|a papyrus scroll with a little sketch of a yawning face and the word "SYMPTOM" beside it
+42|folk|M|eerie|{VILLAGER} yawning by a lantern in the village square
+43|folk|C|eerie|a glowing, see-through little wisp shaped like the villager slipping out of the yawning mouth
+44|folk|M|eerie|small shadowy spirit shapes peeking around a cottage corner toward the villager's open mouth
+45|graphic|M|comic|a cartoon open mouth drawn as a doorway with a welcome mat, small spooky spirits queuing to get in
+46|india|W|eerie|a village courtyard at dusk with a small smoky spirit drifting between the houses
+47|india|M|comic|{VILLAGER_IN} quickly covering a yawn with a hand as the smoky spirit swoops toward the mouth
+48|graphic|M|respectful|an open book resting on a carved wooden stand with geometric patterns, in soft light
+49|graphic|M|serious|a yawning-face icon with a small dark swirl of smoke beside it
+50|graphic|M|calm|a simple person icon gently pressing a hand over the mouth, with small calm arrows
+51|plague|W|grim|a medieval town street, a plague doctor in a beaked mask in the distance
+52|plague|M|grim|{VILLAGER} yawning as small greenish germ clouds drift toward the open mouth
+53|plague|C|solemn|{VILLAGER} tracing a small cross with two fingers over the mouth mid-yawn
+54|study16|M|wry|{MONTAIGNE} at a writing desk with a quill, one eyebrow raised
+55|study16|C|comic|{MONTAIGNE} sheepishly making a tiny cross over his mouth mid-yawn
+56|graphic|M|intrigue|three small panels: a Greek patient, an Indian villager and a medieval villager, linked by a dotted line
+57|graphic|M|explanatory|a row of figures from different centuries, each with a hand over the mouth
+58|graphic|M|explanatory|a hand over a mouth drawn as a shield, with spirits and germs bouncing off it
+59|graphic|M|curious|a balance scale with a glowing soul icon on one side
+60|graphic|M|curious|the scale tipping toward a small group of offended faces
+61|venice|W|wonder|the canals of Renaissance Venice with gondolas and grand buildings
+62|venice|M|lively|a wooden printing press stamping pages as stacks of fresh books pile up
+63|venice|M|lively|a busy bookstall where one stack of books glows, people reaching for it
+64|venice|C|wry|a leather book cover with an elegant bow and a teacup on the front
+65|venice|M|explanatory|a leather book with "GALATEO" and "1558" stamped on the cover
+66|venice|C|comic|an open page with a numbered list of rules, one line with a yawning-face icon circled in red
+67|venice|M|comic|{NOBLE} yawning at a dinner table while the host frowns
+68|venice|C|comic|a thought bubble above the yawning {NOBLE} showing him napping in a gondola
+69|graphic|M|explanatory|an old English book marked "1576" lying open beside a Latin dictionary
+70|graphic|M|explanatory|the Latin word "OSCITATIO" with arrows pointing to "LAZY" and "CARELESS"
+71|graphic|M|wry|a small cartoon demon icon crossed out with a red line
+72|graphic|C|wry|a yawning face stamped with a red "BAD CHARACTER" stamp
+73|virginia|W|curious|a colonial Virginia room with a desk by the window
+74|virginia|M|focused|{WASHINGTON} at a desk copying rules into a notebook titled "110 RULES"
+75|virginia|C|proud|{WASHINGTON} looking up from the notebook with a small proud smile
+76|virginia|C|explanatory|a notebook page in neat handwriting headed "RULE 5"
+77|virginia|M|explanatory|{WASHINGTON} turning away to yawn quietly into a corner
+78|virginia|M|comic|{WASHINGTON} pressing his lips shut with a finger mid-yawn
+79|virginia|M|explanatory|{WASHINGTON} holding a white handkerchief in front of his face, turned aside
+80|parlour|W|formal|a Victorian parlour with stacks of etiquette books on a side table
+81|parlour|M|comic|{VICTORIAN} glaring over a teacup at a yawning guest
+82|graphic|M|wry|a yawning icon glued firmly to a label reading "RUDE"
+83|office|M|awkward|{YOU} yawning while {COWORKER} is talking
+84|office|C|awkward|{COWORKER} with eyebrows raised and a speech bubble forming
+85|office|C|comic|a big speech bubble reading "YOU'RE BORING ME" filling the frame
+86|office|M|curious|{YOU} shrugging under a big question mark
+87|study18|M|explanatory|{GORTER} writing at a desk, a page with "1755" pinned to the wall
+88|graphic|M|explanatory|a diagram of red blood cells carrying blue oxygen bubbles up toward a brain
+89|graphic|M|wry|a stack of textbooks from different centuries, each spine reading "YAWN = OXYGEN"
+90|lab87|W|curious|{PROVINE} in a 1980s laboratory full of equipment
+91|lab87|M|determined|{PROVINE} rolling up his sleeves beside tall gas cylinders
+92|lab87|M|explanatory|{STUDENT} wearing a breathing mask connected to a cylinder labelled "CO2"
+93|lab87|M|explanatory|{STUDENT} wearing a breathing mask connected to a cylinder labelled "O2"
+94|graphic|M|explanatory|a prediction board titled "IF THE THEORY IS RIGHT"
+95|graphic|M|explanatory|a "CO2" icon with a green arrow up toward "MORE YAWNS"
+96|graphic|M|explanatory|an "O2" icon with a green arrow down toward "FEWER YAWNS"
+97|graphic|C|surprise|both prediction arrows crossed out with a big red X
+98|lab87|M|comic|{STUDENT} pedalling hard on an exercise bike, sweating, a breathing gauge reading "x2"
+99|lab87|C|deadpan|{PROVINE} looking at a clipboard tally chart with a completely flat line
+100|graphic|M|explanatory|two separate control panels side by side
+101|graphic|M|explanatory|two separate switchboards labelled "BREATHING" and "YAWNING", each with its own wires
+102|brainhq|M|curious|{BRAIN} scratching its head under a big question mark
+103|brainhq|M|curious|{BRAIN} perking up with a small light bulb glowing above it
+104|brainhq|M|curious|{BRAIN} with a small thermometer, a little desk fan blowing at it
+105|graphic|M|explanatory|a side-view head diagram with the jaw stretching wide
+106|graphic|M|explanatory|the same head diagram with red arrows of blood flowing upward into the head
+107|graphic|M|explanatory|cool blue air arrows flowing in through the open mouth
+108|graphic|M|explanatory|a small thermometer comparing cool blue incoming air with a warm red body, the brain cooling slightly
+109|desert|W|explanatory|a split frame of an Arizona street: blazing summer heat on the left, cool winter on the right
+110|graphic|M|explanatory|a bar chart with a tall winter bar near half, small yawning icons on it
+111|graphic|M|explanatory|a short summer bar under a melting sun beside the winter bar
+112|vienna|W|explanatory|a pleasant Vienna street in mild summer sunshine
+113|graphic|M|explanatory|a Vienna bar chart with the summer bar taller than the winter bar
+114|graphic|M|explanatory|a tall thermometer with a green band in the middle
+115|graphic|M|explanatory|the same thermometer with a red top and a blue bottom, each with a crossed-out yawn icon
+116|graphic|C|explanatory|a window frame drawn around the thermometer's green band, labelled "THERMAL WINDOW"
+117|graphic|M|intrigue|a red curtain pulling open on a stage
+118|graphic|W|explanatory|a line-up of a mouse, a cat, a dog, a chimpanzee, a human and an elephant, all yawning
+119|graphic|M|explanatory|a chart of yawn length against brain size, with dots climbing up a line
+120|brainhq|C|wonder|{BRAIN} glowing with tiny sparkling networks of neurons
+121|graphic|M|explanatory|a crowd of over a hundred tiny animal and bird icons
+122|graphic|M|explanatory|the same chart with bird icons joining the climbing line
+123|graphic|M|comic|a mouse with a tiny stopwatch beside a human with a long stopwatch
+124|lab|M|thoughtful|{RESEARCHER} pointing at a whiteboard reading "COOLING?" while a colleague shrugs
+125|graphic|C|intrigue|a magnifying glass over a single footprint
+126|graphic|M|curious|a sleepy face and a bored face side by side, with a plus sign and a question mark
+127|plane|M|tense|{PARA} sitting in the plane, yawning
+128|stage|M|tense|{VIOLINIST} yawning in the wings, holding the violin
+129|stadium|M|tense|{ATHLETE} yawning on the starting line
+130|plane|C|comic|{PARA} at the open door with wind blasting and wide eyes, mid-yawn
+131|brainhq|M|energetic|{BRAIN} pulling a big gear lever from "LOW" to "HIGH"
+132|brainhq|M|energetic|the ALERTNESS gauge needle swinging up
+133|brainhq|C|playful|{BRAIN} stretching its arms high like it's waking up
+134|brainhq|C|playful|{BRAIN} speaking into its headset microphone and flicking a row of light switches on
+135|meeting|M|warm|{YOU} yawning in the meeting again, the word "INSULT" crossed out above
+136|meeting|C|warm|{YOU} listening with a small inset of {BRAIN} inside your head leaning forward intently
+137|livingroom|M|playful|{YOU} on the sofa pointing at the viewer
+138|livingroom|C|playful|{YOU} squinting suspiciously at the viewer
+139|livingroom|M|playful|{YOU} caught mid-yawn while watching a screen
+140|graphic|M|explanatory|a chain of faces passing a yawn along like a ripple
+141|graphic|M|explanatory|an eye icon and an ear icon, each connected to a yawning face
+142|graphic|M|explanatory|a book icon and a thought bubble, each connected to a yawning face
+143|lab87|M|comic|{STUDENT} reading a page titled "YAWNING" and yawning widely
+144|graphic|M|explanatory|a bar chart: a tall bar "READ ABOUT YAWNING" and a short bar "OTHER TOPIC"
+145|office|M|wry|{COWORKER} yawning while {YOU} sits beside her completely unaffected
+146|graphic|M|explanatory|a crowd of ten person icons with about half of them highlighted and yawning, labelled "40-60%"
+147|graphic|M|warm|three circles of people: close family, friends and strangers
+148|cafe|W|playful|{RESEARCHER} peeking over a newspaper with a notepad in a busy café
+149|graphic|M|explanatory|three small panels showing an office, a restaurant and a waiting room, with a calendar reading "12 MONTHS"
+150|graphic|M|warm|rings around a central face, with thick yawn arrows to the inner family ring and medium arrows to the friends ring
+151|graphic|M|explanatory|the outer rings with thin, then barely visible yawn arrows reaching the strangers
+152|graphic|M|warm|two hearts linked by a glowing line
+153|graphic|M|thoughtful|a pair of eyes focusing sharply on a friend's face in a blurry crowd
+154|livingroom|M|curious|{DOG} watching {YOU} closely from the rug
+155|lab|M|curious|several dogs sitting in a row, watching {RESEARCHER} closely
+156|lab|M|comic|{RESEARCHER} yawning in front of a dog that yawns right back
+157|graphic|M|explanatory|a bar chart where later bars are shorter, with a small question mark
+158|livingroom|C|warm|{YOU} and {DOG} yawning together on the sofa
+159|livingroom|C|warm|{YOU} hugging {DOG}, a small heart floating between them
+160|meeting|C|comic|{YOU} with cheeks bulging, fighting to hold in a yawn
+161|meeting|C|comic|{YOU} with a twisted face and flared nostrils while {COWORKER} stares, puzzled
+162|meeting|M|calm|{YOU} letting a relaxed yawn out naturally
+163|graphic|M|cheerful|{WASHINGTON} giving a thumbs-up beside {YOU}
+164|meeting|M|calm|{YOU} turning the head slightly away from the table
+165|meeting|C|calm|{YOU} covering the mouth with one hand mid-yawn
+166|meeting|C|comic|{YOU} mid-yawn trying to speak, a speech bubble full of jumbled letters and a red cross
+167|meeting|M|sheepish|{YOU} smiling sheepishly with a speech bubble reading "SORRY, LONG NIGHT"
+168|meeting|M|relieved|{MANAGER} smiling, nodding and carrying on with the presentation
+169|graphic|M|concerned|a weekly calendar with a yawning icon on every single day
+170|body|M|concerned|the body outline with a small alert icon glowing above the head
+171|bedroom|M|tired|{YOU} tossing in bed, the bedside clock reading 3:12
+172|clinic|M|concerned|{YOU} slumped in a waiting-room chair looking tired
+173|clinic|M|reassuring|{DOCTOR} listening kindly to you across a desk
+174|graphic|W|reflective|a long timeline running from ancient Greece to a modern office
+175|graphic|M|reflective|the left half of the timeline: spirits and germs, with a hand over a mouth
+176|graphic|M|reflective|the right half of the timeline: an etiquette book, a teacup and a notebook titled "110 RULES"
+177|office|M|warm|{COWORKER} yawning while {YOU} talks
+178|office|C|warm|{YOU} smiling kindly
+179|office|C|warm|{COWORKER} leaning forward attentively, with a small inset of a busy, focused brain
+180|livingroom|C|playful|{YOU} leaning toward the camera with a curious grin
+181|graphic|M|playful|a tally counter with a yawning-face icon beside a comment bubble

@@ -1,0 +1,1812 @@
+[
+ {
+  "beat": 1,
+  "start": 0.0,
+  "dur": 1.667,
+  "text": "You're in a meeting.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_001.png"
+ },
+ {
+  "beat": 2,
+  "start": 1.667,
+  "dur": 2.917,
+  "text": "Your manager is halfway through slide twenty-three.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "meeting",
+  "image": "images/beat_002.png"
+ },
+ {
+  "beat": 3,
+  "start": 4.584,
+  "dur": 2.083,
+  "text": "And then you feel it.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_003.png"
+ },
+ {
+  "beat": 4,
+  "start": 6.667,
+  "dur": 3.333,
+  "text": "It starts at the back of your throat.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "meeting",
+  "image": "images/beat_004.png"
+ },
+ {
+  "beat": 5,
+  "start": 10.0,
+  "dur": 2.5,
+  "text": "Your jaw tightens. Your nostrils flare.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_005.png"
+ },
+ {
+  "beat": 6,
+  "start": 12.5,
+  "dur": 2.083,
+  "text": "Your eyes start to water.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_006.png"
+ },
+ {
+  "beat": 7,
+  "start": 14.583,
+  "dur": 3.75,
+  "text": "You clamp your mouth shut and pray nobody notices.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "meeting",
+  "image": "images/beat_007.png"
+ },
+ {
+  "beat": 8,
+  "start": 18.333,
+  "dur": 1.2,
+  "text": "Too late.",
+  "voice": "NARRATOR",
+  "motion": "shake",
+  "scene": "meeting",
+  "image": "images/beat_008.png"
+ },
+ {
+  "beat": 9,
+  "start": 19.533,
+  "dur": 3.75,
+  "text": "Your manager stops talking and looks right at you.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "meeting",
+  "image": "images/beat_009.png"
+ },
+ {
+  "beat": 10,
+  "start": 23.283,
+  "dur": 2.083,
+  "text": "You didn't say a word.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_010.png"
+ },
+ {
+  "beat": 11,
+  "start": 25.366,
+  "dur": 1.25,
+  "text": "You just yawned.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_011.png"
+ },
+ {
+  "beat": 12,
+  "start": 26.616,
+  "dur": 2.917,
+  "text": "And somehow, that feels like an insult.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "meeting",
+  "image": "images/beat_012.png"
+ },
+ {
+  "beat": 13,
+  "start": 29.533,
+  "dur": 1.667,
+  "text": "But is it really?",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_013.png"
+ },
+ {
+  "beat": 14,
+  "start": 31.2,
+  "dur": 1.667,
+  "text": "Yawning is a reflex.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_014.png"
+ },
+ {
+  "beat": 15,
+  "start": 32.867,
+  "dur": 3.75,
+  "text": "You were doing it before you were even born.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_015.png"
+ },
+ {
+  "beat": 16,
+  "start": 36.617,
+  "dur": 3.333,
+  "text": "So how did something your body does automatically",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_016.png"
+ },
+ {
+  "beat": 17,
+  "start": 39.95,
+  "dur": 4.583,
+  "text": "become one of the rudest things you can do in public?",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_017.png"
+ },
+ {
+  "beat": 18,
+  "start": 44.533,
+  "dur": 4.167,
+  "text": "And by the way, you'll probably yawn at least once",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "livingroom",
+  "image": "images/beat_018.png"
+ },
+ {
+  "beat": 19,
+  "start": 48.7,
+  "dur": 2.083,
+  "text": "before this video is over.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_019.png"
+ },
+ {
+  "beat": 20,
+  "start": 50.783,
+  "dur": 2.917,
+  "text": "A yawn isn't just opening your mouth.",
+  "voice": "NARRATOR",
+  "motion": "fade",
+  "scene": "graphic",
+  "image": "images/beat_020.png"
+ },
+ {
+  "beat": 21,
+  "start": 53.7,
+  "dur": 1.667,
+  "text": "Your jaw stretches wide.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_021.png"
+ },
+ {
+  "beat": 22,
+  "start": 55.367,
+  "dur": 2.917,
+  "text": "You take a long, deep breath in.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "body",
+  "image": "images/beat_022.png"
+ },
+ {
+  "beat": 23,
+  "start": 58.284,
+  "dur": 1.667,
+  "text": "Your eyes squeeze shut.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "office",
+  "image": "images/beat_023.png"
+ },
+ {
+  "beat": 24,
+  "start": 59.951,
+  "dur": 3.75,
+  "text": "Then there's a short breath out, and it's over.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "body",
+  "image": "images/beat_024.png"
+ },
+ {
+  "beat": 25,
+  "start": 63.701,
+  "dur": 3.75,
+  "text": "In humans, the whole thing lasts around six seconds.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_025.png"
+ },
+ {
+  "beat": 26,
+  "start": 67.451,
+  "dur": 3.333,
+  "text": "And you're not the only one doing it.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_026.png"
+ },
+ {
+  "beat": 27,
+  "start": 70.784,
+  "dur": 2.5,
+  "text": "Dogs yawn. Cats yawn. Chimpanzees yawn.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_027.png"
+ },
+ {
+  "beat": 28,
+  "start": 73.284,
+  "dur": 2.917,
+  "text": "Birds, reptiles and even some fish yawn.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_028.png"
+ },
+ {
+  "beat": 29,
+  "start": 76.201,
+  "dur": 4.167,
+  "text": "In fact, ultrasound scans show babies yawning in the womb",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "clinic",
+  "image": "images/beat_029.png"
+ },
+ {
+  "beat": 30,
+  "start": 80.368,
+  "dur": 3.333,
+  "text": "from around the end of the first trimester.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_030.png"
+ },
+ {
+  "beat": 31,
+  "start": 83.701,
+  "dur": 1.667,
+  "text": "So yawning is ancient.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_031.png"
+ },
+ {
+  "beat": 32,
+  "start": 85.368,
+  "dur": 1.667,
+  "text": "Much older than manners.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_032.png"
+ },
+ {
+  "beat": 33,
+  "start": 87.035,
+  "dur": 5.417,
+  "text": "If it's that natural, why did anyone start treating it as a problem?",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_033.png"
+ },
+ {
+  "beat": 34,
+  "start": 92.452,
+  "dur": 4.167,
+  "text": "For most of history, a yawn wasn't seen as rude.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_034.png"
+ },
+ {
+  "beat": 35,
+  "start": 96.619,
+  "dur": 4.167,
+  "text": "Let's go back about two and a half thousand years.",
+  "voice": "NARRATOR",
+  "motion": "fade",
+  "scene": "graphic",
+  "image": "images/beat_035.png"
+ },
+ {
+  "beat": 36,
+  "start": 100.786,
+  "dur": 1.25,
+  "text": "To ancient Greece.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "greece",
+  "image": "images/beat_036.png"
+ },
+ {
+  "beat": 37,
+  "start": 102.036,
+  "dur": 2.083,
+  "text": "Writers in the Hippocratic tradition",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "greece",
+  "image": "images/beat_037.png"
+ },
+ {
+  "beat": 38,
+  "start": 104.119,
+  "dur": 3.333,
+  "text": "believed yawning was a warning sign of fever.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "greece",
+  "image": "images/beat_038.png"
+ },
+ {
+  "beat": 39,
+  "start": 107.452,
+  "dur": 4.167,
+  "text": "Their idea was that air built up inside the body,",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_039.png"
+ },
+ {
+  "beat": 40,
+  "start": 111.619,
+  "dur": 5.0,
+  "text": "and when it rose all at once, it forced the mouth open.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_040.png"
+ },
+ {
+  "beat": 41,
+  "start": 116.619,
+  "dur": 2.5,
+  "text": "So a yawn was a symptom.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "greece",
+  "image": "images/beat_041.png"
+ },
+ {
+  "beat": 42,
+  "start": 119.119,
+  "dur": 3.75,
+  "text": "According to some accounts, a yawn was the moment",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "folk",
+  "image": "images/beat_042.png"
+ },
+ {
+  "beat": 43,
+  "start": 122.869,
+  "dur": 3.333,
+  "text": "your soul might slip out of your body.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "folk",
+  "image": "images/beat_043.png"
+ },
+ {
+  "beat": 44,
+  "start": 126.202,
+  "dur": 4.583,
+  "text": "And if something could get out, something else could get in.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "folk",
+  "image": "images/beat_044.png"
+ },
+ {
+  "beat": 45,
+  "start": 130.785,
+  "dur": 5.0,
+  "text": "Many cultures believed a yawn was an open door for evil spirits.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_045.png"
+ },
+ {
+  "beat": 46,
+  "start": 135.785,
+  "dur": 3.75,
+  "text": "In parts of India, spirits called bhuts were said",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "india",
+  "image": "images/beat_046.png"
+ },
+ {
+  "beat": 47,
+  "start": 139.535,
+  "dur": 3.333,
+  "text": "to prefer entering the body through the mouth.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "india",
+  "image": "images/beat_047.png"
+ },
+ {
+  "beat": 48,
+  "start": 142.868,
+  "dur": 3.333,
+  "text": "And in Islamic tradition, a well-known hadith says",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_048.png"
+ },
+ {
+  "beat": 49,
+  "start": 146.201,
+  "dur": 2.083,
+  "text": "that yawning comes from Satan,",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_049.png"
+ },
+ {
+  "beat": 50,
+  "start": 148.284,
+  "dur": 5.0,
+  "text": "and that a person should try their best to hold it back.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_050.png"
+ },
+ {
+  "beat": 51,
+  "start": 153.284,
+  "dur": 2.917,
+  "text": "In Christian Europe, during outbreaks of plague,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "plague",
+  "image": "images/beat_051.png"
+ },
+ {
+  "beat": 52,
+  "start": 156.201,
+  "dur": 3.333,
+  "text": "some believed a yawn could invite disease in.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "plague",
+  "image": "images/beat_052.png"
+ },
+ {
+  "beat": 53,
+  "start": 159.534,
+  "dur": 4.583,
+  "text": "So people made the sign of the cross over their mouths.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "plague",
+  "image": "images/beat_053.png"
+ },
+ {
+  "beat": 54,
+  "start": 164.117,
+  "dur": 3.75,
+  "text": "Even the famously skeptical French writer Michel de Montaigne",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "study16",
+  "image": "images/beat_054.png"
+ },
+ {
+  "beat": 55,
+  "start": 167.867,
+  "dur": 1.667,
+  "text": "admitted he did it.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "study16",
+  "image": "images/beat_055.png"
+ },
+ {
+  "beat": 56,
+  "start": 169.534,
+  "dur": 2.083,
+  "text": "Do you see the pattern?",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_056.png"
+ },
+ {
+  "beat": 57,
+  "start": 171.617,
+  "dur": 2.917,
+  "text": "People covered their mouths when they yawned.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_057.png"
+ },
+ {
+  "beat": 58,
+  "start": 174.534,
+  "dur": 3.333,
+  "text": "Not to be polite but to protect themselves.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_058.png"
+ },
+ {
+  "beat": 59,
+  "start": 177.867,
+  "dur": 4.583,
+  "text": "So when did covering your mouth stop being about your soul,",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_059.png"
+ },
+ {
+  "beat": 60,
+  "start": 182.45,
+  "dur": 2.917,
+  "text": "and start being about other people's feelings?",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_060.png"
+ },
+ {
+  "beat": 61,
+  "start": 185.367,
+  "dur": 2.083,
+  "text": "Fast forward to Renaissance Europe.",
+  "voice": "NARRATOR",
+  "motion": "fade",
+  "scene": "venice",
+  "image": "images/beat_061.png"
+ },
+ {
+  "beat": 62,
+  "start": 187.45,
+  "dur": 2.083,
+  "text": "Printed books are spreading fast,",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "venice",
+  "image": "images/beat_062.png"
+ },
+ {
+  "beat": 63,
+  "start": 189.533,
+  "dur": 2.5,
+  "text": "and one kind becomes surprisingly popular.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "venice",
+  "image": "images/beat_063.png"
+ },
+ {
+  "beat": 64,
+  "start": 192.033,
+  "dur": 1.25,
+  "text": "Books about manners.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "venice",
+  "image": "images/beat_064.png"
+ },
+ {
+  "beat": 65,
+  "start": 193.283,
+  "dur": 4.583,
+  "text": "In 1558, an Italian book called Galateo was published in Venice.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "venice",
+  "image": "images/beat_065.png"
+ },
+ {
+  "beat": 66,
+  "start": 197.866,
+  "dur": 2.083,
+  "text": "And yawning made the list.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "venice",
+  "image": "images/beat_066.png"
+ },
+ {
+  "beat": 67,
+  "start": 199.949,
+  "dur": 2.917,
+  "text": "The book warned that a yawning person",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "venice",
+  "image": "images/beat_067.png"
+ },
+ {
+  "beat": 68,
+  "start": 202.866,
+  "dur": 2.917,
+  "text": "looks like they'd rather be somewhere else.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "venice",
+  "image": "images/beat_068.png"
+ },
+ {
+  "beat": 69,
+  "start": 205.783,
+  "dur": 3.75,
+  "text": "An English translation from 1576 noted that in Latin,",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_069.png"
+ },
+ {
+  "beat": 70,
+  "start": 209.533,
+  "dur": 4.583,
+  "text": "the word for yawning was linked to being lazy and careless.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_070.png"
+ },
+ {
+  "beat": 71,
+  "start": 214.116,
+  "dur": 3.333,
+  "text": "So now a yawn wasn't a demon problem.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_071.png"
+ },
+ {
+  "beat": 72,
+  "start": 217.449,
+  "dur": 2.083,
+  "text": "It was a character problem.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_072.png"
+ },
+ {
+  "beat": 73,
+  "start": 219.532,
+  "dur": 4.167,
+  "text": "Then, in the 1740s, a teenage boy in colonial Virginia",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "virginia",
+  "image": "images/beat_073.png"
+ },
+ {
+  "beat": 74,
+  "start": 223.699,
+  "dur": 4.167,
+  "text": "sat down and copied out 110 rules of good behaviour.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "virginia",
+  "image": "images/beat_074.png"
+ },
+ {
+  "beat": 75,
+  "start": 227.866,
+  "dur": 2.083,
+  "text": "His name was George Washington.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "virginia",
+  "image": "images/beat_075.png"
+ },
+ {
+  "beat": 76,
+  "start": 229.949,
+  "dur": 1.667,
+  "text": "Rule number five said,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "virginia",
+  "image": "images/beat_076.png"
+ },
+ {
+  "beat": 77,
+  "start": 231.616,
+  "dur": 5.417,
+  "text": "\"If you cough, sneeze, sigh, or yawn, do it not loud but privately,",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "virginia",
+  "image": "images/beat_077.png"
+ },
+ {
+  "beat": 78,
+  "start": 237.033,
+  "dur": 2.5,
+  "text": "and speak not in your yawning,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "virginia",
+  "image": "images/beat_078.png"
+ },
+ {
+  "beat": 79,
+  "start": 239.533,
+  "dur": 5.0,
+  "text": "but put your handkerchief or hand before your face and turn aside.\"",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "virginia",
+  "image": "images/beat_079.png"
+ },
+ {
+  "beat": 80,
+  "start": 244.533,
+  "dur": 4.167,
+  "text": "By the 1800s, etiquette guides had turned yawning in company",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "parlour",
+  "image": "images/beat_080.png"
+ },
+ {
+  "beat": 81,
+  "start": 248.7,
+  "dur": 2.917,
+  "text": "into a clear sign of bad manners.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "parlour",
+  "image": "images/beat_081.png"
+ },
+ {
+  "beat": 82,
+  "start": 251.617,
+  "dur": 1.667,
+  "text": "And that idea stuck.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_082.png"
+ },
+ {
+  "beat": 83,
+  "start": 253.284,
+  "dur": 2.917,
+  "text": "Today, if you yawn while someone's talking,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "office",
+  "image": "images/beat_083.png"
+ },
+ {
+  "beat": 84,
+  "start": 256.201,
+  "dur": 2.083,
+  "text": "most people hear one message.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "office",
+  "image": "images/beat_084.png"
+ },
+ {
+  "beat": 85,
+  "start": 258.284,
+  "dur": 1.25,
+  "text": "\"You're boring me.\"",
+  "voice": "NARRATOR",
+  "motion": "shake",
+  "scene": "office",
+  "image": "images/beat_085.png"
+ },
+ {
+  "beat": 86,
+  "start": 259.534,
+  "dur": 3.333,
+  "text": "But is that actually what a yawn means?",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "office",
+  "image": "images/beat_086.png"
+ },
+ {
+  "beat": 87,
+  "start": 262.867,
+  "dur": 4.167,
+  "text": "In 1755, Dutch physician Johannes de Gorter suggested that yawning",
+  "voice": "NARRATOR",
+  "motion": "fade",
+  "scene": "study18",
+  "image": "images/beat_087.png"
+ },
+ {
+  "beat": 88,
+  "start": 267.034,
+  "dur": 4.583,
+  "text": "speeds up blood flow to bring more oxygen to the brain.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_088.png"
+ },
+ {
+  "beat": 89,
+  "start": 271.617,
+  "dur": 4.167,
+  "text": "For more than two hundred years, hardly anyone questioned it.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_089.png"
+ },
+ {
+  "beat": 90,
+  "start": 275.784,
+  "dur": 3.333,
+  "text": "In 1987, psychologist Robert Provine and his colleagues",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "lab87",
+  "image": "images/beat_090.png"
+ },
+ {
+  "beat": 91,
+  "start": 279.117,
+  "dur": 2.917,
+  "text": "decided to put it to the test.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "lab87",
+  "image": "images/beat_091.png"
+ },
+ {
+  "beat": 92,
+  "start": 282.034,
+  "dur": 3.75,
+  "text": "They had volunteers breathe air with extra carbon dioxide,",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "lab87",
+  "image": "images/beat_092.png"
+ },
+ {
+  "beat": 93,
+  "start": 285.784,
+  "dur": 1.667,
+  "text": "and then pure oxygen.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "lab87",
+  "image": "images/beat_093.png"
+ },
+ {
+  "beat": 94,
+  "start": 287.451,
+  "dur": 2.5,
+  "text": "If the oxygen theory was right,",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_094.png"
+ },
+ {
+  "beat": 95,
+  "start": 289.951,
+  "dur": 3.75,
+  "text": "extra carbon dioxide should have made people yawn more,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_095.png"
+ },
+ {
+  "beat": 96,
+  "start": 293.701,
+  "dur": 1.667,
+  "text": "and pure oxygen less.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_096.png"
+ },
+ {
+  "beat": 97,
+  "start": 295.368,
+  "dur": 1.2,
+  "text": "Neither happened.",
+  "voice": "NARRATOR",
+  "motion": "shake",
+  "scene": "graphic",
+  "image": "images/beat_097.png"
+ },
+ {
+  "beat": 98,
+  "start": 296.568,
+  "dur": 5.0,
+  "text": "They even had people exercise hard enough to double their breathing rate.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "lab87",
+  "image": "images/beat_098.png"
+ },
+ {
+  "beat": 99,
+  "start": 301.568,
+  "dur": 2.083,
+  "text": "Still no change in yawning.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "lab87",
+  "image": "images/beat_099.png"
+ },
+ {
+  "beat": 100,
+  "start": 303.651,
+  "dur": 2.917,
+  "text": "The researchers concluded that yawning and breathing",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_100.png"
+ },
+ {
+  "beat": 101,
+  "start": 306.568,
+  "dur": 2.083,
+  "text": "are controlled by different systems.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_101.png"
+ },
+ {
+  "beat": 102,
+  "start": 308.651,
+  "dur": 2.083,
+  "text": "So what is it doing?",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "brainhq",
+  "image": "images/beat_102.png"
+ },
+ {
+  "beat": 103,
+  "start": 310.734,
+  "dur": 2.5,
+  "text": "One of the most interesting ideas",
+  "voice": "NARRATOR",
+  "motion": "fade",
+  "scene": "brainhq",
+  "image": "images/beat_103.png"
+ },
+ {
+  "beat": 104,
+  "start": 313.234,
+  "dur": 3.333,
+  "text": "is that yawning may help cool your brain.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "brainhq",
+  "image": "images/beat_104.png"
+ },
+ {
+  "beat": 105,
+  "start": 316.567,
+  "dur": 3.75,
+  "text": "When you yawn, that big stretch of the jaw",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_105.png"
+ },
+ {
+  "beat": 106,
+  "start": 320.317,
+  "dur": 2.5,
+  "text": "increases blood flow to your head,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_106.png"
+ },
+ {
+  "beat": 107,
+  "start": 322.817,
+  "dur": 2.917,
+  "text": "and the deep breath brings in air",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_107.png"
+ },
+ {
+  "beat": 108,
+  "start": 325.734,
+  "dur": 2.917,
+  "text": "that is usually cooler than your body.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_108.png"
+ },
+ {
+  "beat": 109,
+  "start": 328.651,
+  "dur": 4.583,
+  "text": "In 2011, researchers in Arizona watched people in summer and winter.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "desert",
+  "image": "images/beat_109.png"
+ },
+ {
+  "beat": 110,
+  "start": 333.234,
+  "dur": 2.917,
+  "text": "Nearly half of them yawned in winter,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_110.png"
+ },
+ {
+  "beat": 111,
+  "start": 336.151,
+  "dur": 4.167,
+  "text": "compared with less than a quarter in the hot summer.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_111.png"
+ },
+ {
+  "beat": 112,
+  "start": 340.318,
+  "dur": 5.417,
+  "text": "Then a team repeated the study in Vienna, where summers are much milder.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "vienna",
+  "image": "images/beat_112.png"
+ },
+ {
+  "beat": 113,
+  "start": 345.735,
+  "dur": 3.75,
+  "text": "There, people yawned more in summer than in winter.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_113.png"
+ },
+ {
+  "beat": 114,
+  "start": 349.485,
+  "dur": 4.583,
+  "text": "So yawning seems to happen most within a comfortable temperature range,",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_114.png"
+ },
+ {
+  "beat": 115,
+  "start": 354.068,
+  "dur": 3.333,
+  "text": "and less when it's very hot or freezing.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_115.png"
+ },
+ {
+  "beat": 116,
+  "start": 357.401,
+  "dur": 2.5,
+  "text": "Scientists call this a \"thermal window.\"",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_116.png"
+ },
+ {
+  "beat": 117,
+  "start": 359.901,
+  "dur": 1.667,
+  "text": "And it gets interesting.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_117.png"
+ },
+ {
+  "beat": 118,
+  "start": 361.568,
+  "dur": 2.917,
+  "text": "In 2016, researchers compared yawns across mammals.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_118.png"
+ },
+ {
+  "beat": 119,
+  "start": 364.485,
+  "dur": 3.333,
+  "text": "The longer the yawn, the bigger the brain,",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_119.png"
+ },
+ {
+  "beat": 120,
+  "start": 367.818,
+  "dur": 2.5,
+  "text": "and the more neurons in it.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "brainhq",
+  "image": "images/beat_120.png"
+ },
+ {
+  "beat": 121,
+  "start": 370.318,
+  "dur": 4.167,
+  "text": "A later study of over a hundred species, including birds,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_121.png"
+ },
+ {
+  "beat": 122,
+  "start": 374.485,
+  "dur": 1.667,
+  "text": "found the same pattern.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_122.png"
+ },
+ {
+  "beat": 123,
+  "start": 376.152,
+  "dur": 4.167,
+  "text": "Mice have short yawns. Humans have some of the longest.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_123.png"
+ },
+ {
+  "beat": 124,
+  "start": 380.319,
+  "dur": 5.0,
+  "text": "Scientists are still debating whether cooling is the main reason we yawn.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "lab",
+  "image": "images/beat_124.png"
+ },
+ {
+  "beat": 125,
+  "start": 385.319,
+  "dur": 1.667,
+  "text": "But there's another clue.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_125.png"
+ },
+ {
+  "beat": 126,
+  "start": 386.986,
+  "dur": 3.75,
+  "text": "People don't only yawn when they're tired or bored.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_126.png"
+ },
+ {
+  "beat": 127,
+  "start": 390.736,
+  "dur": 3.333,
+  "text": "Paratroopers have been seen yawning before a jump.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "plane",
+  "image": "images/beat_127.png"
+ },
+ {
+  "beat": 128,
+  "start": 394.069,
+  "dur": 2.083,
+  "text": "Violinists before going on stage.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "stage",
+  "image": "images/beat_128.png"
+ },
+ {
+  "beat": 129,
+  "start": 396.152,
+  "dur": 2.083,
+  "text": "Olympic athletes before their event.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "stadium",
+  "image": "images/beat_129.png"
+ },
+ {
+  "beat": 130,
+  "start": 398.235,
+  "dur": 4.167,
+  "text": "Nobody is bored at the edge of a plane door.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "plane",
+  "image": "images/beat_130.png"
+ },
+ {
+  "beat": 131,
+  "start": 402.402,
+  "dur": 4.167,
+  "text": "Many researchers think yawning may help your brain shift gears",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "brainhq",
+  "image": "images/beat_131.png"
+ },
+ {
+  "beat": 132,
+  "start": 406.569,
+  "dur": 1.667,
+  "text": "and become more alert.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "brainhq",
+  "image": "images/beat_132.png"
+ },
+ {
+  "beat": 133,
+  "start": 408.236,
+  "dur": 2.083,
+  "text": "Basically, your brain is saying...",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "brainhq",
+  "image": "images/beat_133.png"
+ },
+ {
+  "beat": 134,
+  "start": 410.319,
+  "dur": 3.75,
+  "text": "\"Okay, big stretch. Let's wake things up in here.\"",
+  "voice": "BRAIN",
+  "motion": "pull",
+  "scene": "brainhq",
+  "image": "images/beat_134.png"
+ },
+ {
+  "beat": 135,
+  "start": 414.069,
+  "dur": 5.0,
+  "text": "Which means that yawn in the meeting might not be an insult.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_135.png"
+ },
+ {
+  "beat": 136,
+  "start": 419.069,
+  "dur": 4.583,
+  "text": "It might be your brain trying its best to keep listening.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_136.png"
+ },
+ {
+  "beat": 137,
+  "start": 423.652,
+  "dur": 1.25,
+  "text": "Now, be honest.",
+  "voice": "NARRATOR",
+  "motion": "fade",
+  "scene": "livingroom",
+  "image": "images/beat_137.png"
+ },
+ {
+  "beat": 138,
+  "start": 424.902,
+  "dur": 1.667,
+  "text": "Have you yawned yet?",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "livingroom",
+  "image": "images/beat_138.png"
+ },
+ {
+  "beat": 139,
+  "start": 426.569,
+  "dur": 2.5,
+  "text": "If you have, there's a reason.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "livingroom",
+  "image": "images/beat_139.png"
+ },
+ {
+  "beat": 140,
+  "start": 429.069,
+  "dur": 1.25,
+  "text": "Yawning is contagious.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_140.png"
+ },
+ {
+  "beat": 141,
+  "start": 430.319,
+  "dur": 2.5,
+  "text": "Seeing someone yawn, hearing a yawn,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_141.png"
+ },
+ {
+  "beat": 142,
+  "start": 432.819,
+  "dur": 3.75,
+  "text": "even reading or thinking about yawning can trigger one.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_142.png"
+ },
+ {
+  "beat": 143,
+  "start": 436.569,
+  "dur": 4.167,
+  "text": "Robert Provine found that people who simply read about yawning",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "lab87",
+  "image": "images/beat_143.png"
+ },
+ {
+  "beat": 144,
+  "start": 440.736,
+  "dur": 4.167,
+  "text": "yawned far more than people who read about something else.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_144.png"
+ },
+ {
+  "beat": 145,
+  "start": 444.903,
+  "dur": 2.083,
+  "text": "Not everyone catches yawns, though.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "office",
+  "image": "images/beat_145.png"
+ },
+ {
+  "beat": 146,
+  "start": 446.986,
+  "dur": 5.0,
+  "text": "Somewhere between forty and sixty percent of people are prone to it.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_146.png"
+ },
+ {
+  "beat": 147,
+  "start": 451.986,
+  "dur": 2.083,
+  "text": "And who you're with matters.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_147.png"
+ },
+ {
+  "beat": 148,
+  "start": 454.069,
+  "dur": 3.333,
+  "text": "In 2011, researchers in Italy quietly watched people",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "cafe",
+  "image": "images/beat_148.png"
+ },
+ {
+  "beat": 149,
+  "start": 457.402,
+  "dur": 3.75,
+  "text": "in offices, restaurants and waiting rooms for a year.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_149.png"
+ },
+ {
+  "beat": 150,
+  "start": 461.152,
+  "dur": 3.333,
+  "text": "Yawns spread most between family members, then friends,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_150.png"
+ },
+ {
+  "beat": 151,
+  "start": 464.485,
+  "dur": 3.333,
+  "text": "then acquaintances, and least of all between strangers.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_151.png"
+ },
+ {
+  "beat": 152,
+  "start": 467.818,
+  "dur": 3.333,
+  "text": "Some scientists think this is linked to empathy.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_152.png"
+ },
+ {
+  "beat": 153,
+  "start": 471.151,
+  "dur": 5.0,
+  "text": "Others think we simply pay more attention to people we're close to.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_153.png"
+ },
+ {
+  "beat": 154,
+  "start": 476.151,
+  "dur": 2.917,
+  "text": "It might not even stop at humans.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "livingroom",
+  "image": "images/beat_154.png"
+ },
+ {
+  "beat": 155,
+  "start": 479.068,
+  "dur": 3.75,
+  "text": "In one 2008 study, most of the dogs tested",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "lab",
+  "image": "images/beat_155.png"
+ },
+ {
+  "beat": 156,
+  "start": 482.818,
+  "dur": 2.5,
+  "text": "yawned after watching a person yawn,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "lab",
+  "image": "images/beat_156.png"
+ },
+ {
+  "beat": 157,
+  "start": 485.318,
+  "dur": 2.917,
+  "text": "although later studies have found weaker results.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "graphic",
+  "image": "images/beat_157.png"
+ },
+ {
+  "beat": 158,
+  "start": 488.235,
+  "dur": 3.333,
+  "text": "So if your dog yawns when you do,",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "livingroom",
+  "image": "images/beat_158.png"
+ },
+ {
+  "beat": 159,
+  "start": 491.568,
+  "dur": 2.917,
+  "text": "you may be closer than you think.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "livingroom",
+  "image": "images/beat_159.png"
+ },
+ {
+  "beat": 160,
+  "start": 494.485,
+  "dur": 3.75,
+  "text": "You can't really stop a yawn once it starts.",
+  "voice": "NARRATOR",
+  "motion": "fade",
+  "scene": "meeting",
+  "image": "images/beat_160.png"
+ },
+ {
+  "beat": 161,
+  "start": 498.235,
+  "dur": 3.75,
+  "text": "And trying to swallow it can look even stranger",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_161.png"
+ },
+ {
+  "beat": 162,
+  "start": 501.985,
+  "dur": 2.083,
+  "text": "than just letting it happen.",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "meeting",
+  "image": "images/beat_162.png"
+ },
+ {
+  "beat": 163,
+  "start": 504.068,
+  "dur": 2.917,
+  "text": "Good news: George Washington's advice still works.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_163.png"
+ },
+ {
+  "beat": 164,
+  "start": 506.985,
+  "dur": 2.083,
+  "text": "Turn your head slightly aside.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "meeting",
+  "image": "images/beat_164.png"
+ },
+ {
+  "beat": 165,
+  "start": 509.068,
+  "dur": 2.5,
+  "text": "Cover your mouth with your hand.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_165.png"
+ },
+ {
+  "beat": 166,
+  "start": 511.568,
+  "dur": 4.167,
+  "text": "And don't try to talk in the middle of it.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_166.png"
+ },
+ {
+  "beat": 167,
+  "start": 515.735,
+  "dur": 4.583,
+  "text": "If it happens in a meeting, a quick \"Sorry, long night\"",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "meeting",
+  "image": "images/beat_167.png"
+ },
+ {
+  "beat": 168,
+  "start": 520.318,
+  "dur": 1.667,
+  "text": "usually clears things up.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "meeting",
+  "image": "images/beat_168.png"
+ },
+ {
+  "beat": 169,
+  "start": 521.985,
+  "dur": 4.583,
+  "text": "But if you find yourself yawning constantly, all day, every day,",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "graphic",
+  "image": "images/beat_169.png"
+ },
+ {
+  "beat": 170,
+  "start": 526.568,
+  "dur": 3.333,
+  "text": "it might be your body telling you something.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "body",
+  "image": "images/beat_170.png"
+ },
+ {
+  "beat": 171,
+  "start": 529.901,
+  "dur": 2.917,
+  "text": "Poor sleep is the most common reason.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "bedroom",
+  "image": "images/beat_171.png"
+ },
+ {
+  "beat": 172,
+  "start": 532.818,
+  "dur": 3.75,
+  "text": "If it comes with ongoing tiredness or other symptoms,",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "clinic",
+  "image": "images/beat_172.png"
+ },
+ {
+  "beat": 173,
+  "start": 536.568,
+  "dur": 2.083,
+  "text": "it's worth seeing a doctor.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "clinic",
+  "image": "images/beat_173.png"
+ },
+ {
+  "beat": 174,
+  "start": 538.651,
+  "dur": 2.083,
+  "text": "Yawning didn't become rude overnight.",
+  "voice": "NARRATOR",
+  "motion": "fade",
+  "scene": "graphic",
+  "image": "images/beat_174.png"
+ },
+ {
+  "beat": 175,
+  "start": 540.734,
+  "dur": 3.333,
+  "text": "First, people covered their mouths out of fear.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_175.png"
+ },
+ {
+  "beat": 176,
+  "start": 544.067,
+  "dur": 1.667,
+  "text": "Then, out of manners.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_176.png"
+ },
+ {
+  "beat": 177,
+  "start": 545.734,
+  "dur": 3.333,
+  "text": "But next time someone yawns while you're talking,",
+  "voice": "NARRATOR",
+  "motion": "pan",
+  "scene": "office",
+  "image": "images/beat_177.png"
+ },
+ {
+  "beat": 178,
+  "start": 549.067,
+  "dur": 2.917,
+  "text": "I hope you don't take it personally.",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "office",
+  "image": "images/beat_178.png"
+ },
+ {
+  "beat": 179,
+  "start": 551.984,
+  "dur": 2.917,
+  "text": "They might just be listening really hard.",
+  "voice": "NARRATOR",
+  "motion": "pull",
+  "scene": "office",
+  "image": "images/beat_179.png"
+ },
+ {
+  "beat": 180,
+  "start": 554.901,
+  "dur": 1.25,
+  "text": "Now I'm curious.",
+  "voice": "NARRATOR",
+  "motion": "fade",
+  "scene": "livingroom",
+  "image": "images/beat_180.png"
+ },
+ {
+  "beat": 181,
+  "start": 556.151,
+  "dur": 3.75,
+  "text": "How many times did you yawn while watching this?",
+  "voice": "NARRATOR",
+  "motion": "push",
+  "scene": "graphic",
+  "image": "images/beat_181.png"
+ }
+]

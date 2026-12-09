@@ -1,0 +1,182 @@
+beat,start,end,duration_s,voice,motion,scene,image,script_segment
+1,00:00:00.000,00:00:01.667,1.667,NARRATOR,push,meeting,images/beat_001.png,You're in a meeting.
+2,00:00:01.667,00:00:04.584,2.917,NARRATOR,pan,meeting,images/beat_002.png,Your manager is halfway through slide twenty-three.
+3,00:00:04.584,00:00:06.667,2.083,NARRATOR,push,meeting,images/beat_003.png,And then you feel it.
+4,00:00:06.667,00:00:10.000,3.333,NARRATOR,pull,meeting,images/beat_004.png,It starts at the back of your throat.
+5,00:00:10.000,00:00:12.500,2.5,NARRATOR,push,meeting,images/beat_005.png,Your jaw tightens. Your nostrils flare.
+6,00:00:12.500,00:00:14.583,2.083,NARRATOR,push,meeting,images/beat_006.png,Your eyes start to water.
+7,00:00:14.583,00:00:18.333,3.75,NARRATOR,pan,meeting,images/beat_007.png,You clamp your mouth shut and pray nobody notices.
+8,00:00:18.333,00:00:19.533,1.2,NARRATOR,shake,meeting,images/beat_008.png,Too late.
+9,00:00:19.533,00:00:23.283,3.75,NARRATOR,pull,meeting,images/beat_009.png,Your manager stops talking and looks right at you.
+10,00:00:23.283,00:00:25.366,2.083,NARRATOR,push,meeting,images/beat_010.png,You didn't say a word.
+11,00:00:25.366,00:00:26.616,1.25,NARRATOR,push,meeting,images/beat_011.png,You just yawned.
+12,00:00:26.616,00:00:29.533,2.917,NARRATOR,pan,meeting,images/beat_012.png,"And somehow, that feels like an insult."
+13,00:00:29.533,00:00:31.200,1.667,NARRATOR,push,meeting,images/beat_013.png,But is it really?
+14,00:00:31.200,00:00:32.867,1.667,NARRATOR,pull,graphic,images/beat_014.png,Yawning is a reflex.
+15,00:00:32.867,00:00:36.617,3.75,NARRATOR,push,graphic,images/beat_015.png,You were doing it before you were even born.
+16,00:00:36.617,00:00:39.950,3.333,NARRATOR,push,graphic,images/beat_016.png,So how did something your body does automatically
+17,00:00:39.950,00:00:44.533,4.583,NARRATOR,pan,graphic,images/beat_017.png,become one of the rudest things you can do in public?
+18,00:00:44.533,00:00:48.700,4.167,NARRATOR,push,livingroom,images/beat_018.png,"And by the way, you'll probably yawn at least once"
+19,00:00:48.700,00:00:50.783,2.083,NARRATOR,pull,graphic,images/beat_019.png,before this video is over.
+20,00:00:50.783,00:00:53.700,2.917,NARRATOR,fade,graphic,images/beat_020.png,A yawn isn't just opening your mouth.
+21,00:00:53.700,00:00:55.367,1.667,NARRATOR,push,graphic,images/beat_021.png,Your jaw stretches wide.
+22,00:00:55.367,00:00:58.284,2.917,NARRATOR,pan,body,images/beat_022.png,"You take a long, deep breath in."
+23,00:00:58.284,00:00:59.951,1.667,NARRATOR,push,office,images/beat_023.png,Your eyes squeeze shut.
+24,00:00:59.951,00:01:03.701,3.75,NARRATOR,pull,body,images/beat_024.png,"Then there's a short breath out, and it's over."
+25,00:01:03.701,00:01:07.451,3.75,NARRATOR,push,graphic,images/beat_025.png,"In humans, the whole thing lasts around six seconds."
+26,00:01:07.451,00:01:10.784,3.333,NARRATOR,push,graphic,images/beat_026.png,And you're not the only one doing it.
+27,00:01:10.784,00:01:13.284,2.5,NARRATOR,pan,graphic,images/beat_027.png,Dogs yawn. Cats yawn. Chimpanzees yawn.
+28,00:01:13.284,00:01:16.201,2.917,NARRATOR,push,graphic,images/beat_028.png,"Birds, reptiles and even some fish yawn."
+29,00:01:16.201,00:01:20.368,4.167,NARRATOR,pull,clinic,images/beat_029.png,"In fact, ultrasound scans show babies yawning in the womb"
+30,00:01:20.368,00:01:23.701,3.333,NARRATOR,push,graphic,images/beat_030.png,from around the end of the first trimester.
+31,00:01:23.701,00:01:25.368,1.667,NARRATOR,push,graphic,images/beat_031.png,So yawning is ancient.
+32,00:01:25.368,00:01:27.035,1.667,NARRATOR,pan,graphic,images/beat_032.png,Much older than manners.
+33,00:01:27.035,00:01:32.452,5.417,NARRATOR,push,graphic,images/beat_033.png,"If it's that natural, why did anyone start treating it as a problem?"
+34,00:01:32.452,00:01:36.619,4.167,NARRATOR,pull,graphic,images/beat_034.png,"For most of history, a yawn wasn't seen as rude."
+35,00:01:36.619,00:01:40.786,4.167,NARRATOR,fade,graphic,images/beat_035.png,Let's go back about two and a half thousand years.
+36,00:01:40.786,00:01:42.036,1.25,NARRATOR,push,greece,images/beat_036.png,To ancient Greece.
+37,00:01:42.036,00:01:44.119,2.083,NARRATOR,pan,greece,images/beat_037.png,Writers in the Hippocratic tradition
+38,00:01:44.119,00:01:47.452,3.333,NARRATOR,push,greece,images/beat_038.png,believed yawning was a warning sign of fever.
+39,00:01:47.452,00:01:51.619,4.167,NARRATOR,pull,graphic,images/beat_039.png,"Their idea was that air built up inside the body,"
+40,00:01:51.619,00:01:56.619,5.0,NARRATOR,push,graphic,images/beat_040.png,"and when it rose all at once, it forced the mouth open."
+41,00:01:56.619,00:01:59.119,2.5,NARRATOR,push,greece,images/beat_041.png,So a yawn was a symptom.
+42,00:01:59.119,00:02:02.869,3.75,NARRATOR,pan,folk,images/beat_042.png,"According to some accounts, a yawn was the moment"
+43,00:02:02.869,00:02:06.202,3.333,NARRATOR,push,folk,images/beat_043.png,your soul might slip out of your body.
+44,00:02:06.202,00:02:10.785,4.583,NARRATOR,pull,folk,images/beat_044.png,"And if something could get out, something else could get in."
+45,00:02:10.785,00:02:15.785,5.0,NARRATOR,push,graphic,images/beat_045.png,Many cultures believed a yawn was an open door for evil spirits.
+46,00:02:15.785,00:02:19.535,3.75,NARRATOR,push,india,images/beat_046.png,"In parts of India, spirits called bhuts were said"
+47,00:02:19.535,00:02:22.868,3.333,NARRATOR,pan,india,images/beat_047.png,to prefer entering the body through the mouth.
+48,00:02:22.868,00:02:26.201,3.333,NARRATOR,push,graphic,images/beat_048.png,"And in Islamic tradition, a well-known hadith says"
+49,00:02:26.201,00:02:28.284,2.083,NARRATOR,pull,graphic,images/beat_049.png,"that yawning comes from Satan,"
+50,00:02:28.284,00:02:33.284,5.0,NARRATOR,push,graphic,images/beat_050.png,and that a person should try their best to hold it back.
+51,00:02:33.284,00:02:36.201,2.917,NARRATOR,push,plague,images/beat_051.png,"In Christian Europe, during outbreaks of plague,"
+52,00:02:36.201,00:02:39.534,3.333,NARRATOR,pan,plague,images/beat_052.png,some believed a yawn could invite disease in.
+53,00:02:39.534,00:02:44.117,4.583,NARRATOR,push,plague,images/beat_053.png,So people made the sign of the cross over their mouths.
+54,00:02:44.117,00:02:47.867,3.75,NARRATOR,pull,study16,images/beat_054.png,Even the famously skeptical French writer Michel de Montaigne
+55,00:02:47.867,00:02:49.534,1.667,NARRATOR,push,study16,images/beat_055.png,admitted he did it.
+56,00:02:49.534,00:02:51.617,2.083,NARRATOR,push,graphic,images/beat_056.png,Do you see the pattern?
+57,00:02:51.617,00:02:54.534,2.917,NARRATOR,pan,graphic,images/beat_057.png,People covered their mouths when they yawned.
+58,00:02:54.534,00:02:57.867,3.333,NARRATOR,push,graphic,images/beat_058.png,Not to be polite but to protect themselves.
+59,00:02:57.867,00:03:02.450,4.583,NARRATOR,pull,graphic,images/beat_059.png,"So when did covering your mouth stop being about your soul,"
+60,00:03:02.450,00:03:05.367,2.917,NARRATOR,push,graphic,images/beat_060.png,and start being about other people's feelings?
+61,00:03:05.367,00:03:07.450,2.083,NARRATOR,fade,venice,images/beat_061.png,Fast forward to Renaissance Europe.
+62,00:03:07.450,00:03:09.533,2.083,NARRATOR,pan,venice,images/beat_062.png,"Printed books are spreading fast,"
+63,00:03:09.533,00:03:12.033,2.5,NARRATOR,push,venice,images/beat_063.png,and one kind becomes surprisingly popular.
+64,00:03:12.033,00:03:13.283,1.25,NARRATOR,pull,venice,images/beat_064.png,Books about manners.
+65,00:03:13.283,00:03:17.866,4.583,NARRATOR,push,venice,images/beat_065.png,"In 1558, an Italian book called Galateo was published in Venice."
+66,00:03:17.866,00:03:19.949,2.083,NARRATOR,push,venice,images/beat_066.png,And yawning made the list.
+67,00:03:19.949,00:03:22.866,2.917,NARRATOR,pan,venice,images/beat_067.png,The book warned that a yawning person
+68,00:03:22.866,00:03:25.783,2.917,NARRATOR,push,venice,images/beat_068.png,looks like they'd rather be somewhere else.
+69,00:03:25.783,00:03:29.533,3.75,NARRATOR,pull,graphic,images/beat_069.png,"An English translation from 1576 noted that in Latin,"
+70,00:03:29.533,00:03:34.116,4.583,NARRATOR,push,graphic,images/beat_070.png,the word for yawning was linked to being lazy and careless.
+71,00:03:34.116,00:03:37.449,3.333,NARRATOR,push,graphic,images/beat_071.png,So now a yawn wasn't a demon problem.
+72,00:03:37.449,00:03:39.532,2.083,NARRATOR,pan,graphic,images/beat_072.png,It was a character problem.
+73,00:03:39.532,00:03:43.699,4.167,NARRATOR,push,virginia,images/beat_073.png,"Then, in the 1740s, a teenage boy in colonial Virginia"
+74,00:03:43.699,00:03:47.866,4.167,NARRATOR,pull,virginia,images/beat_074.png,sat down and copied out 110 rules of good behaviour.
+75,00:03:47.866,00:03:49.949,2.083,NARRATOR,push,virginia,images/beat_075.png,His name was George Washington.
+76,00:03:49.949,00:03:51.616,1.667,NARRATOR,push,virginia,images/beat_076.png,"Rule number five said,"
+77,00:03:51.616,00:03:57.033,5.417,NARRATOR,pan,virginia,images/beat_077.png,"""If you cough, sneeze, sigh, or yawn, do it not loud but privately,"
+78,00:03:57.033,00:03:59.533,2.5,NARRATOR,push,virginia,images/beat_078.png,"and speak not in your yawning,"
+79,00:03:59.533,00:04:04.533,5.0,NARRATOR,pull,virginia,images/beat_079.png,"but put your handkerchief or hand before your face and turn aside."""
+80,00:04:04.533,00:04:08.700,4.167,NARRATOR,push,parlour,images/beat_080.png,"By the 1800s, etiquette guides had turned yawning in company"
+81,00:04:08.700,00:04:11.617,2.917,NARRATOR,push,parlour,images/beat_081.png,into a clear sign of bad manners.
+82,00:04:11.617,00:04:13.284,1.667,NARRATOR,pan,graphic,images/beat_082.png,And that idea stuck.
+83,00:04:13.284,00:04:16.201,2.917,NARRATOR,push,office,images/beat_083.png,"Today, if you yawn while someone's talking,"
+84,00:04:16.201,00:04:18.284,2.083,NARRATOR,pull,office,images/beat_084.png,most people hear one message.
+85,00:04:18.284,00:04:19.534,1.25,NARRATOR,shake,office,images/beat_085.png,"""You're boring me."""
+86,00:04:19.534,00:04:22.867,3.333,NARRATOR,push,office,images/beat_086.png,But is that actually what a yawn means?
+87,00:04:22.867,00:04:27.034,4.167,NARRATOR,fade,study18,images/beat_087.png,"In 1755, Dutch physician Johannes de Gorter suggested that yawning"
+88,00:04:27.034,00:04:31.617,4.583,NARRATOR,push,graphic,images/beat_088.png,speeds up blood flow to bring more oxygen to the brain.
+89,00:04:31.617,00:04:35.784,4.167,NARRATOR,pull,graphic,images/beat_089.png,"For more than two hundred years, hardly anyone questioned it."
+90,00:04:35.784,00:04:39.117,3.333,NARRATOR,push,lab87,images/beat_090.png,"In 1987, psychologist Robert Provine and his colleagues"
+91,00:04:39.117,00:04:42.034,2.917,NARRATOR,push,lab87,images/beat_091.png,decided to put it to the test.
+92,00:04:42.034,00:04:45.784,3.75,NARRATOR,pan,lab87,images/beat_092.png,"They had volunteers breathe air with extra carbon dioxide,"
+93,00:04:45.784,00:04:47.451,1.667,NARRATOR,push,lab87,images/beat_093.png,and then pure oxygen.
+94,00:04:47.451,00:04:49.951,2.5,NARRATOR,pull,graphic,images/beat_094.png,"If the oxygen theory was right,"
+95,00:04:49.951,00:04:53.701,3.75,NARRATOR,push,graphic,images/beat_095.png,"extra carbon dioxide should have made people yawn more,"
+96,00:04:53.701,00:04:55.368,1.667,NARRATOR,push,graphic,images/beat_096.png,and pure oxygen less.
+97,00:04:55.368,00:04:56.568,1.2,NARRATOR,shake,graphic,images/beat_097.png,Neither happened.
+98,00:04:56.568,00:05:01.568,5.0,NARRATOR,push,lab87,images/beat_098.png,They even had people exercise hard enough to double their breathing rate.
+99,00:05:01.568,00:05:03.651,2.083,NARRATOR,pull,lab87,images/beat_099.png,Still no change in yawning.
+100,00:05:03.651,00:05:06.568,2.917,NARRATOR,push,graphic,images/beat_100.png,The researchers concluded that yawning and breathing
+101,00:05:06.568,00:05:08.651,2.083,NARRATOR,push,graphic,images/beat_101.png,are controlled by different systems.
+102,00:05:08.651,00:05:10.734,2.083,NARRATOR,pan,brainhq,images/beat_102.png,So what is it doing?
+103,00:05:10.734,00:05:13.234,2.5,NARRATOR,fade,brainhq,images/beat_103.png,One of the most interesting ideas
+104,00:05:13.234,00:05:16.567,3.333,NARRATOR,pull,brainhq,images/beat_104.png,is that yawning may help cool your brain.
+105,00:05:16.567,00:05:20.317,3.75,NARRATOR,push,graphic,images/beat_105.png,"When you yawn, that big stretch of the jaw"
+106,00:05:20.317,00:05:22.817,2.5,NARRATOR,push,graphic,images/beat_106.png,"increases blood flow to your head,"
+107,00:05:22.817,00:05:25.734,2.917,NARRATOR,pan,graphic,images/beat_107.png,and the deep breath brings in air
+108,00:05:25.734,00:05:28.651,2.917,NARRATOR,push,graphic,images/beat_108.png,that is usually cooler than your body.
+109,00:05:28.651,00:05:33.234,4.583,NARRATOR,pull,desert,images/beat_109.png,"In 2011, researchers in Arizona watched people in summer and winter."
+110,00:05:33.234,00:05:36.151,2.917,NARRATOR,push,graphic,images/beat_110.png,"Nearly half of them yawned in winter,"
+111,00:05:36.151,00:05:40.318,4.167,NARRATOR,push,graphic,images/beat_111.png,compared with less than a quarter in the hot summer.
+112,00:05:40.318,00:05:45.735,5.417,NARRATOR,pan,vienna,images/beat_112.png,"Then a team repeated the study in Vienna, where summers are much milder."
+113,00:05:45.735,00:05:49.485,3.75,NARRATOR,push,graphic,images/beat_113.png,"There, people yawned more in summer than in winter."
+114,00:05:49.485,00:05:54.068,4.583,NARRATOR,pull,graphic,images/beat_114.png,"So yawning seems to happen most within a comfortable temperature range,"
+115,00:05:54.068,00:05:57.401,3.333,NARRATOR,push,graphic,images/beat_115.png,and less when it's very hot or freezing.
+116,00:05:57.401,00:05:59.901,2.5,NARRATOR,push,graphic,images/beat_116.png,"Scientists call this a ""thermal window."""
+117,00:05:59.901,00:06:01.568,1.667,NARRATOR,pan,graphic,images/beat_117.png,And it gets interesting.
+118,00:06:01.568,00:06:04.485,2.917,NARRATOR,push,graphic,images/beat_118.png,"In 2016, researchers compared yawns across mammals."
+119,00:06:04.485,00:06:07.818,3.333,NARRATOR,pull,graphic,images/beat_119.png,"The longer the yawn, the bigger the brain,"
+120,00:06:07.818,00:06:10.318,2.5,NARRATOR,push,brainhq,images/beat_120.png,and the more neurons in it.
+121,00:06:10.318,00:06:14.485,4.167,NARRATOR,push,graphic,images/beat_121.png,"A later study of over a hundred species, including birds,"
+122,00:06:14.485,00:06:16.152,1.667,NARRATOR,pan,graphic,images/beat_122.png,found the same pattern.
+123,00:06:16.152,00:06:20.319,4.167,NARRATOR,push,graphic,images/beat_123.png,Mice have short yawns. Humans have some of the longest.
+124,00:06:20.319,00:06:25.319,5.0,NARRATOR,pull,lab,images/beat_124.png,Scientists are still debating whether cooling is the main reason we yawn.
+125,00:06:25.319,00:06:26.986,1.667,NARRATOR,push,graphic,images/beat_125.png,But there's another clue.
+126,00:06:26.986,00:06:30.736,3.75,NARRATOR,push,graphic,images/beat_126.png,People don't only yawn when they're tired or bored.
+127,00:06:30.736,00:06:34.069,3.333,NARRATOR,pan,plane,images/beat_127.png,Paratroopers have been seen yawning before a jump.
+128,00:06:34.069,00:06:36.152,2.083,NARRATOR,push,stage,images/beat_128.png,Violinists before going on stage.
+129,00:06:36.152,00:06:38.235,2.083,NARRATOR,pull,stadium,images/beat_129.png,Olympic athletes before their event.
+130,00:06:38.235,00:06:42.402,4.167,NARRATOR,push,plane,images/beat_130.png,Nobody is bored at the edge of a plane door.
+131,00:06:42.402,00:06:46.569,4.167,NARRATOR,push,brainhq,images/beat_131.png,Many researchers think yawning may help your brain shift gears
+132,00:06:46.569,00:06:48.236,1.667,NARRATOR,pan,brainhq,images/beat_132.png,and become more alert.
+133,00:06:48.236,00:06:50.319,2.083,NARRATOR,push,brainhq,images/beat_133.png,"Basically, your brain is saying..."
+134,00:06:50.319,00:06:54.069,3.75,BRAIN,pull,brainhq,images/beat_134.png,"""Okay, big stretch. Let's wake things up in here."""
+135,00:06:54.069,00:06:59.069,5.0,NARRATOR,push,meeting,images/beat_135.png,Which means that yawn in the meeting might not be an insult.
+136,00:06:59.069,00:07:03.652,4.583,NARRATOR,push,meeting,images/beat_136.png,It might be your brain trying its best to keep listening.
+137,00:07:03.652,00:07:04.902,1.25,NARRATOR,fade,livingroom,images/beat_137.png,"Now, be honest."
+138,00:07:04.902,00:07:06.569,1.667,NARRATOR,push,livingroom,images/beat_138.png,Have you yawned yet?
+139,00:07:06.569,00:07:09.069,2.5,NARRATOR,pull,livingroom,images/beat_139.png,"If you have, there's a reason."
+140,00:07:09.069,00:07:10.319,1.25,NARRATOR,push,graphic,images/beat_140.png,Yawning is contagious.
+141,00:07:10.319,00:07:12.819,2.5,NARRATOR,push,graphic,images/beat_141.png,"Seeing someone yawn, hearing a yawn,"
+142,00:07:12.819,00:07:16.569,3.75,NARRATOR,pan,graphic,images/beat_142.png,even reading or thinking about yawning can trigger one.
+143,00:07:16.569,00:07:20.736,4.167,NARRATOR,push,lab87,images/beat_143.png,Robert Provine found that people who simply read about yawning
+144,00:07:20.736,00:07:24.903,4.167,NARRATOR,pull,graphic,images/beat_144.png,yawned far more than people who read about something else.
+145,00:07:24.903,00:07:26.986,2.083,NARRATOR,push,office,images/beat_145.png,"Not everyone catches yawns, though."
+146,00:07:26.986,00:07:31.986,5.0,NARRATOR,push,graphic,images/beat_146.png,Somewhere between forty and sixty percent of people are prone to it.
+147,00:07:31.986,00:07:34.069,2.083,NARRATOR,pan,graphic,images/beat_147.png,And who you're with matters.
+148,00:07:34.069,00:07:37.402,3.333,NARRATOR,push,cafe,images/beat_148.png,"In 2011, researchers in Italy quietly watched people"
+149,00:07:37.402,00:07:41.152,3.75,NARRATOR,pull,graphic,images/beat_149.png,"in offices, restaurants and waiting rooms for a year."
+150,00:07:41.152,00:07:44.485,3.333,NARRATOR,push,graphic,images/beat_150.png,"Yawns spread most between family members, then friends,"
+151,00:07:44.485,00:07:47.818,3.333,NARRATOR,push,graphic,images/beat_151.png,"then acquaintances, and least of all between strangers."
+152,00:07:47.818,00:07:51.151,3.333,NARRATOR,pan,graphic,images/beat_152.png,Some scientists think this is linked to empathy.
+153,00:07:51.151,00:07:56.151,5.0,NARRATOR,push,graphic,images/beat_153.png,Others think we simply pay more attention to people we're close to.
+154,00:07:56.151,00:07:59.068,2.917,NARRATOR,pull,livingroom,images/beat_154.png,It might not even stop at humans.
+155,00:07:59.068,00:08:02.818,3.75,NARRATOR,push,lab,images/beat_155.png,"In one 2008 study, most of the dogs tested"
+156,00:08:02.818,00:08:05.318,2.5,NARRATOR,push,lab,images/beat_156.png,"yawned after watching a person yawn,"
+157,00:08:05.318,00:08:08.235,2.917,NARRATOR,pan,graphic,images/beat_157.png,although later studies have found weaker results.
+158,00:08:08.235,00:08:11.568,3.333,NARRATOR,push,livingroom,images/beat_158.png,"So if your dog yawns when you do,"
+159,00:08:11.568,00:08:14.485,2.917,NARRATOR,pull,livingroom,images/beat_159.png,you may be closer than you think.
+160,00:08:14.485,00:08:18.235,3.75,NARRATOR,fade,meeting,images/beat_160.png,You can't really stop a yawn once it starts.
+161,00:08:18.235,00:08:21.985,3.75,NARRATOR,push,meeting,images/beat_161.png,And trying to swallow it can look even stranger
+162,00:08:21.985,00:08:24.068,2.083,NARRATOR,pan,meeting,images/beat_162.png,than just letting it happen.
+163,00:08:24.068,00:08:26.985,2.917,NARRATOR,push,graphic,images/beat_163.png,Good news: George Washington's advice still works.
+164,00:08:26.985,00:08:29.068,2.083,NARRATOR,pull,meeting,images/beat_164.png,Turn your head slightly aside.
+165,00:08:29.068,00:08:31.568,2.5,NARRATOR,push,meeting,images/beat_165.png,Cover your mouth with your hand.
+166,00:08:31.568,00:08:35.735,4.167,NARRATOR,push,meeting,images/beat_166.png,And don't try to talk in the middle of it.
+167,00:08:35.735,00:08:40.318,4.583,NARRATOR,pan,meeting,images/beat_167.png,"If it happens in a meeting, a quick ""Sorry, long night"""
+168,00:08:40.318,00:08:41.985,1.667,NARRATOR,push,meeting,images/beat_168.png,usually clears things up.
+169,00:08:41.985,00:08:46.568,4.583,NARRATOR,pull,graphic,images/beat_169.png,"But if you find yourself yawning constantly, all day, every day,"
+170,00:08:46.568,00:08:49.901,3.333,NARRATOR,push,body,images/beat_170.png,it might be your body telling you something.
+171,00:08:49.901,00:08:52.818,2.917,NARRATOR,push,bedroom,images/beat_171.png,Poor sleep is the most common reason.
+172,00:08:52.818,00:08:56.568,3.75,NARRATOR,pan,clinic,images/beat_172.png,"If it comes with ongoing tiredness or other symptoms,"
+173,00:08:56.568,00:08:58.651,2.083,NARRATOR,push,clinic,images/beat_173.png,it's worth seeing a doctor.
+174,00:08:58.651,00:09:00.734,2.083,NARRATOR,fade,graphic,images/beat_174.png,Yawning didn't become rude overnight.
+175,00:09:00.734,00:09:04.067,3.333,NARRATOR,push,graphic,images/beat_175.png,"First, people covered their mouths out of fear."
+176,00:09:04.067,00:09:05.734,1.667,NARRATOR,push,graphic,images/beat_176.png,"Then, out of manners."
+177,00:09:05.734,00:09:09.067,3.333,NARRATOR,pan,office,images/beat_177.png,"But next time someone yawns while you're talking,"
+178,00:09:09.067,00:09:11.984,2.917,NARRATOR,push,office,images/beat_178.png,I hope you don't take it personally.
+179,00:09:11.984,00:09:14.901,2.917,NARRATOR,pull,office,images/beat_179.png,They might just be listening really hard.
+180,00:09:14.901,00:09:16.151,1.25,NARRATOR,fade,livingroom,images/beat_180.png,Now I'm curious.
+181,00:09:16.151,00:09:19.901,3.75,NARRATOR,push,graphic,images/beat_181.png,How many times did you yawn while watching this?
