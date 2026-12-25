@@ -10,7 +10,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Low, controlled, precise. Calabar professional woman, soft Nigerian accent. Short breaths when hurt. Warmth leaks out only when she laughs.
 
-**Lines:** 373 (14,529 characters)
+**Lines:** 374 (14,558 characters)
 
 ## David Ekanem, 33
 
@@ -99,6 +99,14 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 **Voice:** Slow, regal, curious.
 
 **Lines:** 1 (61 characters)
+
+## Beatrice, 36 (flashback)
+
+**Reference portrait prompt:** Character reference, front view and three-quarter view, chest up, neutral expression, plain grey background. A 36-year-old Nigerian woman, thin, upright, deep brown skin, sharp cheekbones, black hair tied back, exhausted eyes, wearing a worn cotton blouse and wrapper. Style: photorealistic cinematic film still from a contemporary Nigerian family drama, natural skin texture, true-to-life deep brown skin tones, soft motivated light, gentle film grain, shallow depth of field, warm restrained colour grade, 16:9 frame, no text, no captions, no watermark
+
+**Voice:** Same voice as Beatrice, slightly lighter.
+
+**Lines:** 0 (0 characters)
 
 ## Amara's father, 40s (flashback)
 

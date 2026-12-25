@@ -1,0 +1,732 @@
+=6|apt|soft evening lamplight|A:a loose olive house dress;D:the pale blue shirt from lunch, sleeves rolled
+M|D|David stacks plastic food containers into a small refrigerator, pleased with himself|1
+2|A,D|Amara stands behind him with folded arms, looking at the containers as if they were evidence|2-6
+C|D|David turns slowly from the open fridge, its cold light on one side of his face|7
+2|A,D|They face each other across the narrow kitchen counter|8-13
+MC|D|David speaks gently, choosing every word, one hand open|14
+2|A,D|David sets two plates side by side on the counter while Amara backs toward the bedroom|15-18
+W|D|David stands alone, looking down at two empty plates|
+=7|bath|cold white bathroom light at night|A:a loose olive house dress
+W|A|Amara sits on the edge of a bathtub behind a locked door, her face lit by her phone|
+I||A thumb types a long list on a phone screen, the words too blurred to read|
+C|A|Amara lifts her head at a knock, caught|1-2
+W|A|Amara listens to footsteps fade beyond the closed door, a small unwilling smile beginning|3
+C|A|The phone goes dark and the light leaves Amara's face|
+=8|studio|clean bright daylight|A:a cream shirt and olive trousers
+W|A,I|Amara and Ine bend over floor plans on a big table crowded with samples|
+I||A ringing phone is flipped face down on a pile of floor plans by a woman's hand|1-2
+2|A,I|Ine teases with a raised eyebrow; Amara keeps drawing|3-6
+C|I|Ine's laugh fades as she sees Amara is serious|7
+2|I,A|Ine leans on the table, trying to catch Amara's eye|8-10
+C|I|Ine asks the question simply, head tilted|11
+C|A|Amara looks back down at the plans, shutting the subject|12
+MC|A|Amara listens to a voice note with the phone at her ear, her face giving nothing away|13
+I||A thumb swipes a message away from a phone screen|
+=9|apt|flat afternoon light|A:a grey T-shirt and jeans
+M|A|Amara takes a small parcel from a delivery rider at the apartment door|
+I||Folded fabric samples in brown paper with a small handwritten card, one of them a glowing burnt-orange weave|
+MC|A|Amara paces with the phone to her ear, the open parcel on the table behind her|1-4
+C|A|Amara argues into the phone, chin lifted|5-8
+C|A|Amara holds the burnt-orange cloth to the light, and for one second she loves it|
+M|A|Amara pushes the parcel to the very back of a dark cupboard|
+@child|dim bluish memory light, soft edges|
+I||A child's hands reach toward new black shoes in an open box; an adult's shadow falls across them|9
+I||A girl's hand rules a neat pencil line in a school notebook|
+@apt|flat afternoon light|A:a grey T-shirt and jeans
+C|A|Amara shuts the cupboard door and leans her hand on it|
+=10|site|grey rain light, wet concrete|A:an oversized yellow hard hat, white shirt and jeans;D:a white hard hat, blue work shirt and boots
+W|A,D|Rain hammers a half-roofed concrete office block; Amara and David square up across a wall|1-2
+2|A,D|Amara jabs a finger at the wall; David clutches a roll of drawings; workers stop to watch behind them|3-5
+C|D|David turns his drawing upside down and frowns at it|6-8
+C|A|Amara blinks, her anger left with nowhere to go|9
+C|D|David smiles, rain running off his hard hat|10
+W|A,D|They run and end up squeezed together under one small sheet of roofing|
+2|D,A|David holds out a food flask of golden fried plantain with real pain on his face|11-14
+C|D|David realises she is not joking, and softens|15
+I||A woman's fingers take a second slice of fried plantain from a food flask|
+2|D,A|David mourns the lost plantain while Amara chews, hiding a smile|16-18
+C|A|Amara laughs out loud, surprised by it, rain falling behind her|
+C|D|David looks at her as if somebody has switched on a lamp|19
+@apt|flat afternoon light|A:a grey T-shirt and jeans
+M|A|Amara stands in front of the closed cupboard, turning her wedding ring, the memory still on her face|
+=11|living|storm outside, one white rechargeable lamp|A:a soft grey dress;D:a navy polo shirt;T:striped pyjamas
+W|M,E,S,R,T|A family game night on sofas and floor cushions, rain streaming down the windows, a lamp flicking on|1
+2|R,A|Ruth holds a fan of cards out to Amara, who sits close to David and shakes her head|2-4
+2|T,A|Tara crawls up beside Amara with a secretive face|5-6
+W|T,A|Tara flaps her elbows like a chicken in the lamplight; Amara bursts out laughing|7-8
+C|M|Margaret watches the two of them, glowing with quiet hope|
+G|E,D,S|Elizabeth points at David, who hides behind a cushion as everyone laughs|9-10
+MC|M|Margaret tells the story fondly, a hand on her heart|11-13
+C|A|Amara listens, puzzled, as though hearing about life on another planet|
+2|S,D|Samuel grins; David raises a hand in mock surrender|14-15
+MC|M|Margaret turns to Amara with a warm, harmless question|16
+C|A|Amara's face goes blank, the lamp throwing half of it into shadow|17-19
+C|M|Margaret nods, gentle, letting it go|20
+C|A|Amara searches Margaret's face for anger and finds none, which worries her more|
+=12|bed|dark blue night with a phone's glow|A:a white cotton nightdress;D:a grey T-shirt
+O|D,A|David sleeps on his back, one arm thrown across the empty half of the bed where Amara should be; she sits on the edge|
+I||A phone lights up on a dark bedside table|
+C|A|Amara's face is lit by a phone from below, reading, her breath stopped|
+MC|D|Half asleep, David's hand finds the hem of Amara's nightdress and holds it like a child|1
+X||Two fingers place a phone back on a bedside table at exactly its old angle|
+O|A,D|Seen from above, Amara lies beside sleeping David with her eyes wide open|2
+=13|kitchen|hard midday light|A:a charcoal suit jacket and cream blouse;M:a sky-blue printed boubou;D:a white work shirt, loosened collar
+M|A|Amara freezes at her own front door, keys in hand, hearing someone inside|
+W|M,A|Margaret turns from the open refrigerator with a soup container, delighted; Amara stands rigid in the doorway|1-2
+2|A,M|Amara steps forward; Margaret's smile falters|3-5
+C|M|Margaret stops, truly struck|6
+C|A|Amara is shaking with anger she has been saving|7
+I||An older woman's hand lays a single key on a kitchen counter|8-9
+C|A|Amara, braced for an argument, does not know what to do with an apology|10-11
+M|A|Amara locks the door and stands with her back against it|
+@apt|evening lamplight|A:a cream blouse, jacket off;D:a white work shirt, loosened collar
+2|D,A|David has just come in with his bag still on his shoulder; Amara confronts him|12-15
+C|D|David owns the mistake, steady|16-18
+I||A man's hand puts a key in a drawer and closes it|19
+C|A|Amara nods without looking at him|
+=14|beat|flat, colourless daylight|A:a cream shirt and olive trousers
+W|A,B|A tidy, bare sitting room; Beatrice sits very upright while Amara stands holding shopping bags|1-3
+2|B,A|Beatrice peers into a bag of groceries; Amara's shoulders sink|4-6
+I||A woman's hand puts a pack of tablets down on a bare table beside a clock|7
+C|B|Beatrice leans in, voice lowered, passing on a warning like an heirloom|8-10
+C|A|Amara receives it the way a child receives a rule|11
+2|A,B|Amara puts down the last bag and picks up her keys|12-13
+@car|flat daylight through a windscreen|A:a cream shirt and olive trousers
+M|A|Amara grips the steering wheel of a parked car|
+I||A phone shows a bright photograph of a man and a little girl covered in pancake flour|
+C|A|The photograph's glow on Amara's face as it hardens|14
+=15|market|vivid sunlight through market awnings|A:a white shirt and wide straw hat;R:a red printed sundress
+W|R,A|Ruth and Amara push through a loud fabric market walled with colour|
+2|R,A|Ruth rubs cloth between finger and thumb like an expert|1-2
+M|R|Ruth bargains with outrageous charm, a hand on her chest|3
+C|A|Amara laughs in spite of herself|
+2|R,A|On a bench with cold drinks, Ruth holds up her phone for a selfie and Amara leans away|4-6
+2|R,A|Ruth nudges Amara's shoulder with her own, open-hearted|7-9
+C|A|Amara's smile drains away|10-12
+C|R|Ruth's face falls, confused|13-14
+W|R,A|Amara walks off into the crowd while Ruth stays on the bench with two bottles|15-16
+=16|car|pale daylight|A:a white shirt
+M|A|Amara sits in a parked car with the engine off, reading her phone|
+C|A|Amara types, and looks at the words as if somebody else wrote them|
+@child|dim bluish memory light, soft edges|
+I||Small bare feet dangle from a wooden stool beside a kitchen door, not reaching the floor, warm light and adult shadows beyond|
+@car|pale daylight|A:a white shirt
+X||A thumb holds down the delete key on a phone|
+=17|marina|copper sunset over a wide river|A:a mustard cotton dress;D:a white linen shirt
+W|A,D|Amara and David stroll along a jetty with roasted corn, boats rocking on copper water|1-3
+W||A little girl wobbles forward on a bicycle while her father lets go of the seat behind her|
+C|D|David watches the child, smiling without knowing it|
+2|A,D|Amara watches David instead of the bicycle|4-7
+C|A|Amara picks at her corn, gathering courage|8-9
+C|A|Amara confesses, looking at the river|10-11
+2|D,A|David has stopped walking and faces her|12-16
+W||A little girl on a bicycle looks back and screams with joy, her father far behind with both hands in the air|
+C|A|Amara speaks lightly about something that is not light|17-19
+2|D,A|David listens without trying to fix it, and holds out the last of his corn|20-22
+C|A|Amara manages a crooked smile|23
+W|A,D|From behind, Amara holds on to David's sleeve as they walk to the car in the last light|
+=18|studio|bright morning light|A:a tailored navy dress
+M|A|Amara stands at her desk on a call, pen ready, hope breaking through|1-2
+W|I,A|Ine dances between the fabric rolls while Amara tries to look stern|3-4
+C|A|A new message lights Amara's face, and her joy switches off|5
+2|I,A|Ine perches on the desk, honest and careful|6-9
+C|I|Ine says the hard thing kindly|10-11
+C|A|Amara stares at the message and leaves it unanswered|
+=19|resto|dappled afternoon shade|A:a cream linen shirt;S:a loud orange patterned shirt
+W|S,A|Samuel and Amara at a plastic table in a busy roadside restaurant, grilled fish between them|1-2
+C|S|Samuel shrugs it off, tearing bread|3
+MC|S|Samuel explains with a mouthful of bread, entirely open|4
+C|A|Amara freezes with a glass at her lips as something falls into place|
+2|A,S|Amara takes out her phone, off balance|5-6
+2|A,S|Amara leans forward and studies him as if he were a puzzle|7-12
+2|A,S|Amara probes for the catch; Samuel keeps finding there isn't one|13-18
+C|S|Samuel delivers the joke about his brother with a straight face|19
+C|A|Amara laughs properly|
+I||Two separate payments lie side by side on a plastic restaurant table|
+=20|studio|busy afternoon light|A:a cream shirt and tailored trousers;T:a green-checked school uniform;E:a pressed white nurse's uniform
+MC|A|Amara answers the phone, her face settling into grim satisfaction|1-3
+C|A|Amara gives in and looks at the clock|4
+@car|warm afternoon light through the windscreen|A:a cream shirt and tailored trousers;T:a green-checked school uniform
+W|T,A|Tara climbs into the back seat with a school bag bigger than her back|5-6
+C|T|Tara delivers a fact with great seriousness|7-9
+C|A|Amara glances at her in the rear-view mirror, touched|10-11
+@studio|golden late afternoon light|A:a cream shirt and tailored trousers;T:a green-checked school uniform;E:a pressed white nurse's uniform
+O|T|Seen from above, Tara sits among fabric scraps, building a street of small paper houses|
+2|A,T|Amara lowers herself to the floor in her good trousers beside the paper houses|12-15
+I||A pencil draws a small window on the front of a paper house|16
+W|E,T|Evening; Elizabeth leans exhausted in the doorway, Tara asleep under a jacket on the floor|17-18
+2|A,E|Amara puts the paper houses into an envelope without meeting Elizabeth's eyes|19-21
+C|E|Elizabeth looks at her, not unkindly|22
+M|E,T|Elizabeth turns back at the door with sleeping Tara on her shoulder|23
+C|A|Alone, Amara stares at her phone with her thumb hovering, nowhere to put the afternoon|
+=21|apt|bright Saturday light|A:a neat green house dress;D:a cream polo shirt;B:a stiff brown wrapper and blouse
+M|D,B|David carries Beatrice's bag through the door, all warmth|1-2
+W|A,B|Amara comes out of the bedroom like a schoolgirl called to the office|3
+2|B,A|Beatrice rubs the olive curtains between her fingers, pricing them|4-8
+2|B,A|Beatrice stops in front of a framed wedding photograph on the shelf|9-12
+C|B|Beatrice says it to the photograph, not to her daughter|13
+G|D,B,A|David serves drinks and sits close beside Amara|14-15
+C|B|Beatrice praises David in order to wound Amara|16
+C|A|Amara lowers her head|
+C|D|David's smile goes; he puts his glass down|17
+2|B,D|Beatrice stares at him in shock; he holds her look with respect|18-19
+C|A|Amara looks up at David as if seeing him for the first time|
+=22|bed|low bedside lamp|A:a white cotton nightdress;D:a grey T-shirt
+2|A,D|Amara folds a shirt with sharp movements while David stands by the bed|1-4
+2|A,D|Amara refolds the same shirt, her back half turned|5-10
+C|D|David sits down on the bed and says it quietly|11
+C|A|Amara flinches|12
+2|D,A|David tries one careful step further|13
+C|A|Amara answers with complete conviction, and does not hear herself|14
+I||A man's hand holds a woman's hand on a bedspread, her fingers stiff|15
+2|A,D|Side by side on the edge of the bed, not looking at each other|16-17
+C|A|Amara asks it too casually|18
+C|D|David jokes, smiling|19
+C|A|Amara is not smiling; an idea has arrived behind her wet eyes|20
+=23|mkitchen|slanting late afternoon sun|A:a plain white blouse and olive skirt, barefoot;M:an orange printed boubou with an apron
+W|M,A|Margaret washes dishes and Amara dries, a small radio playing on the windowsill|
+I||A deep cobalt blue ceramic bowl on a drying rack, sunlight inside it|
+C|A|Amara turns the blue bowl in a cloth, staring at Margaret's back|
+X|A|Amara's eyes as she decides|
+M|A|Amara holds the blue bowl out at chest height over the tiled floor|
+I||A blue bowl in mid-air just below a woman's open hands|
+W||A cobalt blue bowl explodes on a tiled floor, pieces flying in every direction|
+C|A|Amara is not looking at the floor; she stares at Margaret's face with terrible hunger|
+C|M|Real pain crosses Margaret's face as she looks down|
+C|M|Margaret's eyes move and she sees Amara's bare feet|1
+O|A|From above, Amara stands barefoot in a ring of sharp blue pieces, unable to move|2
+I||An older woman's hands put a pair of worn slippers down in front of bare feet, among blue shards|3
+2|A,M|Amara and Margaret stand with the broken bowl between them|4-5
+M|M|Margaret sweeps with her back turned a little too long|
+C|A|Amara, standing in the older woman's slippers, whispers|6
+C|M|Margaret looks up, wet-eyed and smiling|7-8
+I||The largest cobalt blue shard sits safely on a kitchen shelf|
+=24|mkitchen|soft morning light|D:a blue work shirt;R:a yellow T-shirt and dungarees
+W|R,E,M,D|Margaret, Ruth and Elizabeth plan round the kitchen table while David drinks tea|1-3
+2|R,M|Ruth has a bright idea; Margaret raises one finger|4-5
+2|D,M|David thanks his mother, meaning it|6-7
+C|R|Ruth's brightness slips|8-10
+C|M|Margaret offers it like a proverb she has just made up|11
+@apt|evening lamplight|A:a loose olive house dress;D:a blue work shirt
+2|D,A|David asks carefully from the kitchen doorway; Amara looks up from her sketches|12-15
+=25|dining|candlelight and warm evening lamps|A:a simple emerald dress;D:a dark shirt;M:a wine-coloured boubou;R:a pink blouse
+W|A,D,M,S|A quiet, beautifully set table with candles, everybody a little too careful|1-2
+I||A child's crayon card shows a woman with long hair and a little girl under a smiling sun|3
+2|T,A|Tara leans in proudly while Amara holds the card|4
+M|M|Margaret carries in a small white cake with a single candle, her face lit from below|5-6
+C|A|Amara stares at the flame, hypnotised|
+@child|dim bluish memory light, one match flame|
+M|YA|Young Amara sits alone at a dark kitchen table with a lit matchstick pushed into a slice of bread, eyes closed, lips moving|
+C|YA|Young Amara blinks through smoke, the match just blown out|
+@dining|candlelight and warm evening lamps|A:a simple emerald dress;D:a dark shirt;M:a wine-coloured boubou;R:a pink blouse
+C|M|Margaret speaks softly over the candle|7
+C|R|Ruth raises her camera without thinking|
+C|A|Amara's head snaps up, exposed|8-10
+2|D,A|David reaches toward Amara; she pulls her arm away|11
+MC|A|Amara is on her feet, words spilling out|12
+G|M,E,A|Margaret and Elizabeth look up at Amara, bewildered|13-15
+C|A|Amara's voice cracks as she says it, candle flame shaking in front of her|16
+2|S,A|Samuel half rises with a hand out; Amara turns on him|17-18
+C|A|Amara faces Ruth and says the worst one|19
+C|R|Ruth's eyes fill|20
+2|A,D|David stands; Amara rounds on him|21-24
+I||A small child's hand slides a crayon card back across a tablecloth|
+C|M|Margaret takes a breath and sets a line|25
+W|A,D|Amara grabs her bag and leaves the glowing room|26-28
+I||A birthday candle burns on an untouched cake beside an empty chair|
+2|M,R|Margaret blows out the candle while Ruth deletes a photograph from her camera|
+=26|bed|a single harsh lamp|A:the emerald dress, barefoot;D:a dark shirt, collar open
+2|A,D|Amara wrenches off her earrings at the mirror; David stands in the doorway|1-3
+C|D|David stays calm and fair|4
+2|A,D|Amara searches for evidence and finds none|5-9
+C|D|David finally says it plainly|10-11
+C|A|Amara hears only one thing|12
+C|D|David shakes his head, tired|13
+2|A,D|Amara throws it at him; he answers without blinking|14-15
+C|D|David sits down on the bed, worn out|16
+W|D|David sits alone on the sofa in the dark sitting room, a closed bedroom door behind him|
+=27|mkitchen|grey morning light|R:a big grey jumper;D:yesterday's dark shirt
+W|M,R,E|A subdued breakfast; Ruth pushes food around her plate|1-4
+2|D,M|David stands with a laptop charger in his hand, ashamed; Margaret pulls out a chair|5-7
+C|M|Margaret holds his eye across the table|8-9
+C|M|Margaret counts it out on her fingers, tender and firm|10
+C|R|Ruth sends a message and watches a screen that does not answer|
+=28|office|soft neutral daylight|A:a buttoned charcoal blouse;D:a white shirt
+W|A,D,ME|David and Amara sit at opposite ends of a sofa facing Mrs. Etim|1-3
+2|ME,A|Mrs. Etim leans forward slightly; Amara's arms are folded|4-8
+C|A|Amara says it as if it were the weather|9
+2|ME,A|Mrs. Etim asks lightly; Amara shrugs|10-11
+C|ME|Mrs. Etim watches Amara with quiet attention|12
+C|A|Amara answers fast, then slower|13-15
+C|ME|Mrs. Etim lays it out with two open hands|16
+2|D,ME|David jumps in; Mrs. Etim raises one gentle hand|17-18
+C|A|Amara looks at the floor, honest for the first time|19-20
+2|A,ME|Amara looks up, testing|21
+C|ME|Mrs. Etim answers without hurry|22
+=29|veranda|gentle afternoon sun|A:a cream shirt and jeans;T:a yellow cotton dress;R:a denim shirt
+W|T,A|Tara runs down veranda steps toward a parked car, then remembers and slows|1-2
+2|T,A|Tara stands at the car window with a school project in her arms|3-4
+C|T|Tara asks it straight|5
+M|A,T|Amara opens the car door and crouches to Tara's height|6-8
+C|T|Tara is not accusing, only puzzled|9
+C|A|Amara apologises to a child, eyes shining|10-12
+M|R|Ruth stands in the doorway with a polite smile that does not reach her dimples|13
+2|A,R|Amara and Ruth face each other with the veranda steps between them|14-19
+C|R|Ruth says it quietly|20
+C|A|Amara does not defend herself|21-22
+W|A|Amara stands alone in the yard, the door still open behind Ruth|
+=30|dining|clear afternoon light, white flowers|A:a white dress;D:a white shirt;M:a white lace boubou;E:a white blouse;S:a white shirt;R:a white dress
+I||A framed portrait of a kind-faced Nigerian man in his fifties on a sideboard with white flowers|
+2|A,M|Amara offers a small flower arrangement; Margaret accepts it with both hands|1-2
+2|E,A|Elizabeth greets Amara with careful politeness|3-4
+G|S,E,R|Samuel mimes being glued to a dining table while his sisters cry with laughter|
+C|M|Margaret touches the frame of the portrait|5-6
+2|A,M|Amara asks a real question, low|7-9
+G|E,S|Elizabeth and Samuel accuse each other across the food|10-12
+C|M|Margaret looks round at her children|13
+2|E,M|Seen through a doorway, Elizabeth murmurs in Margaret's ear|14
+C|A|Amara freezes in the corridor, her face closing|
+2|D,A|David catches up with Amara at the front door, her bag already on her shoulder|15-20
+C|D|David offers it simply|21
+M|A,E|Amara stands in the kitchen doorway, terrified and doing it anyway|22
+2|E,A|Elizabeth, startled, holds out her phone to show a message|23-26
+C|E|Elizabeth is kind and direct|27
+W|A,M,S,R|Amara sits back down at the table, quiet, and stays|
+=31|beat|low, dusty afternoon light|A:the white dress from lunch
+2|B,A|Beatrice waits with folded hands; Amara comes in with a folder|1-3
+I||A full, unopened pack of tablets in a woman's hand|4
+2|A,B|Amara holds up the pack; Beatrice waves it away|5-7
+C|B|Beatrice delivers the prophecy|8
+C|A|Amara looks at her mother as if hearing her for the first time|9-10
+C|A|A new thought opens in Amara's face|11-13
+W|A|Amara stands among old furniture, dust in the light, suddenly a visitor|
+@car|golden late sun, wind|A:a white dress
+M|A|Amara drives with the window down, braids blowing, singing with the radio|
+=32|board|cool bright daylight|A:a sharp ivory suit;I:a bold blue printed dress
+W|A,I|Amara presents to six board members at a long polished table, a mood board behind her|
+MC|A|Amara speaks with calm fire|1
+@bkitchen|dull kitchen light|
+M|B|Beatrice reaches for a pot on a high shelf and stops, one hand on the wall, blinking|
+@board|cool bright daylight|A:a sharp ivory suit
+C|A|Amara gestures toward a sketch of a single chair|2
+@bkitchen|dull kitchen light|
+I||A thin hand slides down a kitchen wall beside a full pack of tablets, a tap running|
+I||A metal pot lies rolling on a kitchen floor under a running tap|
+@board|cool bright daylight|A:a sharp ivory suit
+M|CB|Chief Mrs. Bassey rests her chin on her hand, intrigued|3
+C|A|Amara looks at the empty chair in her own drawing|4
+I||A phone lights up silently inside a dark handbag|
+=33|er|harsh white hospital light|E:a pressed white nurse's uniform;B:a loosened house wrapper;S:a wrongly buttoned patterned shirt
+W|B,MO|Hospital doors burst open; Beatrice is wheeled in on a trolley while Mrs. Okon runs behind with one slipper|
+C|E|Elizabeth looks up from the nurses' station and recognises the face|
+2|E,B|Elizabeth bends close to Beatrice, tucking her wrapper round her before anything else|1-3
+C|E|Elizabeth looks at a monitor and gives an order without raising her voice|4
+@corridor|cold fluorescent light|S:a wrongly buttoned patterned shirt
+M|S|Samuel runs down a corridor with a phone held out on speaker|5-7
+O|S,B|Samuel looks through a glass panel at Beatrice on the bed|
+2|S|Samuel pushes a bank card across a payment window toward a clerk|8-9
+C|S|Samuel thinks about the question, and answers|10
+=34|corridor|dim night hospital light|A:the ivory suit, creased, barefoot;D:a dusty work shirt;E:a white nurse's uniform;M:a grey shawl over a printed boubou
+W|A|Amara runs the length of a hospital corridor with her shoes in her hand|
+2|D,A|David catches Amara by the shoulders|1-3
+C|A|Amara's guilt pours out|4
+2|E,A|Elizabeth pulls off her gloves and explains, calm and exact|5
+I||A woman's hand grips a nurse's wrist|6-7
+C|A|Amara asks it like a child|8
+C|E|Elizabeth is honest, then almost smiles|9
+O|A,M|Through the glass, Margaret sits awake in a plastic chair beside the bed, a shawl round her shoulders|10-11
+2|A,D|Amara reaches for her purse; David closes his hand over hers|12-15
+C|E|Behind Amara's back, Elizabeth and David exchange a look|
+2|E,D|Elizabeth and David argue in whispers under a flickering light|16-18
+C|D|David watches his wife through the glass and says nothing|
+=35|ward|blue light before dawn|M:a grey shawl over a printed boubou;B:a pale hospital gown, no headscarf;A:the creased ivory suit under a blanket
+W|M,B,A|Blue pre-dawn ward; Beatrice in bed, Margaret beside her peeling an orange, Amara asleep in the corner|
+I||An orange peel comes away in one long ribbon in an older woman's hands|1-2
+2|B,M|Beatrice gropes for her pillow and Margaret moves it only once she has reached|
+C|B|Beatrice narrows her eyes|3-5
+C|M|Margaret tells it to the orange|6
+2|B,M|The two mothers in blue light, a gap of one arm's length between them|7-8
+C|B|Beatrice says it flatly, then hears it|9
+C|M|Margaret answers simply|10
+I||A thin hand lies palm up on a hospital blanket; another places a piece of orange in it|
+C|A|In the dark corner, Amara's eyes are open and wet; she closes them|
+=36|dining|flat grey morning light|A:a plain black dress;D:a grey shirt;M:a brown printed boubou;S:a dark patterned shirt;R:a grey dress;E:a navy blouse
+M|A|Amara climbs the veranda steps with an empty food flask and stops at the sound of voices|1-2
+P|M,E,S,R|Five faces at the table turn and rearrange themselves into smiles|3
+2|A,S|Amara smiles back, perfectly pleasant|4-5
+2|R,A|Ruth takes the flask, too quickly|6-7
+C|A|Nobody is looking at her; Amara stands beside the family photographs, a phone in her hand|
+X||A thumb presses a red record button on a phone|
+I||A phone slides behind a framed portrait of a kind-faced man on a sideboard|
+2|R,A|Ruth hands over a steaming flask|8-9
+2|D,A|David offers; Amara holds his eye half a second too long|10-11
+I||A sliver of a phone glows red behind a framed portrait while blurred figures sit down again beyond it|
+=37|car|dim green underground light|A:a plain black dress
+W|A|Amara sits in a locked parked car, seen through a rain-specked windscreen|
+C|A|Amara holds the phone to her ear like a shell, eyes unfocused|1-4
+X|A|Amara jerks the phone away from her ear|
+C|A|Relief spreads across Amara's face, and it is dreadful|5
+C|A|Amara laughs with her wrist pressed to her mouth as the laugh turns into crying|6
+I||A phone lies on a car seat, its audio progress bar barely begun|
+=38|corridor|harsh hospital daylight|A:a grey fitted dress;D:a blue shirt;B:her brown wrapper and tightly tied headscarf
+2|A|Amara holds a bank card at a glass payment window, a clerk shaking her head on the other side|1-3
+C|A|Amara listens to the names|4
+I||A long paper receipt comes through a slot into a woman's hand|
+C|A|Slowly, everything falls into place on Amara's face|
+@ward|flat hospital daylight|A:a grey fitted dress;B:her brown wrapper and tightly tied headscarf
+2|B,A|Beatrice sits dressed on the bed, reading a receipt at arm's length|5-7
+C|B|Something that had been open in Beatrice's face closes|8
+I||A receipt folded into a very small square is pressed into a younger woman's palm|
+@corridor|harsh hospital daylight|A:a grey fitted dress;D:a blue shirt
+W|D,A|David comes smiling down the corridor with car keys; Amara holds up a crumpled receipt|9
+2|D,A|David's smile is gone; Amara is icy calm|10-12
+C|A|Amara keeps her voice down, which is worse|13
+C|D|David admits it|14-16
+C|A|Amara says the words and watches his face|17
+C|D|David goes completely still|18
+W|A,D|Amara walks away toward the light at the end of the corridor, David small behind her|19
+=39|dining|hard bright Sunday light, deep shadows|@1
+W|M,E,S,R|Sunday lunch in progress; the family looks up, glad|
+M|A,D|Amara walks in ahead of David and does not sit|1-2
+C|A|Amara scans their faces one by one|3-4
+C|A|Amara throws the question down like a challenge|5
+2|D,A|David steps close, pleading|6
+L|A|Amara lifts the phone in front of the whole table|7
+M|M|Margaret rises slowly at the head of the table|8
+X||A thumb presses play on a phone held over a table of food|
+G|E,S,R|The family listens to its own voices, spoons still in their hands|9-12
+P|M,E,S,R|Nobody looks guilty; they look robbed|
+C|R|Ruth speaks first, in disbelief|13
+2|E,T|Elizabeth sends Tara out; Tara looks back at Amara from the door|14
+C|R|Ruth's voice climbs as she understands|15
+C|A|Amara holds the phone like a shield|16
+C|S|Samuel throws his hands out, hurt|17
+2|A,E|Amara and Elizabeth face each other across the table|18-20
+C|M|Margaret asks one quiet question|21-23
+C|A|Amara lifts her chin, less certain|24
+C|M|Margaret nods, as if something she feared has been confirmed|25
+C|A|Cornered, Amara reaches for the cruellest thing in the room|26
+I||A framed portrait of a kind-faced man looks out from a sideboard, the table blurred in its glass|
+I||An older woman's hand is laid flat on a tablecloth|
+2|R,M|Ruth is on her feet shaking; Margaret stops her with a word|27-30
+MC|M|Margaret stands very straight, a principal and a widow|31
+C|A|Amara looks frightened, and not of them|
+C|M|Margaret draws the line with tears in her eyes|32
+C|A|Amara waits for triumph, and it does not come|
+W|A|Amara walks out past an empty chair and a clean plate|
+=40|veranda|blinding afternoon glare|@1
+M|A|Amara stabs a key at a car door and keeps missing|1-2
+C|D|David is crying, and she has never seen it|3-4
+C|D|David says it slowly, each word costing him|5
+C|A|Amara has no words at all|
+C|D|David wipes his face with his sleeve, exhausted|6
+2|A,D|Amara and David stand on either side of the car|7-9
+C|D|David tries to be exact, holding out the keys|10
+C|A|Amara hears only one sentence of it|
+=41|bed|a single lamp, deep shadows|A:the charcoal dress, creased
+W|A|Amara packs a suitcase on the bed, fast and badly|
+@child|dim bluish memory light, soft edges|
+I||A man's hands fold shirts into a brown travelling bag|
+2|TA,F|Teenage Amara stands in a doorway holding a school report; her father does not look up from his bag|1
+@bed|a single lamp, deep shadows|A:the charcoal dress, creased
+C|A|Amara finds she has packed one of David's shirts and breathes in the collar|
+I||A man's blue shirt is laid carefully on a pillow|
+@apt|dark, one last lamp|A:the charcoal dress, creased
+M|A|Amara stands before a shelf holding a wedding photograph and a small blue jewel box|
+C|A|Amara reads a message, whispers, and turns off the phone|2
+I||Two clean plates stand side by side in a dark drying rack|
+=42|bdoor|a bare porch bulb at night|A:the charcoal dress under a thin cardigan;B:a faded nightdress and headscarf
+2|B,A|Beatrice opens the door in her nightdress and sees the suitcase|
+C|B|Beatrice could say anything; she says this|1
+C|A|Amara nods, having hoped for some other sentence|2
+@oldroom|a single bare bulb|A:the charcoal dress
+O|A|From above, Amara lies in her clothes on a narrow bed among stacked boxes|
+=43|flat|low lamp, late night|D:the white shirt, untucked;S:a faded football shirt
+W|D,S|David sits on the floor against a sofa; Samuel puts a plate of fried plantain in front of him|
+C|D|David pushes the plantain away|1
+2|D,S|The brothers sit shoulder to shoulder on the floor|2-5
+C|D|David rubs his face and tries to explain it|6-7
+2|D,S|David looks sideways at his brother|8-9
+C|S|Samuel says it carefully|10
+2|D,S|They almost laugh|11-14
+I||A man's hand finally takes one slice of fried plantain from a plate|15
+=44|dining|one low lamp over an uncleared table|M:the deep green boubou, no beads;R:a pale nightdress
+W|M,R|Margaret sits alone at the head of an uncleared table with her husband's portrait in her lap|1
+2|M,R|Ruth stands behind her chair, protective|2-4
+C|M|Margaret looks at the empty chairs|5
+2|M,R|Ruth has sat down close; Margaret speaks to the portrait|6-7
+C|M|Margaret is honest with herself, half smiling|8
+2|R,M|Ruth asks; Margaret takes her time|9-10
+I||A young woman's hand reaches for one clean plate on a messy table|11
+C|M|Margaret looks at the plate|12
+=45|studio|flat grey daylight|A:the creased charcoal dress;I:a yellow printed top
+2|A,I|Amara measures a window with a tape while Ine watches from her desk|1-3
+C|A|Amara declares victory in yesterday's clothes|4
+2|I,A|Amara opens her mouth and nothing comes; she sinks onto a roll of carpet|5
+C|A|Amara tells it, unravelling|6
+2|I,A|Ine cannot believe what she has heard|7-9
+C|A|Amara's eyes spill over|10
+2|I,A|Ine sits down beside her on the carpet roll|11-12
+C|I|Ine tells her the truth with love|13
+C|A|Amara asks the old question|14
+C|I|Ine turns it round|15
+C|A|It is the most frightening thing Amara has ever heard|
+C|I|Ine adds the last thing gently|16
+W|A,I|Amara folds over her own knees while Ine's hand rests on her back|17-21
+=46|beat|changing plain light|A:a faded house dress;B:a faded wrapper
+I||A younger hand counts tablets into an older palm|
+W|A,B|Amara sweeps while Beatrice points at a corner from her chair|
+W|A,B|Mother and daughter eat at a bare table without speaking, a clock on the wall|
+2|MO,B|Mrs. Okon beams at the door with a covered bowl; Beatrice blocks the doorway|1-4
+W|MO|Mrs. Okon carries her bowl away across a dark yard|
+2|A,B|Amara has stopped chewing|5-6
+C|A|Amara stares at the closed door, seeing it from the outside at last|
+2|A,B|Amara presses the question; Beatrice picks up her spoon|7-9
+M|B|Through a half-open door, Beatrice laughs into a phone on her bed, young for a moment|10
+2|A,B|Amara pushes the door; Beatrice hides the phone against her chest|11-12
+I||A phone lies face up on a bedspread, a call still connected|
+2|A,B|Beatrice smooths the bedsheet over and over|13-16
+C|A|Amara grips the door frame|17-18
+=47|oldroom|one bare bulb, rain at the window|A:a faded house dress
+W|A|Amara pulls a dusty box down from a stack in a tiny bedroom|
+I||A soft brown school notebook at the bottom of a box of old uniforms|
+O|A|From above, Amara sits on the floor with an open notebook and a glowing phone side by side|
+C|A|Amara reads a line aloud, almost laughing, almost not|1
+I||A sheet of old drawing paper is unfolded from the back of a notebook|
+I||A child's crayon drawing of a house full of smiling people, soft with creases|
+@child|dim bluish memory light, clear at last|
+2|YA,YB|Young Amara holds up a drawing; a younger Beatrice counts coins with a phone on her shoulder|2-3
+C|YB|A younger Beatrice looks frightened of the coins|
+2|YA,YB|Young Amara stands with her plate beside a table of eating adults|4-5
+W|YA|Young Amara sits on a stool by the kitchen door with a plate on her knees, watching a bright room from the dark|
+@oldroom|one bare bulb, rain at the window|A:a faded house dress
+C|A|Amara turns the drawing over, and goes very still|
+C|A|Amara looks at the crayon house, understanding what she was given|
+=48|oldroom|one bare bulb, the rain stopped|A:a faded house dress;B:a faded nightdress
+M|A|Amara sits on the narrow bed with a phone in one hand, the crayon drawing on the blanket|
+X||A thumb presses play on a paused recording|
+C|A|Amara holds her own elbows and listens|1
+C|A|Amara shuts her eyes at David's voice|2
+M|A|Amara sits motionless, the phone on the blanket in front of her|3-4
+C|A|Amara hears Ruth, and looks down in shame|5-7
+X|A|Amara leans toward the phone, afraid it has ended|
+C|A|Amara's hand goes to her mouth|8
+C|A|Tears run over Amara's fingers|9
+I||A phone glows on a blanket beside a child's drawing of a smiling house|10
+C|A|Amara stops breathing to hear better|11
+@dining|soft remembered lamplight|T:a yellow cotton dress
+M|T|Tara walks round a long table with a stack of plates|12-13
+C|T|Tara holds one last plate against her chest, asking|14
+I||A clean white plate is set down in front of an empty chair|15
+@oldroom|one bare bulb|A:a faded house dress;B:a faded nightdress
+M|A|Amara breaks down completely, holding on to the edge of the bed like a child|
+W|A|Amara curled on the narrow bed, the phone still playing beside her|
+M|B|In a dark corridor, Beatrice stands with one hand on the wall, listening, her lips moving silently|
+I||An older woman's hand lifts to push a door, stops, and falls|
+W|B|Beatrice sits on her bed in the dark with her eyes wide open|
+=49|office|soft morning light|A:a simple white shirt
+2|A,ME|Amara sits alone on the sofa with an old notebook on her knees|1-2
+C|A|Amara puts the notebook on the low table|3-4
+2|ME,A|Mrs. Etim looks at the notebook without touching it|5-6
+I||A page of a child's careful handwriting in an old notebook, blurred|
+C|A|Amara stares at her own small handwriting|7
+2|ME,A|Mrs. Etim asks and leaves room|8-13
+C|A|Amara struggles with it|14-15
+C|A|Amara says the thing she has never said|16-17
+C|ME|Mrs. Etim leans closer|18-19
+C|ME|Mrs. Etim says it almost in a whisper|20
+C|A|Amara weeps without covering her face|
+2|ME,A|Mrs. Etim passes her a tissue|21-23
+=50|oldbed|calm afternoon light|A:a cream dress;B:a faded wrapper and blouse
+W|B,A|Beatrice sits on her bed sorting laundry, a packed suitcase by the door, Amara opposite her|
+I||A creased crayon drawing is laid on top of folded laundry|1
+2|A,B|Beatrice's hands have stopped moving|2-5
+C|A|Amara begins, calm and brave|6-8
+C|B|Beatrice bristles|9-11
+2|A,B|Amara does not rise to it|12-13
+C|A|Amara tells her what it was like|14
+C|B|Beatrice folds a towel as if it had insulted her|15-16
+C|A|Amara says the simplest sentence in the film|17
+C|B|Beatrice looks at her and cannot answer|18
+2|B,A|Mother and daughter, one small bed apart|19-20
+C|B|Beatrice looks away to the window|21-22
+C|B|Beatrice looks at the drawing, and decides to tell her|23
+C|A|Amara had not known|
+C|B|Beatrice says it to her own hands|24
+2|A,B|It lands between them|25-26
+I||An older thumb presses the edge of a creased drawing flat|
+C|B|Beatrice confesses to listening|27
+C|B|Beatrice's voice starts to go|28-29
+C|B|Beatrice looks her daughter in the face at last|30
+C|B|Beatrice says it, and breaks|31
+2|A,B|Amara moves her chair until their knees almost touch|32-34
+C|A|Amara tells her what she has understood|35
+2|B,A|Beatrice asks about the other mother|36-37
+C|B|Beatrice gives something away, and it costs her|38
+M|A|Amara stands with her hand on the suitcase|39-40
+C|B|Beatrice offers the only thing she knows how to offer|41-43
+C|A|Amara sees it for what it is|44
+2|B,A|Amara takes two plates from a shelf with her back turned|45-47
+C|A|Turned away, Amara smiles|
+=51|office_block|golden late sun|A:a cream dress;D:a blue linen shirt
+W|D|A finished office block with one wide window blazing with light; David waits on a low wall outside|
+2|A,D|They stand facing each other and do not know what to do with their arms|1-2
+2|D,A|They look up at the window together|3
+W|A,D|They sit on the low wall with an honest gap between them|
+C|A|Amara asks not to be helped|4
+C|A|Amara makes no excuse for herself|5
+C|D|David looks at his hands|6
+2|A,D|Traffic and birds; neither looks at the other|7-9
+C|D|David remembers it, bread and all|10
+C|A|Amara uncovers her face and goes on|11
+2|D,A|David asks for his turn|12-13
+C|D|David admits what he was really afraid of|14
+2|A,D|They look at each other properly|15-17
+C|A|Amara answers in their own language|18
+C|D|David laughs in spite of himself and wipes his eyes|
+C|A|Amara wants no credit for it|19
+C|D|David confesses the two plates|20
+I||Two hands lie side by side on a sunlit wall; a little finger moves over another|
+2|D,A|David and Amara, close now|21-22
+W|A,D|From behind, two small figures on a wall as the sun pours through the window|
+=52|veranda|soft afternoon light|B:her best purple wrapper and matching headtie;M:a yellow printed boubou
+2|M,B|Margaret opens her front door to find Beatrice on the step, gripping a handbag with both hands|1-2
+C|B|Beatrice says the sentence she rehearsed all the way here|3-4
+C|B|Beatrice pushes on|5
+C|B|Beatrice remembers the wedding morning|6
+C|M|Margaret's eyes fill, and she does not interrupt|
+C|B|Beatrice describes looking for the culprit|7
+C|B|Beatrice's chin trembles, and she is furious with it|8
+C|M|After a long moment, Margaret asks something else entirely|9
+C|B|Beatrice's face comes slowly apart|10
+M|M|Margaret opens the door wide and stands to one side|11
+P||A long table and warm yellow walls seen through an open front door|
+C|B|The old answer is ready in Beatrice's mouth, and she lets it go|12
+I||A worn sandal steps over a threshold|13
+=53|veranda|blue evening, one warm porch lamp|A:a simple blue dress;M:an indigo boubou and shawl
+W|M,A|Margaret and Amara sit side by side on a veranda in the evening breeze|1-3
+C|A|Amara makes herself begin|4-5
+C|A|Amara confesses to the bowl|6-7
+2|A,M|Amara stares; Margaret almost smiles|8-10
+C|M|Margaret says it without blame|11
+2|M,A|Margaret turns to her, curious and kind|12-14
+C|A|Amara goes on, ashamed|15
+C|M|Margaret does not pretend it did not hurt|16-17
+2|A,M|Amara grips the edge of her chair|18-20
+C|A|Amara says exactly what she did|21
+C|M|Margaret looks out at the dark garden|22
+2|A,M|They almost laugh|23-24
+C|A|Amara repeats the words she heard|25
+C|M|Margaret closes her eyes|
+C|A|Amara asks about the sentence she has carried for months|26
+C|M|It comes back to Margaret, and her face changes|27
+C|A|Amara sits very still|
+C|M|Margaret confesses her own mistake|28
+2|A,M|Two women who have each been wrong|29-31
+2|M,A|Margaret turns fully toward Amara|32-33
+I||An older hand is offered palm up on the arm of a chair, and a younger one takes it|34
+C|A|Amara asks what she has wanted to know since the wedding|35-37
+C|M|Margaret answers as if it were the easiest question in the world|38
+C|A|Amara begins to cry|
+C|M|Margaret asks first|39
+2|M,A|They hold each other, tentative and real, under the porch lamp|
+=54|veranda|bright Sunday morning sun|A:a soft yellow dress;D:a white linen shirt
+2|A,D|Amara stands at the gate with David, laughter coming from inside the house|1-2
+W|A|Amara walks up the veranda steps alone|
+@dining|warm Sunday noon light|A:a soft yellow dress;D:a white linen shirt;M:a sunflower-yellow boubou;E:a green blouse;S:a red patterned shirt;R:a white blouse;T:a blue cotton dress
+P|E,S,R|The family falls silent and turns, not smiling yet|
+C|A|Amara cannot help it; her eyes go to the table before any face|
+I||A clean white plate waits in front of an empty chair in warm sunlight|
+C|T|Tara explains it as a plain fact|3
+M|A|Amara holds on to the back of the chair|4
+C|A|Amara tells them everything, sparing herself nothing|5-6
+C|R|Ruth's head comes up|7
+C|A|Amara says it to Ruth|8
+2|A,E|Amara turns to Elizabeth|9-12
+2|A,S|Amara turns to Samuel, who hides behind a joke|13-14
+C|A|Amara admits the truth about pretending|15
+2|R,A|Ruth stands across the table, arms round herself|16-20
+2|T,A|Tara climbs down and holds out a folded card|21
+I||A crayon drawing of a long house full of windows, a face in each, and a woman with long hair in the open doorway|22-23
+C|A|Amara presses the card to her chest with both hands|
+M|M|Margaret speaks at last from the kitchen doorway|24
+M|A|Amara pulls out the empty chair and sits all the way back in it|
+G|M,S,R|Margaret holds out a spoon of rice while everybody pretends not to watch|25
+C|A|Amara, crying and smiling, says yes|26
+=55|studio|joyful bright daylight|A:a coral blouse;I:a turquoise printed dress;R:a denim jumpsuit
+2|A,I|Amara and Ine scream and hug, papers flying|1-2
+MC|A|Amara holds the phone away from her ear, laughing|3-7
+C|A|Amara gives permission, and means it|8-12
+2|A,R|Ruth stands in the studio with her camera bag, unsure; Amara hands her a folder|13-15
+2|A,R|They circle each other with jokes|16-17
+C|R|Ruth turns serious|18
+C|A|Amara leaves the door open|19
+W|A,R|Two women bend over drawings at a big table, already arguing about light|
+=56|apt|cosy evening lamplight|A:an oversized jumper, hair tied up;D:a dusty work shirt
+W|A|Amara works among sketches covering the coffee table, exhausted|
+I||A phone rings among pencils and sketches|
+C|A|Amara reaches to silence it, stops, and answers|1-5
+C|A|Amara surprises herself|6-10
+2|D,A|David walks in with a toolbox and finds her smiling at nothing|11-15
+2|A,D|Amara sees how tired he is|16-19
+I||Two plates are set down side by side among the sketches|
+=57|lobby|airy natural light|A:an elegant ivory dress;I:a gold printed dress;R:a black jumpsuit;S:a cobalt suit;E:a lilac dress;T:a white dress;B:her purple wrapper and headtie;MO:a bright green lace outfit
+W|A,I|A finished hotel lobby of warm wood and burnt-orange curtains, one chair facing the entrance; Amara and Ine walk through it|
+2|R,A|Ruth raises her camera; Amara turns to the window|1-2
+C|A|Amara smiles straight into the camera|
+C|R|Ruth touches the burnt-orange curtain and recognises it|3
+C|A|Amara answers across the lobby|4
+2|R,A|Ruth stops one step away from her|5
+2|A,R|Amara opens her arms and they hold on to each other|6-7
+2|S,A|Samuel arrives with too many flowers|8-11
+2|E,A|Elizabeth hands Amara a handwritten note|12
+2|T,A|Tara inspects the ceiling, impressed|13-14
+W|B,MO|Beatrice stands at the entrance in her best clothes with Mrs. Okon beaming behind her|15-18
+2|A,B|Amara offers her mother her arm|19
+=58|lobby|warm evening light, soft lamps|A:an elegant ivory dress with an antique gold flower brooch;D:a dark suit;M:a gold lace boubou;B:her purple wrapper and headtie;R:a black jumpsuit
+W|A,D|A glamorous opening reception; a hotel manager at a microphone gestures toward Amara|1
+C|A|Amara does not look down while people applaud her|
+C|M|Margaret sees her old brooch and touches her own collar|
+2|M,B|The two mothers stand side by side in the crowd|2-4
+C|B|Beatrice opens her mouth, and closes it|
+G|A,B,M|Amara shows both mothers the single chair by the entrance|5
+C|B|Beatrice starts the old sentence, and hears it|6
+C|B|Beatrice begins again, and looks at the room properly|7-8
+C|A|Amara is still, surprised|9
+@lobbyout|blue dusk outside glass doors|A:an elegant ivory dress with an antique gold flower brooch;B:her purple wrapper and headtie
+2|B,A|Mother and daughter stand outside the glass doors|10-13
+C|B|Beatrice looks at her daughter's face|14
+C|A|Amara lets the words matter|15
+2|A,B|They hug awkwardly, all elbows|
+@lobby|warm evening light, soft lamps|A:an elegant ivory dress with an antique gold flower brooch;D:a dark suit
+2|D,A|David finds Amara among the lights|16-18
+C|A|This time she believes him|19
+=59|dining|warm Sunday noon light|A:a bright orange dress;D:a blue shirt;M:a pink printed boubou;E:a cream blouse;S:a green patterned shirt;R:a yellow dress;T:a blue cotton dress
+M|A|Amara climbs the steps toward an open door, voices inside carrying on without a pause|
+I||A cobalt blue bowl mended with crooked gold lines, one small chip missing, full of fresh salad|1-2
+2|M,A|Margaret takes the mended bowl as if it were new|3-4
+G|S,E|Samuel inspects the salad like a judge while Elizabeth pushes him into a chair|5-7
+2|T,A|Tara runs up to Amara|8-9
+2|A,M|Amara half rises to help; Margaret holds up one hand|10-11
+2|A,R|Amara fixes her braids; Ruth lifts the camera with a grin|12-14
+W|A,D,M,S|The whole family crowds together for a photograph while Samuel pretends to be asleep|
+W|A,D,M,R|The second photograph, imperfect and joyful, everybody laughing|
+2|A,M|Amara serves Margaret a spoonful of rice|15
+C|A|Amara smiles, unguarded|
+=60|apt|one warm lamp at night|A:an oversized white T-shirt;D:a white vest
+W|D,A|David and Amara sit on the floor against the sofa, eating cake from two plates|1-3
+C|A|Amara answers the phone without hesitating|4-5
+C|A|Amara says it, not planning to|6-8
+C|A|There is a silence on the line, then the answer reaches her|9
+2|D,A|David watches her smile|10-13
+C|A|Amara tells him what she used to believe|14-16
+C|A|Amara says what she is learning|17
+2|D,A|David kisses her forehead|18
+2|A,D|They bend over an old list on her phone|19-20
+X||A thumb presses delete on a phone|
+2|D,A|David nods at the last recording; Amara shakes her head|21-22
+I||A framed family photograph stands beside an old brown school notebook|
+I||A pen writes a line on a clean notebook page, the words too soft to read|
+2|A,D|Amara leans against David|23-26
+W|A,D|Seen through a window from outside, two people laughing in a small lit room|
+I||A framed photograph of a whole family crowded together, laughing, slightly out of focus|

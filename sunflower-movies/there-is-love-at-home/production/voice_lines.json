@@ -2386,13 +2386,21 @@
  {
   "id": "S22-001",
   "scene": 22,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You shouldn't have said that."
+ },
+ {
+  "id": "S22-002",
+  "scene": 22,
   "character": "DAVID",
   "source": "on screen",
   "cue": "",
   "text": "What?"
  },
  {
-  "id": "S22-002",
+  "id": "S22-003",
   "scene": 22,
   "character": "AMARA",
   "source": "on screen",
@@ -2400,7 +2408,7 @@
   "text": "To my mother."
  },
  {
-  "id": "S22-003",
+  "id": "S22-004",
   "scene": 22,
   "character": "DAVID",
   "source": "on screen",
@@ -2408,7 +2416,7 @@
   "text": "I don't like anyone talking to you that way."
  },
  {
-  "id": "S22-004",
+  "id": "S22-005",
   "scene": 22,
   "character": "AMARA",
   "source": "on screen",
@@ -2416,7 +2424,7 @@
   "text": "She'll think I've been talking about her."
  },
  {
-  "id": "S22-005",
+  "id": "S22-006",
   "scene": 22,
   "character": "DAVID",
   "source": "on screen",
@@ -2424,7 +2432,7 @@
   "text": "I only responded to what she said in front of me."
  },
  {
-  "id": "S22-006",
+  "id": "S22-007",
   "scene": 22,
   "character": "AMARA",
   "source": "on screen",
@@ -2432,7 +2440,7 @@
   "text": "She is my mother."
  },
  {
-  "id": "S22-007",
+  "id": "S22-008",
   "scene": 22,
   "character": "DAVID",
   "source": "on screen",
@@ -2440,7 +2448,7 @@
   "text": "Yes."
  },
  {
-  "id": "S22-008",
+  "id": "S22-009",
   "scene": 22,
   "character": "AMARA",
   "source": "on screen",
@@ -2448,7 +2456,7 @@
   "text": "She has done a lot for me."
  },
  {
-  "id": "S22-009",
+  "id": "S22-010",
   "scene": 22,
   "character": "DAVID",
   "source": "on screen",
@@ -2456,7 +2464,7 @@
   "text": "I'm not saying she hasn't."
  },
  {
-  "id": "S22-010",
+  "id": "S22-011",
   "scene": 22,
   "character": "DAVID",
   "source": "on screen",
@@ -2464,7 +2472,7 @@
   "text": "Both things can be true. Someone can provide for you and still hurt you."
  },
  {
-  "id": "S22-011",
+  "id": "S22-012",
   "scene": 22,
   "character": "AMARA",
   "source": "on screen",
@@ -2472,7 +2480,7 @@
   "text": "Can we not discuss my family?"
  },
  {
-  "id": "S22-012",
+  "id": "S22-013",
   "scene": 22,
   "character": "DAVID",
   "source": "on screen",
@@ -2480,7 +2488,7 @@
   "text": "I only wonder if that's why it's hard for you. With mine."
  },
  {
-  "id": "S22-013",
+  "id": "S22-014",
   "scene": 22,
   "character": "AMARA",
   "source": "on screen",
@@ -2488,7 +2496,7 @@
   "text": "Nothing is hard for me. My mother raised me with sense, that's all. I don't have a problem, David. I just see people clearly."
  },
  {
-  "id": "S22-014",
+  "id": "S22-015",
   "scene": 22,
   "character": "DAVID",
   "source": "on screen",
@@ -2496,7 +2504,7 @@
   "text": "All right."
  },
  {
-  "id": "S22-015",
+  "id": "S22-016",
   "scene": 22,
   "character": "AMARA",
   "source": "on screen",
@@ -2504,7 +2512,7 @@
   "text": "Were you ever afraid of your mother?"
  },
  {
-  "id": "S22-016",
+  "id": "S22-017",
   "scene": 22,
   "character": "DAVID",
   "source": "on screen",
@@ -2512,7 +2520,7 @@
   "text": "Sometimes when I'd done something silly. But not afraid that she'd stop loving me."
  },
  {
-  "id": "S22-017",
+  "id": "S22-018",
   "scene": 22,
   "character": "AMARA",
   "source": "on screen",
@@ -2520,7 +2528,7 @@
   "text": "Does she ever shout?"
  },
  {
-  "id": "S22-018",
+  "id": "S22-019",
   "scene": 22,
   "character": "DAVID",
   "source": "on screen",
@@ -2528,7 +2536,7 @@
   "text": "Mummy? You'd have to break something."
  },
  {
-  "id": "S22-019",
+  "id": "S22-020",
   "scene": 22,
   "character": "AMARA",
   "source": "on screen",

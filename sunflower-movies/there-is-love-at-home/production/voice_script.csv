@@ -297,25 +297,26 @@ S21-016,BEATRICE,needling,You're a good man. If only your wife would behave like
 S21-017,DAVID,"courteous, then firm","Mummy, Amara is doing well. I'd rather we didn't talk about her like that.",6.0
 S21-018,BEATRICE,needling,Ah. So I cannot correct my own daughter?,3.4
 S21-019,DAVID,"courteous, then firm",You can speak to her. Respectfully.,2.6
-S22-001,DAVID,"low, careful",What?,1
-S22-002,AMARA,"torn, vulnerable",To my mother.,1.3
-S22-003,DAVID,"low, careful",I don't like anyone talking to you that way.,3.9
-S22-004,AMARA,"torn, vulnerable",She'll think I've been talking about her.,3.0
-S22-005,DAVID,"low, careful",I only responded to what she said in front of me.,4.7
-S22-006,AMARA,"torn, vulnerable",She is my mother.,1.7
-S22-007,DAVID,"low, careful",Yes.,1
-S22-008,AMARA,"torn, vulnerable",She has done a lot for me.,3.0
-S22-009,DAVID,"low, careful",I'm not saying she hasn't.,2.1
-S22-010,DAVID,"low, careful",Both things can be true. Someone can provide for you and still hurt you.,6.0
-S22-011,AMARA,"torn, vulnerable",Can we not discuss my family?,2.6
-S22-012,DAVID,"low, careful",I only wonder if that's why it's hard for you. With mine.,5.1
-S22-013,AMARA,"torn, vulnerable","Nothing is hard for me. My mother raised me with sense, that's all. I don't have a problem, David. I just see people clearly.",10.3
-S22-014,DAVID,"low, careful",All right.,1
-S22-015,AMARA,"torn, vulnerable",Were you ever afraid of your mother?,3.0
-S22-016,DAVID,"low, careful",Sometimes when I'd done something silly. But not afraid that she'd stop loving me.,6.0
-S22-017,AMARA,"torn, vulnerable",Does she ever shout?,1.7
-S22-018,DAVID,"low, careful",Mummy? You'd have to break something.,2.6
-S22-019,AMARA,"torn, vulnerable",Lucky you.,1
+S22-001,AMARA,"torn, vulnerable",You shouldn't have said that.,2.1
+S22-002,DAVID,"low, careful",What?,1
+S22-003,AMARA,"torn, vulnerable",To my mother.,1.3
+S22-004,DAVID,"low, careful",I don't like anyone talking to you that way.,3.9
+S22-005,AMARA,"torn, vulnerable",She'll think I've been talking about her.,3.0
+S22-006,DAVID,"low, careful",I only responded to what she said in front of me.,4.7
+S22-007,AMARA,"torn, vulnerable",She is my mother.,1.7
+S22-008,DAVID,"low, careful",Yes.,1
+S22-009,AMARA,"torn, vulnerable",She has done a lot for me.,3.0
+S22-010,DAVID,"low, careful",I'm not saying she hasn't.,2.1
+S22-011,DAVID,"low, careful",Both things can be true. Someone can provide for you and still hurt you.,6.0
+S22-012,AMARA,"torn, vulnerable",Can we not discuss my family?,2.6
+S22-013,DAVID,"low, careful",I only wonder if that's why it's hard for you. With mine.,5.1
+S22-014,AMARA,"torn, vulnerable","Nothing is hard for me. My mother raised me with sense, that's all. I don't have a problem, David. I just see people clearly.",10.3
+S22-015,DAVID,"low, careful",All right.,1
+S22-016,AMARA,"torn, vulnerable",Were you ever afraid of your mother?,3.0
+S22-017,DAVID,"low, careful",Sometimes when I'd done something silly. But not afraid that she'd stop loving me.,6.0
+S22-018,AMARA,"torn, vulnerable",Does she ever shout?,1.7
+S22-019,DAVID,"low, careful",Mummy? You'd have to break something.,2.6
+S22-020,AMARA,"torn, vulnerable",Lucky you.,1
 S23-001,MARGARET,"calm, hiding hurt",Don't move.,1
 S23-002,MARGARET,"calm, hiding hurt","You've got no shoes on. You'll cut yourself. Stay there, let me get the broom.",6.4
 S23-003,MARGARET,"calm, hiding hurt",Wear these.,1

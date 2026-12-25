@@ -18,6 +18,7 @@ C={
 'MRS. ETIM':("Mrs. Etim, 45","a 45-year-old Nigerian woman, composed, medium brown skin, cropped natural hair, calm steady gaze","a plain teal dress and simple pearl earrings","Even, quiet, spacious. Leaves room after every question."),
 'MRS. OKON':("Mrs. Okon, 50s","a Nigerian woman in her fifties, short and stout, broad smile, dark brown skin, headscarf tied sideways","mismatched wrapper and T-shirt","Loud, sunny, breathless. Strong Nigerian accent."),
 'CHIEF MRS. BASSEY':("Chief Mrs. Bassey, 60s","a Nigerian woman in her sixties, stately, dark brown skin, silver hair in an elegant wrap, coral beads","a tailored burgundy lace outfit","Slow, regal, curious."),
+'YOUNG BEATRICE':("Beatrice, 36 (flashback)","a 36-year-old Nigerian woman, thin, upright, deep brown skin, sharp cheekbones, black hair tied back, exhausted eyes","a worn cotton blouse and wrapper","Same voice as Beatrice, slightly lighter."),
 'FATHER':("Amara's father, 40s (flashback)","a Nigerian man in his forties, thin moustache, tired eyes, deep brown skin","a short-sleeved office shirt with a pen in the pocket","Distracted, flat, already half out of the room."),
 'YOUNG AMARA':("Amara, age 9 (flashback)","a 9-year-old Nigerian girl, slim, oval face, deep brown skin, large watchful eyes, a tiny mole under the left eye, plain cornrows","a faded blue cotton dress","Small, hopeful, careful."),
 'TEENAGE AMARA':("Amara, age 16-17 (flashback)","a teenage Nigerian girl, slim, oval face, deep brown skin, large watchful eyes, a tiny mole under the left eye, short plaited hair","a white-and-navy school uniform","Guarded, eager to please."),
@@ -28,6 +29,33 @@ LOC={
 'reception':"an outdoor Nigerian wedding reception under a white canopy, coral and teal fabrics, round tables, palm trees",
 'apt':"a small stylish Calabar apartment sitting room, cream walls, wooden shelf with framed photographs, olive curtains, low coffee table",
 'dining':"Margaret's dining room, a long worn wooden table for eight, yellow walls crowded with family photographs, lace curtains, a sideboard with her late husband's framed portrait, a doorway to the kitchen",
+'bath':"a small tiled apartment bathroom, white tiles, olive towel",
+'bed':"a small apartment bedroom, low wooden bed, rust-coloured bedspread, one bedside lamp",
+'kitchen':"a compact modern apartment kitchen, cream cupboards, small refrigerator, narrow counter",
+'studio':"a stylish interior design studio in Calabar, fabric rolls on racks, big worktable, tall windows, mood boards",
+'child':"a cramped 1990s Nigerian kitchen, green painted walls, a wooden table, a doorway into a brighter room",
+'site':"a half-built concrete office block in Calabar, puddles, scaffolding",
+'living':"Margaret's sitting room, deep brown sofas with crocheted covers, family photographs, louvred windows",
+'beat':"Beatrice's small sitting room, bare pale walls, two hard chairs, a wall clock, everything spotless",
+'bkitchen':"Beatrice's narrow kitchen, pale green walls, high shelf of pots, a single tap",
+'bdoor':"the front step of Beatrice's small bungalow, metal door, bare bulb",
+'oldbed':"Beatrice's plain bedroom, iron bed, one window, folded laundry",
+'oldroom':"a tiny childhood bedroom, narrow iron bed, boxes stacked to the window, one bulb",
+'car':"the inside of a small grey car",
+'market':"a crowded Calabar fabric market, walls of bright folded cloth",
+'marina':"the Calabar waterfront, wooden jetty, fishing boats, wide river",
+'resto':"an open-air roadside restaurant in Calabar, plastic tables, charcoal grill, passing traffic",
+'mkitchen':"Margaret's old-fashioned kitchen, yellow cupboards, terracotta floor tiles, a small radio on the windowsill",
+'office':"a calm counsellor's office, pale green walls, grey sofa, a plant, a low table",
+'veranda':"the front of Margaret's yellow bungalow, a wide veranda with potted plants and cane chairs, a small yard with a gate",
+'board':"a modern hotel boardroom, long polished table, glass walls",
+'er':"a Nigerian hospital emergency ward, green curtains, trolleys, nurses' station",
+'corridor':"a long Nigerian hospital corridor, pale green walls, plastic chairs, a payment window",
+'ward':"a quiet hospital ward, metal bed, monitor, plastic chair, thin curtains",
+'flat':"a bachelor's sitting room, big sofa, football on a silent television, shoes on the floor",
+'office_block':"the front of a finished modern office block in Calabar with one wide window set in the middle of its concrete wall, a low wall outside",
+'lobby':"an elegant hotel lobby, natural wood, woven textures, burnt-orange curtains, a single chair facing the entrance",
+'lobbyout':"the paved entrance outside an elegant hotel, glass doors glowing",
 }
 # scene: (mood, {character: delivery})
 M=dict(x.split('|',1) for x in '''1|confrontation, breath held|AMARA=shaking, controlled, dangerous;MARGARET=quiet warning
@@ -77,7 +105,7 @@ M=dict(x.split('|',1) for x in '''1|confrontation, breath held|AMARA=shaking, co
 45|a friend tells the truth|INE=blunt, loving;AMARA=numb, then breaking
 46|seeing the pattern from outside|BEATRICE=dismissive, later secretly happy;AMARA=dawning realisation;MRS. OKON=cheerful, then hurt
 47|discovery alone|AMARA=wondering whisper
-48|the truth, overheard|MARGARET=tired, certain, full of love;RUTH=small, worn out;DAVID=anxious, loving;ELIZABETH=firm;SAMUEL=quiet;TARA=innocent, practical
+48|the truth, overheard|AMARA=eyes wet, barely breathing;MARGARET=tired, certain, full of love;RUTH=small, worn out;DAVID=anxious, loving;ELIZABETH=firm;SAMUEL=quiet;TARA=innocent, practical
 49|breakthrough|AMARA=raw, slow;MRS. ETIM=very gentle
 50|mother and daughter, finally|AMARA=calm, brave;BEATRICE=defensive, then breaking as she sees herself
 51|reconciliation, honest and unhurried|AMARA=plain, steady, no excuses;DAVID=hurt, loving
@@ -115,31 +143,87 @@ WEAR={(2,'AMARA'):'an ivory silk robe, bridal makeup half finished',(2,'RUTH'):'
 (5,'AMARA'):'a buttoned cream blouse and charcoal skirt',(5,'DAVID'):'a rolled-sleeve pale blue shirt',(5,'MARGARET'):'an indigo and gold boubou',(5,'ELIZABETH'):'a simple rust blouse',(5,'SAMUEL'):'a bright patterned short-sleeve shirt',(5,'RUTH'):'an orange sundress',(5,'TARA'):'a yellow cotton dress',
 (1,'AMARA'):'a sharp charcoal dress buttoned to the neck',(1,'DAVID'):'a white rolled-sleeve shirt',(1,'MARGARET'):'a deep green printed boubou',(1,'ELIZABETH'):'a navy blouse',(1,'SAMUEL'):'a patterned short-sleeve shirt',(1,'RUTH'):'a mustard dress',(1,'TARA'):'a yellow cotton dress'}
 SC={1:('dining','hard bright Sunday light, deep shadows'),2:('suite','soft golden morning window light'),3:('reception','bright late-afternoon sun through white canopy'),4:('apt','one warm lamp at night, wedding clothes over the chairs'),5:('dining','bright Sunday noon light through lace')}
+FR={'W':'Wide shot','M':'Medium shot','MC':'Medium close-up','C':'Close-up','X':'Extreme close-up','2':'Medium two-shot','G':'Medium group shot','O':'High-angle shot','I':'Insert shot','P':'Point-of-view shot','L':'Low-angle medium shot'}
+MV={'W':'Very slow push in','M':'Slow drift','MC':'Slow push in','C':'Static, slight breath of movement','X':'Static','2':'Static','G':'Slow drift','O':'Slow descend','I':'Slow push in','P':'Hold still','L':'Slow push in'}
+AB={'A':'AMARA','D':'DAVID','M':'MARGARET','E':'ELIZABETH','S':'SAMUEL','R':'RUTH','B':'BEATRICE','T':'TARA','I':'INE','ME':'MRS. ETIM','MO':'MRS. OKON','CB':'CHIEF MRS. BASSEY','YB':'YOUNG BEATRICE','F':'FATHER','YA':'YOUNG AMARA','TA':'TEENAGE AMARA'}
 shots=[];cnt={}
-for l in (H/'shots_01-05.txt').read_text().split('\n'):
-    if not l.strip(): continue
-    s,fr,ch,desc,ls,mv=[x.strip() for x in l.split('|')]; s=int(s); cnt[s]=cnt.get(s,0)+1
+def secs(ids): return round(max(3,sum(len(L[i]['text'].split()) for i in ids)/140*60+.8*len(ids)+.5),1)
+def shot(s,fr,cs,desc,ids,mv,loc,li,wear,sec=None,cont=None):
+    cnt[s]=cnt.get(s,0)+1
+    who='. '.join(f"{C[c][0].split(',')[0]}: {C[c][1]}, wearing {wear.get(c,C[c][2])}" for c in cs)
+    shots.append(dict(id=f'S{s:02d}-shot{cnt[s]:02d}',scene=s,ids=ids,cont=cont,move=mv,refs=cs,sec=sec or secs(ids),
+      prompt=f"{fr}. {desc}. "+(who+'. ' if who else '')+f"Setting: {LOC[loc]}. Light: {li}. Style: {STYLE}"))
+def rng(s,ls):
     ids=[]
     for p in filter(None,ls.split(',')):
         a,_,z=p.partition('-'); ids+=[f'S{s:02d}-{i:03d}' for i in range(int(a),int(z or a)+1)]
     for i in ids: assert i in L,i
-    cs=[c for c in ch.split(',') if c]
-    who='. '.join(f"{C[c][0].split(',')[0]}: {C[c][1]}, wearing {WEAR.get((s,c),C[c][2])}" for c in cs)
-    loc,li=SC[s]
-    prompt=f"{fr}. {desc}. "+(who+'. ' if who else '')+f"Setting: {LOC[loc]}. Light: {li}. Style: {STYLE}"
-    sec=round(max(3,sum(len(L[i]['text'].split()) for i in ids)/140*60+.8*len(ids)+.5),1)
-    shots.append(dict(id=f'S{s:02d}-{chr(35)}{cnt[s]:02d}'.replace('#','shot'),scene=s,ids=ids,prompt=prompt,move=mv,sec=sec,refs=cs))
+    return ids
+for l in (H/'shots_01-05.txt').read_text().split('\n'):
+    if not l.strip(): continue
+    s,fr,ch,desc,ls,mv=[x.strip() for x in l.split('|')]; s=int(s)
+    shot(s,fr,[c for c in ch.split(',') if c],desc,rng(s,ls),mv,*SC[s],{c:w for (n,c),w in WEAR.items() if n==s})
+def wardrobe(t):
+    if t=='@1': return {c:w for (n,c),w in WEAR.items() if n==1}
+    return {AB[k]:v for k,v in (x.split(':',1) for x in t.split(';') if x)}
+def feel(s,c):
+    m,d=M[str(s)].split('|'); return dict(x.split('=') for x in d.split(';')).get(c,'quiet, attentive, eyes full')
+def listener(s,cs,sp):
+    o=[c for c in cs if c!=sp]; return o[0] if o else None
+for l in (H/'shots_06-60.txt').read_text().split('\n'):
+    if not l.strip(): continue
+    p=[x.strip() for x in l.split('|')]
+    if p[0][0]=='=': s=int(p[0][1:]); loc,li,wear=p[1],p[2],wardrobe(p[3]); continue
+    if p[0][0]=='@': loc,li,wear=p[0][1:],p[1],wardrobe(p[2]); continue
+    k,ch,desc,ls=p; cs=[AB[c] for c in ch.split(',') if c]; ids=rng(s,ls); g=(loc,li,wear)
+    # keep the written shot to about 9 seconds, then cut to the speakers
+    head=ids[:1]
+    while len(head)<len(ids) and secs(ids[:len(head)+1])<=9: head=ids[:len(head)+1]
+    groups=[head]; rest=ids[len(head):]
+    while rest:
+        sp=L[rest[0]]['character']; n=1
+        while n<len(rest) and secs(rest[:n+1])<=7: n+=1
+        groups.append(rest[:n]); rest=rest[n:]
+    for gi,q in enumerate(groups):
+        first=L[q[0]] if q else None; sp=first['character'] if q else None
+        if gi==0: f,c2,d2,m2=FR[k],cs,desc,MV[k]
+        else:
+            off=first['source']!='on screen' or sp not in C
+            if off:
+                w=cs[0]; f,c2,d2,m2='Close-up',[w],f"{C[w][0].split(',')[0].split()[0]} listens, {feel(s,w)}",'Static'
+            else:
+                nm=C[sp][0].split(',')[0]; nm=nm if nm.startswith(('Mrs','Chief')) else nm.split()[0]
+                ot=listener(s,cs,sp); f='Over-the-shoulder close-up' if ot else 'Close-up'
+                c2,m2=[sp],MV['C']; d2=f"{nm} speaks to someone just off camera; expression: {feel(s,sp)}"
+        t=secs(q) if q else 4
+        lis=listener(s,cs,sp) if q else None
+        if t>13:
+            # a long speech: cut between speaker and listener while the voice continues
+            n=-(-t//8); n=int(n); part=round(t/n,1)
+            shot(s,f,c2,d2,q,m2,*g,sec=part)
+            for z in range(1,n):
+                who=lis if (z%2 and lis) else (sp if sp in cs else (cs[0] if cs else None))
+                if who is None: shot(s,'Slow detail shot',[],desc,[],'Slow drift',*g,sec=part,cont=q[-1]); continue
+                nm=C[who][0].split(',')[0]; nm=nm if nm.startswith(('Mrs','Chief')) else nm.split()[0]
+                verb='speaks' if who==sp and first['source']=='on screen' else 'listens without interrupting'
+                shot(s,'Tight close-up' if z%2==0 or not lis else 'Close-up',[who],f"{nm} {verb}; expression: {feel(s,who)}",[],'Very slow push in',*g,sec=part,cont=q[-1])
+        else: shot(s,f,c2,d2,q,m2,*g,sec=t)
 assert all(v['character'] in C or v['character'] in MINOR for v in V)
 assert set(M)=={str(i) for i in range(1,61)}
-used=[i for x in shots for i in x['ids']]; want=[v['id'] for v in V if v['scene']<6]
-assert used==want,(set(want)-set(used),[a for a,b in zip(used,want) if a!=b][:3])
-o=['# Shot prompts: scenes 1 to 5 (look test)','',f"{len(shots)} shots, about {sum(x['sec'] for x in shots)/60:.1f} minutes. Attach the reference portrait of each character named in a shot. Add phone messages and cake lettering in the edit, because image tools misspell text.",'']
-for x in shots:
-    if not o or x['id'].endswith('shot01'): o+=[f"# Scene {x['scene']}",'']
-    o+=[f"## {x['id']} ({x['sec']} s)",'',f"**Image prompt:** {x['prompt']}",'',f"**Movement:** {x['move']}",'',f"**References:** {', '.join(C[c][0].split(',')[0] for c in x['refs']) or 'none'}",'']
-    o+=['**Voice:**','']+[f"- `{i}` {L[i]['character'].title()}: {L[i]['text']}" for i in x['ids']]+[''] if x['ids'] else ['**Voice:** none, music and room sound','']
-(H/'shot_prompts_scenes_01-05.md').write_text('\n'.join(o))
-with open(H/'shot_prompts_scenes_01-05.csv','w',newline='',encoding='utf-8-sig') as f:
+used=[i for x in shots for i in x['ids']]; want=[v['id'] for v in V]
+assert used==want,(sorted(set(want)-set(used)),[(a,b) for a,b in zip(used,want) if a!=b][:3])
+for f in H.glob('shot_prompts*.*'): f.unlink()
+D=H/'shot_prompts'; D.mkdir(exist_ok=True)
+for lo,hi in ((1,14),(15,31),(32,41),(42,60)):
+    part=[x for x in shots if lo<=x['scene']<=hi]
+    o=[f'# Shot prompts: scenes {lo} to {hi}','',f"{len(part)} shots, about {sum(x['sec'] for x in part)/60:.0f} minutes. Attach the reference portrait of each character named in a shot. Add phone screens, handwriting and signs in the edit, because image tools misspell text.",'']
+    for x in part:
+        if x['id'].endswith('shot01'): o+=[f"# Scene {x['scene']}",'']
+        o+=[f"## {x['id']} ({x['sec']} s)",'',f"**Image prompt:** {x['prompt']}",'',f"**Movement:** {x['move']}",'',f"**References:** {', '.join(C[c][0].split(',')[0] for c in x['refs']) or 'none'}",'']
+        if x['ids']: o+=['**Voice:**','']+[f"- `{i}` {L[i]['character'].title()}: {L[i]['text']}" for i in x['ids']]+['']
+        else: o+=[f"**Voice:** `{x['cont']}` continues over this shot" if x['cont'] else '**Voice:** none, music and room sound','']
+    (D/f'scenes_{lo:02d}-{hi:02d}.md').write_text('\n'.join(o))
+with open(H/'all_shots.csv','w',newline='',encoding='utf-8-sig') as f:
     w=csv.writer(f); w.writerow(['shot_id','seconds','image_prompt','movement','references','voice_lines'])
-    for x in shots: w.writerow([x['id'],x['sec'],x['prompt'],x['move'],'; '.join(x['refs']),' '.join(x['ids'])])
-print(len(shots),cnt,sum(x['sec'] for x in shots)/60,'chars',sum(len(v['text']) for v in V))
+    for x in shots: w.writerow([x['id'],x['sec'],x['prompt'],x['move'],'; '.join(x['refs']),' '.join(x['ids']) or (x['cont']+' (continues)' if x['cont'] else '')])
+print(len(shots),'shots',round(sum(x['sec'] for x in shots)/60,1),'min; max',max(x['sec'] for x in shots),'>14s:',sum(x['sec']>14 for x in shots),'auto:',sum('off camera' in x['prompt'] or 'listens' in x['prompt'] for x in shots))
