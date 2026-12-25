@@ -1,7 +1,7 @@
-"""Extract every spoken line from screenplay_v2.txt into voice_lines.json."""
+"""Extract every spoken line from screenplay_v3.txt into voice_lines.json."""
 import json,re,collections,pathlib
 here=pathlib.Path(__file__).parent
-t=(here.parent/'screenplay_v2.txt').read_text(); t=t[:t.index('\nTHE END')]
+t=(here.parent/'screenplay_v3.txt').read_text(); t=t[:t.index('\nTHE END')]
 out=[];sc=0;head='';who=None;par='';buf=[];n=0
 def flush():
     global who,par,buf,n

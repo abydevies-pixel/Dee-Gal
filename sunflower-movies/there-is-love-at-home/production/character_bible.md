@@ -10,7 +10,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Low, controlled, precise. Calabar professional woman, soft Nigerian accent. Short breaths when hurt. Warmth leaks out only when she laughs.
 
-**Lines:** 359 (13,442 characters)
+**Lines:** 373 (14,529 characters)
 
 ## David Ekanem, 33
 
@@ -18,7 +18,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Warm mid-baritone, unhurried, a smile inside the voice. Soft Nigerian accent. Gets quieter, never louder, when upset.
 
-**Lines:** 172 (7,338 characters)
+**Lines:** 165 (7,183 characters)
 
 ## Margaret Ekanem, 60
 
@@ -26,7 +26,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Rich, slow, rounded. A retired principal: clear diction, gentle authority, dry humour. Nigerian accent.
 
-**Lines:** 84 (4,497 characters)
+**Lines:** 115 (6,483 characters)
 
 ## Elizabeth Ekanem-Udo, 36
 
@@ -34,7 +34,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Direct, level alto, brisk. No sugar, but no malice. Nigerian accent.
 
-**Lines:** 37 (1,998 characters)
+**Lines:** 41 (2,239 characters)
 
 ## Samuel Ekanem, 31
 
@@ -42,7 +42,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Quick, playful tenor with comic timing. Drops lower and slower when serious. Nigerian accent.
 
-**Lines:** 42 (2,108 characters)
+**Lines:** 44 (2,354 characters)
 
 ## Ruth Ekanem, 26
 
@@ -50,7 +50,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Bright, fast, musical. Audibly wounded when hurt. Nigerian accent.
 
-**Lines:** 54 (1,811 characters)
+**Lines:** 61 (2,119 characters)
 
 ## Beatrice Effiong, 57
 
@@ -58,7 +58,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Dry, clipped, flat. Statements land like receipts. Almost never raises her voice. Stronger Nigerian accent.
 
-**Lines:** 87 (4,027 characters)
+**Lines:** 94 (5,078 characters)
 
 ## Tara Udo, 8
 
@@ -66,7 +66,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Clear, curious, matter-of-fact child. Never cute on purpose.
 
-**Lines:** 22 (638 characters)
+**Lines:** 24 (732 characters)
 
 ## Ine, 29
 
@@ -74,7 +74,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Lively, teasing, frank. Softens when it matters. Nigerian accent.
 
-**Lines:** 23 (1,058 characters)
+**Lines:** 23 (1,017 characters)
 
 ## Mrs. Etim, 45
 
@@ -82,7 +82,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Even, quiet, spacious. Leaves room after every question.
 
-**Lines:** 19 (1,115 characters)
+**Lines:** 21 (1,350 characters)
 
 ## Mrs. Okon, 50s
 
@@ -106,7 +106,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Distracted, flat, already half out of the room.
 
-**Lines:** 4 (103 characters)
+**Lines:** 1 (15 characters)
 
 ## Amara, age 9 (flashback)
 
@@ -114,7 +114,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Small, hopeful, careful.
 
-**Lines:** 5 (86 characters)
+**Lines:** 2 (31 characters)
 
 ## Amara, age 16-17 (flashback)
 
@@ -122,7 +122,7 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 
 **Voice:** Guarded, eager to please.
 
-**Lines:** 2 (68 characters)
+**Lines:** 0 (0 characters)
 
 ## Small voice parts
 
@@ -130,4 +130,5 @@ Everyone here is fictional. Generate the reference portrait first, pick one, and
 - **Client:** Confident businesswoman on a phone line.
 - **Supplier:** Busy market trader on a phone line.
 - **Hotel Manager:** Polished host at a microphone.
+- **Voice:** A woman's voice with no face, echoing from above. Same actor as Beatrice.
 - **Everybody:** Four overlapping, delighted voices: Margaret, Elizabeth, Samuel, Ruth.
