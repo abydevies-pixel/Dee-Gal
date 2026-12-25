@@ -1,0 +1,7370 @@
+[
+ {
+  "id": "S01-001",
+  "scene": 1,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You have not eaten?"
+ },
+ {
+  "id": "S01-002",
+  "scene": 1,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm not hungry."
+ },
+ {
+  "id": "S01-003",
+  "scene": 1,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "At least don't faint there and disgrace yourself. People have spent money."
+ },
+ {
+  "id": "S01-004",
+  "scene": 1,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, do I look nice?"
+ },
+ {
+  "id": "S01-005",
+  "scene": 1,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You look fine. Turn your head. There's something on your neck."
+ },
+ {
+  "id": "S01-006",
+  "scene": 1,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Listen. A man can love you today and tomorrow his mother will change his mind. Don't let all this smiling deceive you. A married woman must have sense."
+ },
+ {
+  "id": "S01-007",
+  "scene": 1,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "David's mother has been very—"
+ },
+ {
+  "id": "S01-008",
+  "scene": 1,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "That is now. Wait until you enter her house. You think a woman just gives her son to another woman and goes to sleep?"
+ },
+ {
+  "id": "S01-009",
+  "scene": 1,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Can I come in, or are you still doing secret bride things?"
+ },
+ {
+  "id": "S01-010",
+  "scene": 1,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Ah! David is finished."
+ },
+ {
+  "id": "S01-011",
+  "scene": 1,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy sent this. It's her old brooch. She said only if you want it. No pressure."
+ },
+ {
+  "id": "S01-012",
+  "scene": 1,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "And she said to tell you that you don't need to worry about anything today. Just enjoy yourself."
+ },
+ {
+  "id": "S01-013",
+  "scene": 1,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you."
+ },
+ {
+  "id": "S01-014",
+  "scene": 1,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Sorry. Are you a hug person?"
+ },
+ {
+  "id": "S01-015",
+  "scene": 1,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm fine."
+ },
+ {
+  "id": "S01-016",
+  "scene": 1,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Noted. I'll ask next time."
+ },
+ {
+  "id": "S01-017",
+  "scene": 1,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Keep it well. Tomorrow they'll say they gave you gold."
+ },
+ {
+  "id": "S02-001",
+  "scene": 2,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "I have been instructed not to embarrass my brother. Unfortunately, nobody has paid me enough to obey that instruction."
+ },
+ {
+  "id": "S02-002",
+  "scene": 2,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "He's a good man. But Amara, I must warn you: if you finish his plantain, he will remember it for seven business years."
+ },
+ {
+  "id": "S02-003",
+  "scene": 2,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "I had two daughters. Today I have another. You don't have to earn your place here, my dear."
+ },
+ {
+  "id": "S02-004",
+  "scene": 2,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "And if my son gives you trouble, call me. But please, small trouble only. I am retired."
+ },
+ {
+  "id": "S03-001",
+  "scene": 3,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "So. Mrs. Ekanem."
+ },
+ {
+  "id": "S03-002",
+  "scene": 3,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Don't start."
+ },
+ {
+  "id": "S03-003",
+  "scene": 3,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I have waited two years to start."
+ },
+ {
+  "id": "S03-004",
+  "scene": 3,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "There she is."
+ },
+ {
+  "id": "S03-005",
+  "scene": 3,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Who?"
+ },
+ {
+  "id": "S03-006",
+  "scene": 3,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "My wife. The one who laughs at my terrible jokes."
+ },
+ {
+  "id": "S03-007",
+  "scene": 3,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Aha. We are negotiating property already."
+ },
+ {
+  "id": "S03-008",
+  "scene": 3,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Everything okay?"
+ },
+ {
+  "id": "S03-009",
+  "scene": 3,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your mum. She's very ... involved."
+ },
+ {
+  "id": "S03-010",
+  "scene": 3,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "She worries. I'll tell her we've arrived."
+ },
+ {
+  "id": "S03-011",
+  "scene": 3,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "David. We have our own home now."
+ },
+ {
+  "id": "S03-012",
+  "scene": 3,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Of course."
+ },
+ {
+  "id": "S03-013",
+  "scene": 3,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't want outsiders deciding things for us."
+ },
+ {
+  "id": "S03-014",
+  "scene": 3,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Neither do I."
+ },
+ {
+  "id": "S03-015",
+  "scene": 3,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "We'll decide our own things. Together."
+ },
+ {
+  "id": "S04-001",
+  "scene": 4,
+  "character": "EVERYBODY",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara!"
+ },
+ {
+  "id": "S04-002",
+  "scene": 4,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Permission?"
+ },
+ {
+  "id": "S04-003",
+  "scene": 4,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Welcome, my dear. Sit. You've had a long week."
+ },
+ {
+  "id": "S04-004",
+  "scene": 4,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Oh, leave that. Samuel is on plates today."
+ },
+ {
+  "id": "S04-005",
+  "scene": 4,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Imagine. A whole chief executive."
+ },
+ {
+  "id": "S04-006",
+  "scene": 4,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Chief executive of what? Wash the plates."
+ },
+ {
+  "id": "S04-007",
+  "scene": 4,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're sitting next to me."
+ },
+ {
+  "id": "S04-008",
+  "scene": 4,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Let me help first."
+ },
+ {
+  "id": "S04-009",
+  "scene": 4,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "If you want to, later. Eat before the food gets cold."
+ },
+ {
+  "id": "S04-010",
+  "scene": 4,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, she doesn't eat that much pepper."
+ },
+ {
+  "id": "S04-011",
+  "scene": 4,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then the fish at this end is hers. I remembered."
+ },
+ {
+  "id": "S04-012",
+  "scene": 4,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You remembered that?"
+ },
+ {
+  "id": "S04-013",
+  "scene": 4,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "You told me at the introduction."
+ },
+ {
+  "id": "S04-014",
+  "scene": 4,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara, how is that guest house project coming?"
+ },
+ {
+  "id": "S04-015",
+  "scene": 4,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Fine."
+ },
+ {
+  "id": "S04-016",
+  "scene": 4,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "David showed us a picture of the reception. You did that?"
+ },
+ {
+  "id": "S04-017",
+  "scene": 4,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes."
+ },
+ {
+  "id": "S04-018",
+  "scene": 4,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's gorgeous."
+ },
+ {
+  "id": "S04-019",
+  "scene": 4,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Our family has somebody with taste at last."
+ },
+ {
+  "id": "S04-020",
+  "scene": 4,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're welcome to leave."
+ },
+ {
+  "id": "S04-021",
+  "scene": 4,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "More food, my dear?"
+ },
+ {
+  "id": "S04-022",
+  "scene": 4,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm okay."
+ },
+ {
+  "id": "S04-023",
+  "scene": 4,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You haven't eaten anything."
+ },
+ {
+  "id": "S04-024",
+  "scene": 4,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "a little sharply",
+  "text": "I said I'm okay."
+ },
+ {
+  "id": "S05-001",
+  "scene": 5,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy packed food for tomorrow."
+ },
+ {
+  "id": "S05-002",
+  "scene": 5,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Why?"
+ },
+ {
+  "id": "S05-003",
+  "scene": 5,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Because she made enough for an army."
+ },
+ {
+  "id": "S05-004",
+  "scene": 5,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Does she think I can't cook?"
+ },
+ {
+  "id": "S05-005",
+  "scene": 5,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara, it's food."
+ },
+ {
+  "id": "S05-006",
+  "scene": 5,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm asking a simple question."
+ },
+ {
+  "id": "S05-007",
+  "scene": 5,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know what you're asking. No. She doesn't think that."
+ },
+ {
+  "id": "S05-008",
+  "scene": 5,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your sisters were watching me all through lunch."
+ },
+ {
+  "id": "S05-009",
+  "scene": 5,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "They were trying to talk to you."
+ },
+ {
+  "id": "S05-010",
+  "scene": 5,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Exactly. Trying too hard."
+ },
+ {
+  "id": "S05-011",
+  "scene": 5,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "They're excited to know you."
+ },
+ {
+  "id": "S05-012",
+  "scene": 5,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "That's what everybody says at first."
+ },
+ {
+  "id": "S05-013",
+  "scene": 5,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Everybody who?"
+ },
+ {
+  "id": "S05-014",
+  "scene": 5,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You don't have to like every single thing about my family. You don't even have to come every Sunday. But please tell me when something actually happens."
+ },
+ {
+  "id": "S05-015",
+  "scene": 5,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Nothing happened."
+ },
+ {
+  "id": "S05-016",
+  "scene": 5,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Okay."
+ },
+ {
+  "id": "S05-017",
+  "scene": 5,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Are you eating?"
+ },
+ {
+  "id": "S05-018",
+  "scene": 5,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Later."
+ },
+ {
+  "id": "S06-001",
+  "scene": 6,
+  "character": "DAVID",
+  "source": "off screen",
+  "cue": "",
+  "text": "Amara? I'm making tea. Do you want some?"
+ },
+ {
+  "id": "S06-002",
+  "scene": 6,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "No. Thank you."
+ },
+ {
+  "id": "S06-003",
+  "scene": 6,
+  "character": "DAVID",
+  "source": "off screen",
+  "cue": "",
+  "text": "I'll make too much by accident, then. In case."
+ },
+ {
+  "id": "S07-001",
+  "scene": 7,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your phone has been ringing since I came."
+ },
+ {
+  "id": "S07-002",
+  "scene": 7,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's my mother-in-law."
+ },
+ {
+  "id": "S07-003",
+  "scene": 7,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Ah. What does she want?"
+ },
+ {
+  "id": "S07-004",
+  "scene": 7,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "That's what I'm trying to find out."
+ },
+ {
+  "id": "S07-005",
+  "scene": 7,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You could pick up."
+ },
+ {
+  "id": "S07-006",
+  "scene": 7,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "She calls to ask how I slept. Who does that?"
+ },
+ {
+  "id": "S07-007",
+  "scene": 7,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Some people."
+ },
+ {
+  "id": "S07-008",
+  "scene": 7,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "There's always something behind it. She'll be able to say she tried."
+ },
+ {
+  "id": "S07-009",
+  "scene": 7,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Has she done that to you?"
+ },
+ {
+  "id": "S07-010",
+  "scene": 7,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Not yet."
+ },
+ {
+  "id": "S07-011",
+  "scene": 7,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then why have you already convicted her?"
+ },
+ {
+  "id": "S07-012",
+  "scene": 7,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Can we finish this, please?"
+ },
+ {
+  "id": "S07-013",
+  "scene": 7,
+  "character": "MARGARET",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Hello, my dear. No need to call me back if you're busy. I saw beautiful curtains today and remembered your work. Have a lovely day."
+ },
+ {
+  "id": "S08-001",
+  "scene": 8,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Did you tell Ruth our address?"
+ },
+ {
+  "id": "S08-002",
+  "scene": 8,
+  "character": "DAVID",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "She asked if she could send something to you."
+ },
+ {
+  "id": "S08-003",
+  "scene": 8,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't need anything."
+ },
+ {
+  "id": "S08-004",
+  "scene": 8,
+  "character": "DAVID",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "It's fabric samples. She thought of you."
+ },
+ {
+  "id": "S08-005",
+  "scene": 8,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Why couldn't she ask me?"
+ },
+ {
+  "id": "S08-006",
+  "scene": 8,
+  "character": "DAVID",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "You're right. She could have."
+ },
+ {
+  "id": "S08-007",
+  "scene": 8,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Please tell her not to send me anything else."
+ },
+ {
+  "id": "S08-008",
+  "scene": 8,
+  "character": "DAVID",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "I will tell her you'd prefer she ask first."
+ },
+ {
+  "id": "S08-009",
+  "scene": 8,
+  "character": "BEATRICE",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "After everything I do for you, this is how you repay me?"
+ },
+ {
+  "id": "S09-001",
+  "scene": 9,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your wall is in my window."
+ },
+ {
+  "id": "S09-002",
+  "scene": 9,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Madam, with respect, your window is in my wall."
+ },
+ {
+  "id": "S09-003",
+  "scene": 9,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Nobody can work in a room with no light."
+ },
+ {
+  "id": "S09-004",
+  "scene": 9,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Nobody can work in a room with no roof. That wall is carrying the roof."
+ },
+ {
+  "id": "S09-005",
+  "scene": 9,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then teach it to carry the roof from somewhere else."
+ },
+ {
+  "id": "S09-006",
+  "scene": 9,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Actually ..."
+ },
+ {
+  "id": "S09-007",
+  "scene": 9,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Actually what?"
+ },
+ {
+  "id": "S09-008",
+  "scene": 9,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Actually, give me till tomorrow."
+ },
+ {
+  "id": "S09-009",
+  "scene": 9,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're not going to argue?"
+ },
+ {
+  "id": "S09-010",
+  "scene": 9,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're right about the light. Why would I argue with light?"
+ },
+ {
+  "id": "S09-011",
+  "scene": 9,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I want you to know that this is not a small thing for me."
+ },
+ {
+  "id": "S09-012",
+  "scene": 9,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "What do you want for it?"
+ },
+ {
+  "id": "S09-013",
+  "scene": 9,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Pardon?"
+ },
+ {
+  "id": "S09-014",
+  "scene": 9,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "The plantain. What do you want?"
+ },
+ {
+  "id": "S09-015",
+  "scene": 9,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I want you to eat it before I change my mind."
+ },
+ {
+  "id": "S09-016",
+  "scene": 9,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Do you have a name, or do I just write \"the window woman\" on my drawing?"
+ },
+ {
+  "id": "S09-017",
+  "scene": 9,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara."
+ },
+ {
+  "id": "S09-018",
+  "scene": 9,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "David. I'm the wall."
+ },
+ {
+  "id": "S09-019",
+  "scene": 9,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "There she is."
+ },
+ {
+  "id": "S10-001",
+  "scene": 10,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Ladies and gentlemen, welcome to the Nigerian experience."
+ },
+ {
+  "id": "S10-002",
+  "scene": 10,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara! Your turn. Pick a card."
+ },
+ {
+  "id": "S10-003",
+  "scene": 10,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "No, I'm fine watching."
+ },
+ {
+  "id": "S10-004",
+  "scene": 10,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Okay. Come and judge Samuel's cheating."
+ },
+ {
+  "id": "S10-005",
+  "scene": 10,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Auntie, guess mine."
+ },
+ {
+  "id": "S10-006",
+  "scene": 10,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't know how to—"
+ },
+ {
+  "id": "S10-007",
+  "scene": 10,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "A chicken."
+ },
+ {
+  "id": "S10-008",
+  "scene": 10,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes!"
+ },
+ {
+  "id": "S10-009",
+  "scene": 10,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Remember when David failed his driving test and refused to come home?"
+ },
+ {
+  "id": "S10-010",
+  "scene": 10,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Why must we discuss that incident?"
+ },
+ {
+  "id": "S10-011",
+  "scene": 10,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "He sat outside until Samuel went to look for him."
+ },
+ {
+  "id": "S10-012",
+  "scene": 10,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "He thought Mummy would be angry."
+ },
+ {
+  "id": "S10-013",
+  "scene": 10,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "I was angry that he didn't call me. Failing a test is not the end of the world."
+ },
+ {
+  "id": "S10-014",
+  "scene": 10,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "We took him for ice cream."
+ },
+ {
+  "id": "S10-015",
+  "scene": 10,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Please, the court has heard enough."
+ },
+ {
+  "id": "S10-016",
+  "scene": 10,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara, what were you like at that age?"
+ },
+ {
+  "id": "S10-017",
+  "scene": 10,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't remember."
+ },
+ {
+  "id": "S10-018",
+  "scene": 10,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Surely you have some funny—"
+ },
+ {
+  "id": "S10-019",
+  "scene": 10,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I said I don't remember."
+ },
+ {
+  "id": "S10-020",
+  "scene": 10,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "All right, my dear. It's okay."
+ },
+ {
+  "id": "S11-001",
+  "scene": 11,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "What are you doing here?"
+ },
+ {
+  "id": "S11-002",
+  "scene": 11,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Ah! David said you were both working late. I brought some soup."
+ },
+ {
+  "id": "S11-003",
+  "scene": 11,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "How did you enter?"
+ },
+ {
+  "id": "S11-004",
+  "scene": 11,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "The spare key David gave me. I was in the area. I thought—"
+ },
+ {
+  "id": "S11-005",
+  "scene": 11,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You thought you could enter my house without permission?"
+ },
+ {
+  "id": "S11-006",
+  "scene": 11,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "I should have called you first."
+ },
+ {
+  "id": "S11-007",
+  "scene": 11,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't care what David told you. This is my home."
+ },
+ {
+  "id": "S11-008",
+  "scene": 11,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're right. I'm sorry."
+ },
+ {
+  "id": "S11-009",
+  "scene": 11,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "I won't do it again."
+ },
+ {
+  "id": "S11-010",
+  "scene": 11,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Please go."
+ },
+ {
+  "id": "S11-011",
+  "scene": 11,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Of course."
+ },
+ {
+  "id": "S11-012",
+  "scene": 11,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy called. She said she had upset you."
+ },
+ {
+  "id": "S11-013",
+  "scene": 11,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Why does your mother have keys?"
+ },
+ {
+  "id": "S11-014",
+  "scene": 11,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "For emergencies. I should have discussed it with you."
+ },
+ {
+  "id": "S11-015",
+  "scene": 11,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Everybody in your family thinks they own this place."
+ },
+ {
+  "id": "S11-016",
+  "scene": 11,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "No. We made a mistake. We'll correct it."
+ },
+ {
+  "id": "S11-017",
+  "scene": 11,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "So you agree with me?"
+ },
+ {
+  "id": "S11-018",
+  "scene": 11,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "About the key, yes. Not about everybody trying to own our house."
+ },
+ {
+  "id": "S11-019",
+  "scene": 11,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "From now on, no one enters without both of us knowing."
+ },
+ {
+  "id": "S12-001",
+  "scene": 12,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You finally remembered you have a mother."
+ },
+ {
+  "id": "S12-002",
+  "scene": 12,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I called on Tuesday."
+ },
+ {
+  "id": "S12-003",
+  "scene": 12,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "A phone call is what I will eat?"
+ },
+ {
+  "id": "S12-004",
+  "scene": 12,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Only these?"
+ },
+ {
+  "id": "S12-005",
+  "scene": 12,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, I just bought things last week."
+ },
+ {
+  "id": "S12-006",
+  "scene": 12,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Don't worry. Enjoy your new family. Your mother will manage."
+ },
+ {
+  "id": "S12-007",
+  "scene": 12,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I brought your medication too."
+ },
+ {
+  "id": "S12-008",
+  "scene": 12,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "And your husband's people?"
+ },
+ {
+  "id": "S12-009",
+  "scene": 12,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "They're okay."
+ },
+ {
+  "id": "S12-010",
+  "scene": 12,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Are you sure? Don't tell them too much. Once they know your weak point, they'll use it to finish you."
+ },
+ {
+  "id": "S12-011",
+  "scene": 12,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know."
+ },
+ {
+  "id": "S12-012",
+  "scene": 12,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You've added weight. Marriage is making you careless."
+ },
+ {
+  "id": "S12-013",
+  "scene": 12,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I have to go."
+ },
+ {
+  "id": "S12-014",
+  "scene": 12,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's always because of David. Before you got married you had time for me."
+ },
+ {
+  "id": "S12-015",
+  "scene": 12,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "under her breath",
+  "text": "Let's see how long it lasts."
+ },
+ {
+  "id": "S13-001",
+  "scene": 13,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "This one is good quality. That one is beautiful until you wash it twice."
+ },
+ {
+  "id": "S13-002",
+  "scene": 13,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "How much?"
+ },
+ {
+  "id": "S13-003",
+  "scene": 13,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Is it woven with gold? Please, my brother sells things too. I know this business."
+ },
+ {
+  "id": "S13-004",
+  "scene": 13,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Selfie for our first successful mission?"
+ },
+ {
+  "id": "S13-005",
+  "scene": 13,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't like pictures."
+ },
+ {
+  "id": "S13-006",
+  "scene": 13,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Fair enough."
+ },
+ {
+  "id": "S13-007",
+  "scene": 13,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "You know, I've always wanted another sister. Liz behaves like my second mother."
+ },
+ {
+  "id": "S13-008",
+  "scene": 13,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You already have a sister."
+ },
+ {
+  "id": "S13-009",
+  "scene": 13,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "And now I have two."
+ },
+ {
+  "id": "S13-010",
+  "scene": 13,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You people don't have to keep saying that."
+ },
+ {
+  "id": "S13-011",
+  "scene": 13,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Saying what?"
+ },
+ {
+  "id": "S13-012",
+  "scene": 13,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "That I'm your sister."
+ },
+ {
+  "id": "S13-013",
+  "scene": 13,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Oh. I only meant—"
+ },
+ {
+  "id": "S13-014",
+  "scene": 13,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know what you meant."
+ },
+ {
+  "id": "S13-015",
+  "scene": 13,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thanks for the help."
+ },
+ {
+  "id": "S13-016",
+  "scene": 13,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Anytime."
+ },
+ {
+  "id": "S14-001",
+  "scene": 14,
+  "character": "YOUNG AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, look."
+ },
+ {
+  "id": "S14-002",
+  "scene": 14,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Not now."
+ },
+ {
+  "id": "S14-003",
+  "scene": 14,
+  "character": "YOUNG AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Daddy!"
+ },
+ {
+  "id": "S14-004",
+  "scene": 14,
+  "character": "FATHER",
+  "source": "on screen",
+  "cue": "",
+  "text": "Have you done your homework?"
+ },
+ {
+  "id": "S14-005",
+  "scene": 14,
+  "character": "YOUNG AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes. Look what I—"
+ },
+ {
+  "id": "S14-006",
+  "scene": 14,
+  "character": "FATHER",
+  "source": "on screen",
+  "cue": "",
+  "text": "Take your things off the table."
+ },
+ {
+  "id": "S14-007",
+  "scene": 14,
+  "character": "YOUNG AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Can I sit with you?"
+ },
+ {
+  "id": "S14-008",
+  "scene": 14,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Sit where you are. I don't want you spilling anything."
+ },
+ {
+  "id": "S14-009",
+  "scene": 14,
+  "character": "TEENAGE AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I came first in my class."
+ },
+ {
+  "id": "S14-010",
+  "scene": 14,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "And so? Is it not your school fees we pay?"
+ },
+ {
+  "id": "S15-001",
+  "scene": 15,
+  "character": "SAMUEL",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Chief! Are you still alive?"
+ },
+ {
+  "id": "S15-002",
+  "scene": 15,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Barely. My wife has taken my wardrobe."
+ },
+ {
+  "id": "S15-003",
+  "scene": 15,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Because your clothes are everywhere."
+ },
+ {
+  "id": "S15-004",
+  "scene": 15,
+  "character": "SAMUEL",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "My sister, please train him well."
+ },
+ {
+  "id": "S15-005",
+  "scene": 15,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Betrayal!"
+ },
+ {
+  "id": "S15-006",
+  "scene": 15,
+  "character": "SAMUEL",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Mummy is trying to organize a small lunch for the anniversary of Daddy's passing. Next month. Nothing big."
+ },
+ {
+  "id": "S15-007",
+  "scene": 15,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "We'll see. I'll talk to Amara."
+ },
+ {
+  "id": "S15-008",
+  "scene": 15,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Would you be comfortable coming?"
+ },
+ {
+  "id": "S15-009",
+  "scene": 15,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Why do you tell them everything?"
+ },
+ {
+  "id": "S15-010",
+  "scene": 15,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Everything?"
+ },
+ {
+  "id": "S15-011",
+  "scene": 15,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "My work, what I eat, where I go."
+ },
+ {
+  "id": "S15-012",
+  "scene": 15,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I talk about my wife. I don't give them private information about you."
+ },
+ {
+  "id": "S15-013",
+  "scene": 15,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "It doesn't feel like that."
+ },
+ {
+  "id": "S15-014",
+  "scene": 15,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Tell me what you'd prefer I keep private."
+ },
+ {
+  "id": "S15-015",
+  "scene": 15,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I shouldn't have to tell you."
+ },
+ {
+  "id": "S15-016",
+  "scene": 15,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm not a mind reader, Amara."
+ },
+ {
+  "id": "S15-017",
+  "scene": 15,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Let's agree on it. Your work? Your plans? Anything emotional between us stays ours."
+ },
+ {
+  "id": "S15-018",
+  "scene": 15,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Fine."
+ },
+ {
+  "id": "S16-001",
+  "scene": 16,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "No phones. No family. No tiles. One hour."
+ },
+ {
+  "id": "S16-002",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're the one who brought up tiles."
+ },
+ {
+  "id": "S16-003",
+  "scene": 16,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I withdraw the tiles."
+ },
+ {
+  "id": "S16-004",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You want that."
+ },
+ {
+  "id": "S16-005",
+  "scene": 16,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "The bicycle? It's too small for me."
+ },
+ {
+  "id": "S16-006",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "David."
+ },
+ {
+  "id": "S16-007",
+  "scene": 16,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "One day. If you want it too. I'm not in a hurry."
+ },
+ {
+  "id": "S16-008",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "What if I'm not good at it?"
+ },
+ {
+  "id": "S16-009",
+  "scene": 16,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "At what?"
+ },
+ {
+  "id": "S16-010",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I hear myself sometimes. With my staff. With you. The way I say a thing. And it's her voice. It's my mother's exact voice, coming out of my mouth."
+ },
+ {
+  "id": "S16-011",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Imagine a child hearing that every day."
+ },
+ {
+  "id": "S16-012",
+  "scene": 16,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Did your mother ever worry about it?"
+ },
+ {
+  "id": "S16-013",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "About what?"
+ },
+ {
+  "id": "S16-014",
+  "scene": 16,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "How she sounded."
+ },
+ {
+  "id": "S16-015",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "No."
+ },
+ {
+  "id": "S16-016",
+  "scene": 16,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then it's not the same voice."
+ },
+ {
+  "id": "S16-017",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "And if your family gets tired of me?"
+ },
+ {
+  "id": "S16-018",
+  "scene": 16,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "They won't."
+ },
+ {
+  "id": "S16-019",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "People do. My father did. He packed in one afternoon. I was seventeen. He told me to be a good girl and he moved to Port Harcourt, and now he has two sons who play football."
+ },
+ {
+  "id": "S16-020",
+  "scene": 16,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You've never told me about the afternoon."
+ },
+ {
+  "id": "S16-021",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "There's nothing to tell. He sent a text on our wedding day. \"Congratulations to you both.\" You both. As if he couldn't remember your name."
+ },
+ {
+  "id": "S16-022",
+  "scene": 16,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm not going to pack, Amara."
+ },
+ {
+  "id": "S16-023",
+  "scene": 16,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Everybody says that before they buy the bag."
+ },
+ {
+  "id": "S17-001",
+  "scene": 17,
+  "character": "CLIENT",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "It's a full hotel lobby. We want a proposal in two weeks. Then you'll face the board."
+ },
+ {
+  "id": "S17-002",
+  "scene": 17,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Absolutely. I'll send my references today."
+ },
+ {
+  "id": "S17-003",
+  "scene": 17,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "This is huge!"
+ },
+ {
+  "id": "S17-004",
+  "scene": 17,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Don't celebrate until it is signed."
+ },
+ {
+  "id": "S17-005",
+  "scene": 17,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "David told her."
+ },
+ {
+  "id": "S17-006",
+  "scene": 17,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "He was probably proud."
+ },
+ {
+  "id": "S17-007",
+  "scene": 17,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Why does she need to know?"
+ },
+ {
+  "id": "S17-008",
+  "scene": 17,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You can ask him not to share work details. That's fair. But a prayer isn't evidence of a plot."
+ },
+ {
+  "id": "S17-009",
+  "scene": 17,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You don't understand."
+ },
+ {
+  "id": "S17-010",
+  "scene": 17,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I understand that you don't trust her. I'm asking what she's done to deserve that."
+ },
+ {
+  "id": "S17-011",
+  "scene": 17,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Maybe you have a reason to be careful. Just be careful of the right things."
+ },
+ {
+  "id": "S18-001",
+  "scene": 18,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "This man imports tiles. I told him you should get the same price as other designers. Not a special family favour."
+ },
+ {
+  "id": "S18-002",
+  "scene": 18,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You didn't need to do that."
+ },
+ {
+  "id": "S18-003",
+  "scene": 18,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "True. But it took me two minutes."
+ },
+ {
+  "id": "S18-004",
+  "scene": 18,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "What's his number?"
+ },
+ {
+  "id": "S18-005",
+  "scene": 18,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Please vet him yourself. I haven't used him recently."
+ },
+ {
+  "id": "S18-006",
+  "scene": 18,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Why are you all like this?"
+ },
+ {
+  "id": "S18-007",
+  "scene": 18,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Like what?"
+ },
+ {
+  "id": "S18-008",
+  "scene": 18,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Always offering to do things."
+ },
+ {
+  "id": "S18-009",
+  "scene": 18,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "We like you."
+ },
+ {
+  "id": "S18-010",
+  "scene": 18,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You don't know me."
+ },
+ {
+  "id": "S18-011",
+  "scene": 18,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Well, I'm trying."
+ },
+ {
+  "id": "S18-012",
+  "scene": 18,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Is your mother expecting us to be at her house every weekend?"
+ },
+ {
+  "id": "S18-013",
+  "scene": 18,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "No. She's expecting me. I live ten minutes away and steal her food."
+ },
+ {
+  "id": "S18-014",
+  "scene": 18,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Seriously. If you can't come, don't come. We've all missed lunch before."
+ },
+ {
+  "id": "S18-015",
+  "scene": 18,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "And she doesn't hold it against you?"
+ },
+ {
+  "id": "S18-016",
+  "scene": 18,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Sometimes she calls and asks where I am. I tell her. End of story."
+ },
+ {
+  "id": "S18-017",
+  "scene": 18,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Just like that?"
+ },
+ {
+  "id": "S18-018",
+  "scene": 18,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Usually. My brother is the one who takes two hours to explain traffic."
+ },
+ {
+  "id": "S19-001",
+  "scene": 19,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'll come in early tomorrow."
+ },
+ {
+  "id": "S19-002",
+  "scene": 19,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's fine. I can fix it."
+ },
+ {
+  "id": "S19-003",
+  "scene": 19,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You don't have to fix everything by yourself."
+ },
+ {
+  "id": "S19-004",
+  "scene": 19,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I said it's fine."
+ },
+ {
+  "id": "S19-005",
+  "scene": 19,
+  "character": "SUPPLIER",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Yes, madam. I have stock. Come tomorrow."
+ },
+ {
+  "id": "S20-001",
+  "scene": 20,
+  "character": "ELIZABETH",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Amara, I'm sorry. I would not ask if I had anybody else. We have an emergency on the ward, my husband is offshore, Mummy is at the dentist and Ruth is in Uyo. Can you pick Tara up from school?"
+ },
+ {
+  "id": "S20-002",
+  "scene": 20,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "So you need something."
+ },
+ {
+  "id": "S20-003",
+  "scene": 20,
+  "character": "ELIZABETH",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Yes. If you can't, please say so. I'll find another way."
+ },
+ {
+  "id": "S20-004",
+  "scene": 20,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "What time does she close?"
+ },
+ {
+  "id": "S20-005",
+  "scene": 20,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy said you were busy, so I should not talk too much."
+ },
+ {
+  "id": "S20-006",
+  "scene": 20,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "That's fine."
+ },
+ {
+  "id": "S20-007",
+  "scene": 20,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Do you know that an octopus has three hearts?"
+ },
+ {
+  "id": "S20-008",
+  "scene": 20,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "No."
+ },
+ {
+  "id": "S20-009",
+  "scene": 20,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "So if one breaks, it still has two."
+ },
+ {
+  "id": "S20-010",
+  "scene": 20,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Is that how it works?"
+ },
+ {
+  "id": "S20-011",
+  "scene": 20,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't know. I'm eight."
+ },
+ {
+  "id": "S20-012",
+  "scene": 20,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "This one has no door."
+ },
+ {
+  "id": "S20-013",
+  "scene": 20,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's because the people inside are frightened."
+ },
+ {
+  "id": "S20-014",
+  "scene": 20,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Of what?"
+ },
+ {
+  "id": "S20-015",
+  "scene": 20,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Visitors."
+ },
+ {
+  "id": "S20-016",
+  "scene": 20,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "They can have this. Then they can look first, and decide."
+ },
+ {
+  "id": "S20-017",
+  "scene": 20,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "You've saved my life. Did she eat?"
+ },
+ {
+  "id": "S20-018",
+  "scene": 20,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Two meat pies. She negotiated."
+ },
+ {
+  "id": "S20-019",
+  "scene": 20,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "So now we're even."
+ },
+ {
+  "id": "S20-020",
+  "scene": 20,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Even for what?"
+ },
+ {
+  "id": "S20-021",
+  "scene": 20,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "The food. The things your family has sent. I've done this one. We're even."
+ },
+ {
+  "id": "S20-022",
+  "scene": 20,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "I didn't know we were counting."
+ },
+ {
+  "id": "S20-023",
+  "scene": 20,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "For the record, I'd have asked you even if we had never given you a spoon. You're her auntie. That's who people call."
+ },
+ {
+  "id": "S21-001",
+  "scene": 21,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, how was the journey?"
+ },
+ {
+  "id": "S21-002",
+  "scene": 21,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Manageable. Where is your wife?"
+ },
+ {
+  "id": "S21-003",
+  "scene": 21,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy."
+ },
+ {
+  "id": "S21-004",
+  "scene": 21,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You didn't tell me you had changed the curtains."
+ },
+ {
+  "id": "S21-005",
+  "scene": 21,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I did them last week."
+ },
+ {
+  "id": "S21-006",
+  "scene": 21,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "These things are expensive. But when your mother asks for help, there are excuses."
+ },
+ {
+  "id": "S21-007",
+  "scene": 21,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, you have everything you asked for."
+ },
+ {
+  "id": "S21-008",
+  "scene": 21,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Now you're counting."
+ },
+ {
+  "id": "S21-009",
+  "scene": 21,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Look at your new people. All of you matching clothes."
+ },
+ {
+  "id": "S21-010",
+  "scene": 21,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's from the wedding."
+ },
+ {
+  "id": "S21-011",
+  "scene": 21,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You think you're one of them now?"
+ },
+ {
+  "id": "S21-012",
+  "scene": 21,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I never said that."
+ },
+ {
+  "id": "S21-013",
+  "scene": 21,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Just remember who gave birth to you."
+ },
+ {
+  "id": "S21-014",
+  "scene": 21,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Please, Mummy. We have malt or juice."
+ },
+ {
+  "id": "S21-015",
+  "scene": 21,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Anything."
+ },
+ {
+  "id": "S21-016",
+  "scene": 21,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're a good man. If only your wife would behave like one who knows what she has."
+ },
+ {
+  "id": "S21-017",
+  "scene": 21,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, Amara is doing well. I'd rather we didn't talk about her like that."
+ },
+ {
+  "id": "S21-018",
+  "scene": 21,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Ah. So I cannot correct my own daughter?"
+ },
+ {
+  "id": "S21-019",
+  "scene": 21,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You can speak to her. Respectfully."
+ },
+ {
+  "id": "S22-001",
+  "scene": 22,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "What?"
+ },
+ {
+  "id": "S22-002",
+  "scene": 22,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "To my mother."
+ },
+ {
+  "id": "S22-003",
+  "scene": 22,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't like anyone talking to you that way."
+ },
+ {
+  "id": "S22-004",
+  "scene": 22,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "She'll think I've been talking about her."
+ },
+ {
+  "id": "S22-005",
+  "scene": 22,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I only responded to what she said in front of me."
+ },
+ {
+  "id": "S22-006",
+  "scene": 22,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "She is my mother."
+ },
+ {
+  "id": "S22-007",
+  "scene": 22,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes."
+ },
+ {
+  "id": "S22-008",
+  "scene": 22,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "She has done a lot for me."
+ },
+ {
+  "id": "S22-009",
+  "scene": 22,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm not saying she hasn't."
+ },
+ {
+  "id": "S22-010",
+  "scene": 22,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Both things can be true. Someone can provide for you and still hurt you."
+ },
+ {
+  "id": "S22-011",
+  "scene": 22,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Can we not discuss my family?"
+ },
+ {
+  "id": "S22-012",
+  "scene": 22,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "All right."
+ },
+ {
+  "id": "S22-013",
+  "scene": 22,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Were you ever afraid of your mother?"
+ },
+ {
+  "id": "S22-014",
+  "scene": 22,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Sometimes when I'd done something silly. But not afraid that she'd stop loving me."
+ },
+ {
+  "id": "S22-015",
+  "scene": 22,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Lucky you."
+ },
+ {
+  "id": "S23-001",
+  "scene": 23,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Nothing big. Just food and cake."
+ },
+ {
+  "id": "S23-002",
+  "scene": 23,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "She's not comfortable with a crowd."
+ },
+ {
+  "id": "S23-003",
+  "scene": 23,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then no crowd. Ask her."
+ },
+ {
+  "id": "S23-004",
+  "scene": 23,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "What if we just bring the cake to her?"
+ },
+ {
+  "id": "S23-005",
+  "scene": 23,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "No arriving without an invitation. We learned that one."
+ },
+ {
+  "id": "S23-006",
+  "scene": 23,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you."
+ },
+ {
+  "id": "S23-007",
+  "scene": 23,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "I meant well, but it wasn't my place. A home is a home."
+ },
+ {
+  "id": "S23-008",
+  "scene": 23,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Sometimes I feel like she doesn't like me."
+ },
+ {
+  "id": "S23-009",
+  "scene": 23,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "You don't need to force it. Let her come to you."
+ },
+ {
+  "id": "S23-010",
+  "scene": 23,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "But I want her to feel included."
+ },
+ {
+  "id": "S23-011",
+  "scene": 23,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then leave a door open. Don't pull her through it."
+ },
+ {
+  "id": "S23-012",
+  "scene": 23,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy wants us to have a small birthday dinner. Just the family. Are you interested?"
+ },
+ {
+  "id": "S23-013",
+  "scene": 23,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't celebrate birthdays."
+ },
+ {
+  "id": "S23-014",
+  "scene": 23,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Okay. We can stay home."
+ },
+ {
+  "id": "S23-015",
+  "scene": 23,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "No ... it's fine. Dinner is fine. Just no big thing."
+ },
+ {
+  "id": "S24-001",
+  "scene": 24,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Still okay?"
+ },
+ {
+  "id": "S24-002",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes."
+ },
+ {
+  "id": "S24-003",
+  "scene": 24,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I drew you with your long hair."
+ },
+ {
+  "id": "S24-004",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "That's nice. Thank you."
+ },
+ {
+  "id": "S24-005",
+  "scene": 24,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "My dear, just this one thing."
+ },
+ {
+  "id": "S24-006",
+  "scene": 24,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "No singing if you don't want."
+ },
+ {
+  "id": "S24-007",
+  "scene": 24,
+  "character": "YOUNG AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, are we doing my birthday?"
+ },
+ {
+  "id": "S24-008",
+  "scene": 24,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Do you think money grows on trees? Stop disturbing me."
+ },
+ {
+  "id": "S24-009",
+  "scene": 24,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Make a wish, if you'd like."
+ },
+ {
+  "id": "S24-010",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Why are you taking pictures?"
+ },
+ {
+  "id": "S24-011",
+  "scene": 24,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Sorry, I—"
+ },
+ {
+  "id": "S24-012",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "So you can post it and tell everyone how wonderful your family is?"
+ },
+ {
+  "id": "S24-013",
+  "scene": 24,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara, she's put it down."
+ },
+ {
+  "id": "S24-014",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You all keep doing this. The food, the messages, the presents. For what?"
+ },
+ {
+  "id": "S24-015",
+  "scene": 24,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "We wanted to celebrate you."
+ },
+ {
+  "id": "S24-016",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I didn't ask you to celebrate me."
+ },
+ {
+  "id": "S24-017",
+  "scene": 24,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then we can stop."
+ },
+ {
+  "id": "S24-018",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You people keep pretending. Nobody is this nice for nothing."
+ },
+ {
+  "id": "S24-019",
+  "scene": 24,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara—"
+ },
+ {
+  "id": "S24-020",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Don't. You don't need to act like my brother, and you—"
+ },
+ {
+  "id": "S24-021",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Please stop calling me your sister."
+ },
+ {
+  "id": "S24-022",
+  "scene": 24,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "I really thought we were becoming friends."
+ },
+ {
+  "id": "S24-023",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You don't know anything about me."
+ },
+ {
+  "id": "S24-024",
+  "scene": 24,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "That's enough."
+ },
+ {
+  "id": "S24-025",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Of course you're defending them."
+ },
+ {
+  "id": "S24-026",
+  "scene": 24,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm asking you not to hurt them."
+ },
+ {
+  "id": "S24-027",
+  "scene": 24,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara, if we crossed a line, we can talk about it. But we will not insult each other at this table."
+ },
+ {
+  "id": "S24-028",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Fine."
+ },
+ {
+  "id": "S24-029",
+  "scene": 24,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Let me take you home."
+ },
+ {
+  "id": "S24-030",
+  "scene": 24,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Don't bother."
+ },
+ {
+  "id": "S25-001",
+  "scene": 25,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Don't start."
+ },
+ {
+  "id": "S25-002",
+  "scene": 25,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I need to talk to you."
+ },
+ {
+  "id": "S25-003",
+  "scene": 25,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your family has already done enough."
+ },
+ {
+  "id": "S25-004",
+  "scene": 25,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Ruth took a picture without asking. That was her mistake. She apologized immediately."
+ },
+ {
+  "id": "S25-005",
+  "scene": 25,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You don't know what people do when you're not there."
+ },
+ {
+  "id": "S25-006",
+  "scene": 25,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Tell me what they've done when I'm not there."
+ },
+ {
+  "id": "S25-007",
+  "scene": 25,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's the way they—"
+ },
+ {
+  "id": "S25-008",
+  "scene": 25,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "What?"
+ },
+ {
+  "id": "S25-009",
+  "scene": 25,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Why are you interrogating me?"
+ },
+ {
+  "id": "S25-010",
+  "scene": 25,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Because you accused my mother of pretending to love you. You told my sister not to call you her sister."
+ },
+ {
+  "id": "S25-011",
+  "scene": 25,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I love you. I won't let anyone mistreat you. And I won't pretend that what happened tonight was okay."
+ },
+ {
+  "id": "S25-012",
+  "scene": 25,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "So you're choosing them?"
+ },
+ {
+  "id": "S25-013",
+  "scene": 25,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm not choosing a side. I'm asking us to be responsible for how we treat people."
+ },
+ {
+  "id": "S25-014",
+  "scene": 25,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Maybe you should have married somebody from a perfect family."
+ },
+ {
+  "id": "S25-015",
+  "scene": 25,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I didn't marry your family. I married you."
+ },
+ {
+  "id": "S25-016",
+  "scene": 25,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "But I can't do the work of love for both of us. Please talk to me. Or talk to somebody you trust."
+ },
+ {
+  "id": "S26-001",
+  "scene": 26,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Should I apologize again?"
+ },
+ {
+  "id": "S26-002",
+  "scene": 26,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "For taking the picture, yes. But you don't need to apologize for liking her."
+ },
+ {
+  "id": "S26-003",
+  "scene": 26,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Maybe I made her feel pressured."
+ },
+ {
+  "id": "S26-004",
+  "scene": 26,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Perhaps. So we will give her space."
+ },
+ {
+  "id": "S26-005",
+  "scene": 26,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, I'm sorry."
+ },
+ {
+  "id": "S26-006",
+  "scene": 26,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "You didn't say those things."
+ },
+ {
+  "id": "S26-007",
+  "scene": 26,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "She's not speaking to me."
+ },
+ {
+  "id": "S26-008",
+  "scene": 26,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Loving somebody is not the same as allowing them to hurt you."
+ },
+ {
+  "id": "S26-009",
+  "scene": 26,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know."
+ },
+ {
+  "id": "S26-010",
+  "scene": 26,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Don't punish her. Don't abandon her. And don't keep explaining away what she does. Let her take responsibility."
+ },
+ {
+  "id": "S27-001",
+  "scene": 27,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "What would you each like to get from our conversation?"
+ },
+ {
+  "id": "S27-002",
+  "scene": 27,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I want us to be able to talk without attacking each other."
+ },
+ {
+  "id": "S27-003",
+  "scene": 27,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I want his family to leave me alone."
+ },
+ {
+  "id": "S27-004",
+  "scene": 27,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "What does leaving you alone look like?"
+ },
+ {
+  "id": "S27-005",
+  "scene": 27,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "No unnecessary calls. No gifts. No trying to act like we're best friends."
+ },
+ {
+  "id": "S27-006",
+  "scene": 27,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "You would prefer they ask before calling or giving you things?"
+ },
+ {
+  "id": "S27-007",
+  "scene": 27,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes."
+ },
+ {
+  "id": "S27-008",
+  "scene": 27,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "That is something you can communicate. Can we also explore why these offers feel threatening?"
+ },
+ {
+  "id": "S27-009",
+  "scene": 27,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Because people aren't nice for no reason."
+ },
+ {
+  "id": "S27-010",
+  "scene": 27,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "What usually happens after somebody is nice to you?"
+ },
+ {
+  "id": "S27-011",
+  "scene": 27,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "They bring it up. They say you owe them. Or they start telling you what you should do."
+ },
+ {
+  "id": "S27-012",
+  "scene": 27,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "Has that happened in David's family?"
+ },
+ {
+  "id": "S27-013",
+  "scene": 27,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Not yet."
+ },
+ {
+  "id": "S27-014",
+  "scene": 27,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "So we're dealing with two things: actual boundaries that matter to you, and an expectation that those boundaries will eventually be violated."
+ },
+ {
+  "id": "S27-015",
+  "scene": 27,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "That's what I've been—"
+ },
+ {
+  "id": "S27-016",
+  "scene": 27,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara, what would help you distinguish an expectation from an actual event?"
+ },
+ {
+  "id": "S27-017",
+  "scene": 27,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't know."
+ },
+ {
+  "id": "S27-018",
+  "scene": 27,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "That's an honest answer. We can start there."
+ },
+ {
+  "id": "S27-019",
+  "scene": 27,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "And what if I'm right?"
+ },
+ {
+  "id": "S27-020",
+  "scene": 27,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then you can respond to what actually happened and protect your boundaries. You don't have to ignore warning signs to learn how to notice kindness."
+ },
+ {
+  "id": "S28-001",
+  "scene": 28,
+  "character": "TEENAGE AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Everyone's presenting with these materials."
+ },
+ {
+  "id": "S28-002",
+  "scene": 28,
+  "character": "FATHER",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your mother will sort it out."
+ },
+ {
+  "id": "S28-003",
+  "scene": 28,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "If I hear that you were outside with your friends instead of washing plates, you'll return every kobo."
+ },
+ {
+  "id": "S29-001",
+  "scene": 29,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Hello, Auntie Amara."
+ },
+ {
+  "id": "S29-002",
+  "scene": 29,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Hello, Tara."
+ },
+ {
+  "id": "S29-003",
+  "scene": 29,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Are you angry with us?"
+ },
+ {
+  "id": "S29-004",
+  "scene": 29,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "No."
+ },
+ {
+  "id": "S29-005",
+  "scene": 29,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I thought I did something bad. Mummy said I didn't."
+ },
+ {
+  "id": "S29-006",
+  "scene": 29,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You didn't. You did nothing wrong."
+ },
+ {
+  "id": "S29-007",
+  "scene": 29,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Was my card ugly?"
+ },
+ {
+  "id": "S29-008",
+  "scene": 29,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "No. It was beautiful."
+ },
+ {
+  "id": "S29-009",
+  "scene": 29,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "But you left it there."
+ },
+ {
+  "id": "S29-010",
+  "scene": 29,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm sorry. I was upset about other things, and I didn't treat you very nicely."
+ },
+ {
+  "id": "S29-011",
+  "scene": 29,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I can make another one."
+ },
+ {
+  "id": "S29-012",
+  "scene": 29,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I would like that."
+ },
+ {
+  "id": "S29-013",
+  "scene": 29,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Tara, Liz is looking for you."
+ },
+ {
+  "id": "S29-014",
+  "scene": 29,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I got your message."
+ },
+ {
+  "id": "S29-015",
+  "scene": 29,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Okay."
+ },
+ {
+  "id": "S29-016",
+  "scene": 29,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you."
+ },
+ {
+  "id": "S29-017",
+  "scene": 29,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm sorry about the way I spoke to you."
+ },
+ {
+  "id": "S29-018",
+  "scene": 29,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know the picture bothered you. I'll ask next time."
+ },
+ {
+  "id": "S29-019",
+  "scene": 29,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's not just that. I was ... rude."
+ },
+ {
+  "id": "S29-020",
+  "scene": 29,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "You hurt me, Amara."
+ },
+ {
+  "id": "S29-021",
+  "scene": 29,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know."
+ },
+ {
+  "id": "S29-022",
+  "scene": 29,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "We don't have to sort everything out today."
+ },
+ {
+  "id": "S30-001",
+  "scene": 30,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I spoke to Ruth today."
+ },
+ {
+  "id": "S30-002",
+  "scene": 30,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "She told me you two talked."
+ },
+ {
+  "id": "S30-003",
+  "scene": 30,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Is she okay?"
+ },
+ {
+  "id": "S30-004",
+  "scene": 30,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "She's still hurt. She needs time."
+ },
+ {
+  "id": "S30-005",
+  "scene": 30,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm sorry I said you were choosing them."
+ },
+ {
+  "id": "S30-006",
+  "scene": 30,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you."
+ },
+ {
+  "id": "S30-007",
+  "scene": 30,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I felt like everybody was against me."
+ },
+ {
+  "id": "S30-008",
+  "scene": 30,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know that was how you felt."
+ },
+ {
+  "id": "S30-009",
+  "scene": 30,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I need you to be able to tell me that without deciding it must be true."
+ },
+ {
+  "id": "S30-010",
+  "scene": 30,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm trying."
+ },
+ {
+  "id": "S30-011",
+  "scene": 30,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know."
+ },
+ {
+  "id": "S30-012",
+  "scene": 30,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "What if I do it again?"
+ },
+ {
+  "id": "S30-013",
+  "scene": 30,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then you notice it. You apologize. We try again. But I need to see effort, not just hear promises."
+ },
+ {
+  "id": "S30-014",
+  "scene": 30,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Want some?"
+ },
+ {
+  "id": "S30-015",
+  "scene": 30,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes, please."
+ },
+ {
+  "id": "S31-001",
+  "scene": 31,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "For the table. If they're suitable."
+ },
+ {
+  "id": "S31-002",
+  "scene": 31,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "They're lovely. Thank you."
+ },
+ {
+  "id": "S31-003",
+  "scene": 31,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Hi, Amara."
+ },
+ {
+  "id": "S31-004",
+  "scene": 31,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Hi."
+ },
+ {
+  "id": "S31-005",
+  "scene": 31,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "He made mistakes. I made mistakes. We tried to say sorry when we did."
+ },
+ {
+  "id": "S31-006",
+  "scene": 31,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "I miss him."
+ },
+ {
+  "id": "S31-007",
+  "scene": 31,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Were you always like this?"
+ },
+ {
+  "id": "S31-008",
+  "scene": 31,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Like what, my dear?"
+ },
+ {
+  "id": "S31-009",
+  "scene": 31,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Close."
+ },
+ {
+  "id": "S31-010",
+  "scene": 31,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "We fought plenty as children."
+ },
+ {
+  "id": "S31-011",
+  "scene": 31,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Elizabeth once tried to sell my bicycle."
+ },
+ {
+  "id": "S31-012",
+  "scene": 31,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "You broke my radio!"
+ },
+ {
+  "id": "S31-013",
+  "scene": 31,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "We weren't perfect. We just wanted this house to be a place our children could come back to."
+ },
+ {
+  "id": "S31-014",
+  "scene": 31,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, she—"
+ },
+ {
+  "id": "S31-015",
+  "scene": 31,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Everything okay?"
+ },
+ {
+  "id": "S31-016",
+  "scene": 31,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "They're discussing me again."
+ },
+ {
+  "id": "S31-017",
+  "scene": 31,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Did you hear what they said?"
+ },
+ {
+  "id": "S31-018",
+  "scene": 31,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I heard Elizabeth."
+ },
+ {
+  "id": "S31-019",
+  "scene": 31,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "What words did you hear?"
+ },
+ {
+  "id": "S31-020",
+  "scene": 31,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "She said, \"Mummy, she...\""
+ },
+ {
+  "id": "S31-021",
+  "scene": 31,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Shall we ask them?"
+ },
+ {
+  "id": "S31-022",
+  "scene": 31,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Liz, I'm sorry to interrupt. Were you talking about me?"
+ },
+ {
+  "id": "S31-023",
+  "scene": 31,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "No. I'm talking about Tara's teacher. She's been asking for a meeting."
+ },
+ {
+  "id": "S31-024",
+  "scene": 31,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Oh."
+ },
+ {
+  "id": "S31-025",
+  "scene": 31,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Is everything all right?"
+ },
+ {
+  "id": "S31-026",
+  "scene": 31,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I thought ... never mind. I'm sorry."
+ },
+ {
+  "id": "S31-027",
+  "scene": 31,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's okay to ask. You don't need to leave every time something worries you."
+ },
+ {
+  "id": "S32-001",
+  "scene": 32,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Look at the time. I've been waiting."
+ },
+ {
+  "id": "S32-002",
+  "scene": 32,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I told you I'd come after lunch."
+ },
+ {
+  "id": "S32-003",
+  "scene": 32,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "With them, of course."
+ },
+ {
+  "id": "S32-004",
+  "scene": 32,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, this is the medicine I brought you last month."
+ },
+ {
+  "id": "S32-005",
+  "scene": 32,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm managing it."
+ },
+ {
+  "id": "S32-006",
+  "scene": 32,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's not something you manage. You're supposed to take it every day."
+ },
+ {
+  "id": "S32-007",
+  "scene": 32,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "So that it finishes, and you say I'm costing you money? Leave it."
+ },
+ {
+  "id": "S32-008",
+  "scene": 32,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You are forgetting your real family."
+ },
+ {
+  "id": "S32-009",
+  "scene": 32,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, I'm not forgetting you."
+ },
+ {
+  "id": "S32-010",
+  "scene": 32,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "That woman is smiling now. Wait until you have children. She'll tell you how to raise them."
+ },
+ {
+  "id": "S32-011",
+  "scene": 32,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Has she ever done anything like that to me?"
+ },
+ {
+  "id": "S32-012",
+  "scene": 32,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Must you experience fire before you know it burns?"
+ },
+ {
+  "id": "S32-013",
+  "scene": 32,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "But what if it's not fire?"
+ },
+ {
+  "id": "S32-014",
+  "scene": 32,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "What are you talking about?"
+ },
+ {
+  "id": "S32-015",
+  "scene": 32,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Nothing."
+ },
+ {
+  "id": "S33-001",
+  "scene": 33,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Most hotel lobbies are designed to impress you. I'd like this one to receive you. A person arrives tired. They've been travelling. They're wondering if they are dressed properly for the place."
+ },
+ {
+  "id": "S33-002",
+  "scene": 33,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "So nothing in this room should ask them to prove anything. There is a chair. The chair is already facing them."
+ },
+ {
+  "id": "S33-003",
+  "scene": 33,
+  "character": "CHIEF MRS. BASSEY",
+  "source": "on screen",
+  "cue": "",
+  "text": "Miss Effiong, who taught you to think about a room like that?"
+ },
+ {
+  "id": "S33-004",
+  "scene": 33,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I think ... I've been in the other kind."
+ },
+ {
+  "id": "S34-001",
+  "scene": 34,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mama. Mama Beatrice, it's Elizabeth. David's sister. You're in my hospital. I'm here."
+ },
+ {
+  "id": "S34-002",
+  "scene": 34,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "My ... wrapper."
+ },
+ {
+  "id": "S34-003",
+  "scene": 34,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "I have it. Nobody is looking. Can you squeeze my hand?"
+ },
+ {
+  "id": "S34-004",
+  "scene": 34,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Call Dr. Edet. Now, please, not when he finishes his tea."
+ },
+ {
+  "id": "S34-005",
+  "scene": 34,
+  "character": "DAVID",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "I'm on the Akamkpa road. I'm one hour away. Amara's phone is ringing out. How is she?"
+ },
+ {
+  "id": "S34-006",
+  "scene": 34,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Liz is with her. They want a deposit before they admit her."
+ },
+ {
+  "id": "S34-007",
+  "scene": 34,
+  "character": "DAVID",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "How much? The network is ... Samuel? Samuel?"
+ },
+ {
+  "id": "S34-008",
+  "scene": 34,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Beatrice Effiong. Whatever it is."
+ },
+ {
+  "id": "S34-009",
+  "scene": 34,
+  "character": "CLERK",
+  "source": "on screen",
+  "cue": "",
+  "text": "Relationship to the patient?"
+ },
+ {
+  "id": "S34-010",
+  "scene": 34,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Family."
+ },
+ {
+  "id": "S35-001",
+  "scene": 35,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "She's stable. She's sleeping. Look at me. She's stable."
+ },
+ {
+  "id": "S35-002",
+  "scene": 35,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Eleven missed calls. I was talking about chairs. I was standing there talking about chairs."
+ },
+ {
+  "id": "S35-003",
+  "scene": 35,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You were working. You couldn't have known."
+ },
+ {
+  "id": "S35-004",
+  "scene": 35,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "The medicine was full, David. I saw the pack. I saw it last week, and she told me she was managing it, and I was late, and I left."
+ },
+ {
+  "id": "S35-005",
+  "scene": 35,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Her blood pressure was dangerously high. It's coming down slowly, which is how we want it. There's no sign of a stroke. She'll be here a few days, and then she'll need to actually take her tablets."
+ },
+ {
+  "id": "S35-006",
+  "scene": 35,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You were with her?"
+ },
+ {
+  "id": "S35-007",
+  "scene": 35,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "From the door."
+ },
+ {
+  "id": "S35-008",
+  "scene": 35,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Was she frightened?"
+ },
+ {
+  "id": "S35-009",
+  "scene": 35,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes. She asked for you. Then she told me my uniform was not well ironed. So I knew she would be fine."
+ },
+ {
+  "id": "S35-010",
+  "scene": 35,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "How long has your mother been here?"
+ },
+ {
+  "id": "S35-011",
+  "scene": 35,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Since four."
+ },
+ {
+  "id": "S35-012",
+  "scene": 35,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "The deposit. The admission. What do I need to sign? Where do I pay?"
+ },
+ {
+  "id": "S35-013",
+  "scene": 35,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's handled. Don't think about that tonight."
+ },
+ {
+  "id": "S35-014",
+  "scene": 35,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Handled how?"
+ },
+ {
+  "id": "S35-015",
+  "scene": 35,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Tomorrow. Go and hold your mother's hand."
+ },
+ {
+  "id": "S35-016",
+  "scene": 35,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Tell her. She'll want to know."
+ },
+ {
+  "id": "S35-017",
+  "scene": 35,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "She's had enough for one day."
+ },
+ {
+  "id": "S35-018",
+  "scene": 35,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "David. That is not yours to decide."
+ },
+ {
+  "id": "S36-001",
+  "scene": 36,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're still here."
+ },
+ {
+  "id": "S36-002",
+  "scene": 36,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm a widow and I don't sleep. It's a very good arrangement for hospitals."
+ },
+ {
+  "id": "S36-003",
+  "scene": 36,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "What do you want?"
+ },
+ {
+  "id": "S36-004",
+  "scene": 36,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "This orange, mostly."
+ },
+ {
+  "id": "S36-005",
+  "scene": 36,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm serious. A person doesn't sit in a plastic chair all night for nothing."
+ },
+ {
+  "id": "S36-006",
+  "scene": 36,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "When my husband was dying, it was in this hospital. The other wing. A woman I didn't know came and sat with me. She was selling groundnuts outside. She sat for two hours, and she didn't say one word, and then she went back to her groundnuts."
+ },
+ {
+  "id": "S36-007",
+  "scene": 36,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "What did she want?"
+ },
+ {
+  "id": "S36-008",
+  "scene": 36,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "I've been thinking about it for six years. I think she saw a chair next to me and nobody in it."
+ },
+ {
+  "id": "S36-009",
+  "scene": 36,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Nobody has ever sat with me."
+ },
+ {
+  "id": "S36-010",
+  "scene": 36,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then they were foolish."
+ },
+ {
+  "id": "S37-001",
+  "scene": 37,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Effiong, Beatrice. She's being discharged. I'd like to settle the bill."
+ },
+ {
+  "id": "S37-002",
+  "scene": 37,
+  "character": "CLERK",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's settled, madam. Deposit, drugs, tests, ward. Everything."
+ },
+ {
+  "id": "S37-003",
+  "scene": 37,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "That's not possible. By whom?"
+ },
+ {
+  "id": "S37-004",
+  "scene": 37,
+  "character": "CLERK",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mr. Samuel Ekanem paid the deposit. The balance is from Mrs. Margaret Ekanem. Four hundred and eighty thousand naira. You have good people, madam."
+ },
+ {
+  "id": "S37-005",
+  "scene": 37,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "So."
+ },
+ {
+  "id": "S37-006",
+  "scene": 37,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Did you know?"
+ },
+ {
+  "id": "S37-007",
+  "scene": 37,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Nobody told me. They let me eat that woman's orange."
+ },
+ {
+  "id": "S37-008",
+  "scene": 37,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Now they have bought you. Next time you open your mouth in that house, somebody will remember my hospital bill. You'll see. I told you. Did I not tell you?"
+ },
+ {
+  "id": "S37-009",
+  "scene": 37,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "\"It's handled.\""
+ },
+ {
+  "id": "S37-010",
+  "scene": 37,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I was going to tell you."
+ },
+ {
+  "id": "S37-011",
+  "scene": 37,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "When?"
+ },
+ {
+  "id": "S37-012",
+  "scene": 37,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "When you had slept. When she was home. Amara, they needed a deposit in ten minutes, and Samuel was the one standing there."
+ },
+ {
+  "id": "S37-013",
+  "scene": 37,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm not asking about the ten minutes. I'm asking about the three days. I have thanked your brother for coming. I have thanked your mother for sitting. And they stood there and let me talk, and all of them knew. Everybody knew but me."
+ },
+ {
+  "id": "S37-014",
+  "scene": 37,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're right. I should have told you that night."
+ },
+ {
+  "id": "S37-015",
+  "scene": 37,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Why didn't you?"
+ },
+ {
+  "id": "S37-016",
+  "scene": 37,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Because I knew you would look at me the way you're looking at me now."
+ },
+ {
+  "id": "S37-017",
+  "scene": 37,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "So you managed me."
+ },
+ {
+  "id": "S37-018",
+  "scene": 37,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I was wrong to hide it. But please hear me. What they did wasn't wrong."
+ },
+ {
+  "id": "S38-001",
+  "scene": 38,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara. How's your mum?"
+ },
+ {
+  "id": "S38-002",
+  "scene": 38,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Come and eat, my dear. You must be so tired."
+ },
+ {
+  "id": "S38-003",
+  "scene": 38,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara. Don't do this."
+ },
+ {
+  "id": "S38-004",
+  "scene": 38,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Four hundred and eighty thousand. You can count it."
+ },
+ {
+  "id": "S38-005",
+  "scene": 38,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Please, put that away. Nobody asked you for it."
+ },
+ {
+  "id": "S38-006",
+  "scene": 38,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Not yet."
+ },
+ {
+  "id": "S38-007",
+  "scene": 38,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Soup, nine containers. Fabric samples. One supplier. One brooch. One birthday cake. I don't know what you people charge for cake. Tell me. I'll pay that too."
+ },
+ {
+  "id": "S38-008",
+  "scene": 38,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "You wrote it down?"
+ },
+ {
+  "id": "S38-009",
+  "scene": 38,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Somebody always does."
+ },
+ {
+  "id": "S38-010",
+  "scene": 38,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Tara, go to your grandmother's room, please."
+ },
+ {
+  "id": "S38-011",
+  "scene": 38,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your mother was on a trolley. What did you want me to do? Send you an invoice?"
+ },
+ {
+  "id": "S38-012",
+  "scene": 38,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I wanted you to ask me!"
+ },
+ {
+  "id": "S38-013",
+  "scene": 38,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're right to be angry that you weren't told. I said so to David. Be angry about that. But don't stand here and call it a trick."
+ },
+ {
+  "id": "S38-014",
+  "scene": 38,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then what is it? What is it for? Every one of you, always smiling, always feeding me, always so good. What is it for?"
+ },
+ {
+  "id": "S38-015",
+  "scene": 38,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "My dear, sit down. Let us talk about—"
+ },
+ {
+  "id": "S38-016",
+  "scene": 38,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "No. I know what it is."
+ },
+ {
+  "id": "S38-017",
+  "scene": 38,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your husband died, and this house went quiet, and you couldn't bear it. So you collect people. You feed them so that they can't leave. That's not love, ma. That's a lonely woman buying company."
+ },
+ {
+  "id": "S38-018",
+  "scene": 38,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Get out."
+ },
+ {
+  "id": "S38-019",
+  "scene": 38,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Ruth."
+ },
+ {
+  "id": "S38-020",
+  "scene": 38,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "No, Mummy! She can say anything she likes about me. Not that."
+ },
+ {
+  "id": "S38-021",
+  "scene": 38,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Ruth. Sit."
+ },
+ {
+  "id": "S38-022",
+  "scene": 38,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Samuel. Take the money."
+ },
+ {
+  "id": "S38-023",
+  "scene": 38,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, I'm not going to—"
+ },
+ {
+  "id": "S38-024",
+  "scene": 38,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "She has told us it is a debt. If paying it will let her sleep, then take it. Write her a receipt."
+ },
+ {
+  "id": "S38-025",
+  "scene": 38,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "There. You don't owe this family anything. Not for the bill, not for the soup. It is finished."
+ },
+ {
+  "id": "S38-026",
+  "scene": 38,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Now I'm going to ask you to leave my house. Not for ever. Today. I cannot be kind to you today, and I don't want to say something I'll be sorry for."
+ },
+ {
+  "id": "S39-001",
+  "scene": 39,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Give me the keys."
+ },
+ {
+  "id": "S39-002",
+  "scene": 39,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Say it. Whatever you're going to say, say it."
+ },
+ {
+  "id": "S39-003",
+  "scene": 39,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I hid the bill. That's mine. I'll carry it. You had a right to walk in there and be angry with me."
+ },
+ {
+  "id": "S39-004",
+  "scene": 39,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "David—"
+ },
+ {
+  "id": "S39-005",
+  "scene": 39,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "But you looked for the softest place she has. You looked for it, and you found it, and you pushed. That was my father, Amara. You picked up my father and threw him at her."
+ },
+ {
+  "id": "S39-006",
+  "scene": 39,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I have told everybody to be patient. I've told them she's been hurt, she's learning, give her time. I've stood in the middle until I don't know my own shape. I can't explain this one. I don't want to."
+ },
+ {
+  "id": "S39-007",
+  "scene": 39,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "So you're leaving."
+ },
+ {
+  "id": "S39-008",
+  "scene": 39,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I didn't say that."
+ },
+ {
+  "id": "S39-009",
+  "scene": 39,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're standing there with your face like that, and you're leaving."
+ },
+ {
+  "id": "S39-010",
+  "scene": 39,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm going to sit with my mother this evening. I'll sleep at Samuel's tonight, because if I come home I'll pretend it's all right, and it is not all right. Tomorrow I'll come home, and we'll talk."
+ },
+ {
+  "id": "S40-001",
+  "scene": 40,
+  "character": "FATHER",
+  "source": "on screen",
+  "cue": "",
+  "text": "Be a good girl."
+ },
+ {
+  "id": "S40-002",
+  "scene": 40,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "whispering",
+  "text": "Everybody says that."
+ },
+ {
+  "id": "S41-001",
+  "scene": 41,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I told you."
+ },
+ {
+  "id": "S41-002",
+  "scene": 41,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Come in. You're letting in mosquitoes."
+ },
+ {
+  "id": "S42-001",
+  "scene": 42,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Jesus. It's serious."
+ },
+ {
+  "id": "S42-002",
+  "scene": 42,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I drove past the flat. Her car's gone."
+ },
+ {
+  "id": "S42-003",
+  "scene": 42,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Her mother's?"
+ },
+ {
+  "id": "S42-004",
+  "scene": 42,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Where else? I told her I would come home in the morning. I told her in plain English."
+ },
+ {
+  "id": "S42-005",
+  "scene": 42,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Maybe she doesn't speak that one."
+ },
+ {
+  "id": "S42-006",
+  "scene": 42,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I thought if I loved her enough, she would stop being afraid. I thought it was like water. You just keep pouring."
+ },
+ {
+  "id": "S42-007",
+  "scene": 42,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "And if the cup is upside down?"
+ },
+ {
+  "id": "S42-008",
+  "scene": 42,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Since when are you wise?"
+ },
+ {
+  "id": "S42-009",
+  "scene": 42,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's late. It'll pass."
+ },
+ {
+  "id": "S42-010",
+  "scene": 42,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Can I tell you something? When I took that money, she looked at me as if I'd hit her. She paid every kobo, and she looked robbed."
+ },
+ {
+  "id": "S42-011",
+  "scene": 42,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I should have told her about the bill."
+ },
+ {
+  "id": "S42-012",
+  "scene": 42,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes. You should."
+ },
+ {
+  "id": "S42-013",
+  "scene": 42,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You're supposed to say it's not my fault."
+ },
+ {
+  "id": "S42-014",
+  "scene": 42,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "That one is your fault. What she said to Mummy is her fault. Let everybody carry their own load, or we'll be here till Christmas."
+ },
+ {
+  "id": "S42-015",
+  "scene": 42,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "There he is."
+ },
+ {
+  "id": "S43-001",
+  "scene": 43,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy. Come to bed."
+ },
+ {
+  "id": "S43-002",
+  "scene": 43,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "She wasn't completely wrong, you know."
+ },
+ {
+  "id": "S43-003",
+  "scene": 43,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Don't say that. She was cruel."
+ },
+ {
+  "id": "S43-004",
+  "scene": 43,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "She was cruel. And she wasn't completely wrong. A person can be both."
+ },
+ {
+  "id": "S43-005",
+  "scene": 43,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "After the burial, you all went back to your lives, as you should. And I would stand in this kitchen and cook for six people. I didn't know how to cook for one. I still don't."
+ },
+ {
+  "id": "S43-006",
+  "scene": 43,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "So yes. I like a full table. I like it too much, perhaps. I walked into that girl's kitchen with my soup, and I didn't ask who it was for."
+ },
+ {
+  "id": "S43-007",
+  "scene": 43,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "It was love."
+ },
+ {
+  "id": "S43-008",
+  "scene": 43,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "It was love. And it was also me, being afraid of a quiet house. She has sharp eyes, that one. I wish she'd use them on her own pain."
+ },
+ {
+  "id": "S43-009",
+  "scene": 43,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Will you forgive her?"
+ },
+ {
+  "id": "S43-010",
+  "scene": 43,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "I already have, I think. But she can't have it by post. She'll have to come and get it."
+ },
+ {
+  "id": "S43-011",
+  "scene": 43,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Should I put this away?"
+ },
+ {
+  "id": "S43-012",
+  "scene": 43,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Leave it."
+ },
+ {
+  "id": "S44-001",
+  "scene": 44,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "It's still two metres."
+ },
+ {
+  "id": "S44-002",
+  "scene": 44,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm checking."
+ },
+ {
+  "id": "S44-003",
+  "scene": 44,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Where are you sleeping?"
+ },
+ {
+  "id": "S44-004",
+  "scene": 44,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I paid them. I thought you'd be proud of me. I don't owe anybody anything."
+ },
+ {
+  "id": "S44-005",
+  "scene": 44,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "How does it feel?"
+ },
+ {
+  "id": "S44-006",
+  "scene": 44,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Clean."
+ },
+ {
+  "id": "S44-007",
+  "scene": 44,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You look terrible for a clean person."
+ },
+ {
+  "id": "S44-008",
+  "scene": 44,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "She told me to go, and I thought, good. Finally. Finally one of them has shown me. And then she said, \"Not for ever.\" Ine, I have been waiting six months for that woman to be wicked, and when I made her, when I really made her, she said, \"Not for ever.\""
+ },
+ {
+  "id": "S44-009",
+  "scene": 44,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Can I say something as your friend, and not as somebody on your payroll?"
+ },
+ {
+  "id": "S44-010",
+  "scene": 44,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You'll say it anyway."
+ },
+ {
+  "id": "S44-011",
+  "scene": 44,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You set an exam for these people. You didn't tell them there was an exam. Every time they passed, you made the next one harder. And yesterday you finally set one that nobody could pass, and you've been carrying the result in your pocket."
+ },
+ {
+  "id": "S44-012",
+  "scene": 44,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "David has called the office six times. He isn't asking me to put you on. He's asking me if you've eaten."
+ },
+ {
+  "id": "S44-013",
+  "scene": 44,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I left before he could."
+ },
+ {
+  "id": "S44-014",
+  "scene": 44,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know."
+ },
+ {
+  "id": "S44-015",
+  "scene": 44,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "He said he'd be home at nine."
+ },
+ {
+  "id": "S44-016",
+  "scene": 44,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "And was he?"
+ },
+ {
+  "id": "S44-017",
+  "scene": 44,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't know. I wasn't there."
+ },
+ {
+  "id": "S45-001",
+  "scene": 45,
+  "character": "MRS. OKON",
+  "source": "on screen",
+  "cue": "",
+  "text": "I made too much pepper soup. I said let me bring for Mama Amara. How is the body?"
+ },
+ {
+  "id": "S45-002",
+  "scene": 45,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "We've eaten."
+ },
+ {
+  "id": "S45-003",
+  "scene": 45,
+  "character": "MRS. OKON",
+  "source": "on screen",
+  "cue": "",
+  "text": "Keep it for tomorrow, then."
+ },
+ {
+  "id": "S45-004",
+  "scene": 45,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Take it. I don't want something that I'll hear about later."
+ },
+ {
+  "id": "S45-005",
+  "scene": 45,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, she's the one who found you. She carried your slipper to the hospital."
+ },
+ {
+  "id": "S45-006",
+  "scene": 45,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Exactly. You see how it starts?"
+ },
+ {
+  "id": "S45-007",
+  "scene": 45,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "When last did anybody visit you?"
+ },
+ {
+  "id": "S45-008",
+  "scene": 45,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't like visitors."
+ },
+ {
+  "id": "S45-009",
+  "scene": 45,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "No. When?"
+ },
+ {
+  "id": "S45-010",
+  "scene": 45,
+  "character": "BEATRICE",
+  "source": "off screen",
+  "cue": "",
+  "text": "No, no, that's not how you cook it. Who taught you that? ... Yes, I took them. Both ... Yes, with food. You're worse than a nurse."
+ },
+ {
+  "id": "S45-011",
+  "scene": 45,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Who is that?"
+ },
+ {
+  "id": "S45-012",
+  "scene": 45,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Nobody. Wrong number."
+ },
+ {
+  "id": "S45-013",
+  "scene": 45,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "How long has she been calling you?"
+ },
+ {
+  "id": "S45-014",
+  "scene": 45,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Every evening. Since the hospital."
+ },
+ {
+  "id": "S45-015",
+  "scene": 45,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Since Sunday too? After what I ... She called after that?"
+ },
+ {
+  "id": "S45-016",
+  "scene": 45,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "What happened on Sunday?"
+ },
+ {
+  "id": "S45-017",
+  "scene": 45,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "She didn't tell you?"
+ },
+ {
+  "id": "S45-018",
+  "scene": 45,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "She said you were tired, and that I should make sure you were eating."
+ },
+ {
+  "id": "S46-001",
+  "scene": 46,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "reading",
+  "text": "\"I ate one slice.\""
+ },
+ {
+  "id": "S47-001",
+  "scene": 47,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "You paid the debt."
+ },
+ {
+  "id": "S47-002",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "All of it."
+ },
+ {
+  "id": "S47-003",
+  "scene": 47,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "And what did you find on the other side?"
+ },
+ {
+  "id": "S47-004",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Nobody. There was nobody there."
+ },
+ {
+  "id": "S47-005",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I used to write down everything my mother gave me."
+ },
+ {
+  "id": "S47-006",
+  "scene": 47,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "What made you do that?"
+ },
+ {
+  "id": "S47-007",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "So that if she said I'd forgotten her sacrifices, I could show her I hadn't."
+ },
+ {
+  "id": "S47-008",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I thought every family behaved like that."
+ },
+ {
+  "id": "S47-009",
+  "scene": 47,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "What did it mean to accept something from someone?"
+ },
+ {
+  "id": "S47-010",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "That I owed them."
+ },
+ {
+  "id": "S47-011",
+  "scene": 47,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "And your husband's family?"
+ },
+ {
+  "id": "S47-012",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "They give me things. I wait for them to ask for something back."
+ },
+ {
+  "id": "S47-013",
+  "scene": 47,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "What happens while you're waiting?"
+ },
+ {
+  "id": "S47-014",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I look for reasons not to like them."
+ },
+ {
+  "id": "S47-015",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Sometimes ... I'm angry when they're nice to me. I don't even know why."
+ },
+ {
+  "id": "S47-016",
+  "scene": 47,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "What feeling is underneath that anger?"
+ },
+ {
+  "id": "S47-017",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I wish my mother was like her."
+ },
+ {
+  "id": "S47-018",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "And I hate that I wish that."
+ },
+ {
+  "id": "S47-019",
+  "scene": 47,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "You can grieve what you didn't receive. You can care about your mother and be honest about what hurt you."
+ },
+ {
+  "id": "S47-020",
+  "scene": 47,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't know how to change."
+ },
+ {
+  "id": "S47-021",
+  "scene": 47,
+  "character": "MRS. ETIM",
+  "source": "on screen",
+  "cue": "",
+  "text": "One relationship, one decision at a time."
+ },
+ {
+  "id": "S48-001",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You kept it."
+ },
+ {
+  "id": "S48-002",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "It was in the box."
+ },
+ {
+  "id": "S48-003",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You wrote on the back. You folded it so many times that it's nearly in two pieces."
+ },
+ {
+  "id": "S48-004",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "It was a good drawing."
+ },
+ {
+  "id": "S48-005",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You never told me."
+ },
+ {
+  "id": "S48-006",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, I need to talk to you."
+ },
+ {
+  "id": "S48-007",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "What is it?"
+ },
+ {
+  "id": "S48-008",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "When I was growing up, why was it so difficult for you to say you were proud of me?"
+ },
+ {
+  "id": "S48-009",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Who put this in your head?"
+ },
+ {
+  "id": "S48-010",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Nobody. It's something I've wanted to ask you for a long time."
+ },
+ {
+  "id": "S48-011",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Did you lack anything? Did I not pay your school fees?"
+ },
+ {
+  "id": "S48-012",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You did. And I'm grateful."
+ },
+ {
+  "id": "S48-013",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Then what is the problem?"
+ },
+ {
+  "id": "S48-014",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I was afraid to come home with bad news. I was afraid to ask you for anything. Even when I did well, I didn't know whether you'd be happy with me."
+ },
+ {
+  "id": "S48-015",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your father left most of the work to me, and then he left. I did what I could. I had no time to be pampering anybody."
+ },
+ {
+  "id": "S48-016",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know it was hard for you."
+ },
+ {
+  "id": "S48-017",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "But I was a child, Mummy."
+ },
+ {
+  "id": "S48-018",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I needed you to love me without making me feel as though I had to pay for it."
+ },
+ {
+  "id": "S48-019",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "You think I didn't love you?"
+ },
+ {
+  "id": "S48-020",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I think you loved me in the way you knew. But I was hurt in the way I experienced it."
+ },
+ {
+  "id": "S48-021",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "My own mother never asked me how I felt. I was working before I was your age."
+ },
+ {
+  "id": "S48-022",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm sorry you went through that."
+ },
+ {
+  "id": "S48-023",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "When your father was going, he gave me a paper. Did you know that? He had written down everything he spent on me. Seventeen years. My hospital, when I had you. It was on the list."
+ },
+ {
+  "id": "S48-024",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I said to myself, nobody will ever do that to me again. Before anybody can count for me, I will count first."
+ },
+ {
+  "id": "S48-025",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "And then you counted for me."
+ },
+ {
+  "id": "S48-026",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes."
+ },
+ {
+  "id": "S48-027",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't know what you want me to say."
+ },
+ {
+  "id": "S48-028",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I wanted us to talk. That's all."
+ },
+ {
+  "id": "S48-029",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I was not a perfect mother."
+ },
+ {
+  "id": "S48-030",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I wasn't asking for perfection."
+ },
+ {
+  "id": "S48-031",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I can't keep living as if love is a debt. And I won't let anyone tell me I have betrayed you because somebody else loves me."
+ },
+ {
+  "id": "S48-032",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your husband's mother is not your mother."
+ },
+ {
+  "id": "S48-033",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know. You're my mother. That doesn't mean I can't love her too."
+ },
+ {
+  "id": "S48-034",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm going to see my husband today. I'll call you tomorrow, about your tablets. And if you'd like, we can talk again."
+ },
+ {
+  "id": "S48-035",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Amara."
+ },
+ {
+  "id": "S48-036",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Have you eaten?"
+ },
+ {
+  "id": "S48-037",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Not yet."
+ },
+ {
+  "id": "S48-038",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "There's rice in the kitchen."
+ },
+ {
+  "id": "S48-039",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you, Mummy."
+ },
+ {
+  "id": "S48-040",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "There's pepper soup also. From Mrs. Okon."
+ },
+ {
+  "id": "S48-041",
+  "scene": 48,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You took it?"
+ },
+ {
+  "id": "S48-042",
+  "scene": 48,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "She brought it again. The woman doesn't hear word."
+ },
+ {
+  "id": "S49-001",
+  "scene": 49,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You chose the place."
+ },
+ {
+  "id": "S49-002",
+  "scene": 49,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I wanted to see if the wall was still holding."
+ },
+ {
+  "id": "S49-003",
+  "scene": 49,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "It took me nine days to move that load. I never told you. I didn't want you to think you owed me a window."
+ },
+ {
+  "id": "S49-004",
+  "scene": 49,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm going to say something, and I don't want you to help me."
+ },
+ {
+  "id": "S49-005",
+  "scene": 49,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "What I said to your mother about your father was the worst thing I have ever said to a person. I knew it was. I chose it because I knew. I wasn't confused, and I wasn't frightened, not at that second. I wanted her to stop being good, so that I could stop waiting. I'm sorry. I'm not sorry that you were upset. I'm sorry that I did it."
+ },
+ {
+  "id": "S49-006",
+  "scene": 49,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you."
+ },
+ {
+  "id": "S49-007",
+  "scene": 49,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "And then you told me you would come home at nine o'clock, and I left at eight the night before."
+ },
+ {
+  "id": "S49-008",
+  "scene": 49,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I came home at nine."
+ },
+ {
+  "id": "S49-009",
+  "scene": 49,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know."
+ },
+ {
+  "id": "S49-010",
+  "scene": 49,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I had bread. I'd rehearsed a whole speech. I stood there, holding bread. You had put my shirt on the pillow, and I thought you had ... it looked like something you do for someone who has died."
+ },
+ {
+  "id": "S49-011",
+  "scene": 49,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "My father packed in the afternoon. I've spent thirteen years making sure that I would be the one holding the bag. You never bought the bag, David. I did."
+ },
+ {
+  "id": "S49-012",
+  "scene": 49,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Can I say mine?"
+ },
+ {
+  "id": "S49-013",
+  "scene": 49,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Please."
+ },
+ {
+  "id": "S49-014",
+  "scene": 49,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I hid that bill because I was afraid of you. Not of your anger. Of having to stand there and watch you hurt, and not be able to fix it. I called it protecting you. It wasn't. I decided what you could handle, and I told everybody else before I told you."
+ },
+ {
+  "id": "S49-015",
+  "scene": 49,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "It made me feel like a child outside a door."
+ },
+ {
+  "id": "S49-016",
+  "scene": 49,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know that now. I won't do it again. If it's bad news, you'll hear it first, and you'll hear it from me."
+ },
+ {
+  "id": "S49-017",
+  "scene": 49,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I can't be the only one holding the roof, Amara."
+ },
+ {
+  "id": "S49-018",
+  "scene": 49,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "No. We move the load."
+ },
+ {
+  "id": "S49-019",
+  "scene": 49,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm seeing Mrs. Etim on my own. I've gone twice. I'm not doing it so you'll take me back. I would do it even if you didn't."
+ },
+ {
+  "id": "S49-020",
+  "scene": 49,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Take you back? Amara, I've been laying two plates. It's embarrassing. Samuel came over and thought I had a visitor."
+ },
+ {
+  "id": "S49-021",
+  "scene": 49,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You'll have to go and see her yourself. I won't carry that one for you."
+ },
+ {
+  "id": "S49-022",
+  "scene": 49,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I don't want you to."
+ },
+ {
+  "id": "S50-001",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Come and sit."
+ },
+ {
+  "id": "S50-002",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I owe you an apology."
+ },
+ {
+  "id": "S50-003",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Okay."
+ },
+ {
+  "id": "S50-004",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You have been kind to me, and I've treated you like you've been trying to harm me."
+ },
+ {
+  "id": "S50-005",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I thought if I made you angry enough, you would show me who you really were."
+ },
+ {
+  "id": "S50-006",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "And what did you think I really was?"
+ },
+ {
+  "id": "S50-007",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I thought you were waiting for me to make a mistake."
+ },
+ {
+  "id": "S50-008",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "My dear, I was waiting to get to know you."
+ },
+ {
+  "id": "S50-009",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "When you called, I ignored you. When you offered me food, I got angry. I know those things must have hurt you."
+ },
+ {
+  "id": "S50-010",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "They did."
+ },
+ {
+  "id": "S50-011",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "The birthday hurt me. What you said about my husband hurt me more. I wouldn't want anybody to speak to you that way either."
+ },
+ {
+  "id": "S50-012",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm sorry. Truly."
+ },
+ {
+  "id": "S50-013",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You were calling my mother every night. Even after that Sunday. And you never told her what I'd done."
+ },
+ {
+  "id": "S50-014",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "That was between you and me. She was ill."
+ },
+ {
+  "id": "S50-015",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I took the worst thing that ever happened to you, and I used it to win an argument."
+ },
+ {
+  "id": "S50-016",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "You were cruel about it. You weren't blind about it. This house was very quiet, my dear. Some of that soup was for me."
+ },
+ {
+  "id": "S50-017",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "That doesn't make it a trick."
+ },
+ {
+  "id": "S50-018",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "No. It makes it soup."
+ },
+ {
+  "id": "S50-019",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you for saying it to my face. And I'm sorry for coming into your home without asking. Your privacy matters."
+ },
+ {
+  "id": "S50-020",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I appreciate that."
+ },
+ {
+  "id": "S50-021",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "We can start again, if you want."
+ },
+ {
+  "id": "S50-022",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Can I ask you something?"
+ },
+ {
+  "id": "S50-023",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes."
+ },
+ {
+  "id": "S50-024",
+  "scene": 50,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "When you said I didn't have to earn my place ... did you really mean that?"
+ },
+ {
+  "id": "S50-025",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "I did. Belonging doesn't mean you can hurt people. It means a mistake doesn't have to be the end of the relationship."
+ },
+ {
+  "id": "S50-026",
+  "scene": 50,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Would you like a hug?"
+ },
+ {
+  "id": "S51-001",
+  "scene": 51,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "We can go home, and come next week."
+ },
+ {
+  "id": "S51-002",
+  "scene": 51,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "If I go home, I'll never come."
+ },
+ {
+  "id": "S51-003",
+  "scene": 51,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I won't stay long. I came to say it to all of you, because I did it in front of all of you."
+ },
+ {
+  "id": "S51-004",
+  "scene": 51,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Elizabeth. You covered my mother before you did anything else. She told me. She has told me three times. I never thanked you, because I was busy looking for what was behind it. Thank you. And you told me to be angry about the right thing, and I didn't listen."
+ },
+ {
+  "id": "S51-005",
+  "scene": 51,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "I was very angry with you."
+ },
+ {
+  "id": "S51-006",
+  "scene": 51,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know."
+ },
+ {
+  "id": "S51-007",
+  "scene": 51,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm less angry today."
+ },
+ {
+  "id": "S51-008",
+  "scene": 51,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Samuel. They asked who you were to her, and you said family."
+ },
+ {
+  "id": "S51-009",
+  "scene": 51,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "The woman was holding a form. I panicked."
+ },
+ {
+  "id": "S51-010",
+  "scene": 51,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I threw money at you beside your own food. I'm sorry."
+ },
+ {
+  "id": "S51-011",
+  "scene": 51,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "I kept it, you know. The money. I want to be honest. You said you wanted to pay, so I let you pay."
+ },
+ {
+  "id": "S51-012",
+  "scene": 51,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Good. I'm glad you kept it."
+ },
+ {
+  "id": "S51-013",
+  "scene": 51,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "This is the most expensive napkin in Calabar. I thought it would make me free. I've read it every night, and all it says is that I had a family for six months, and I paid them to go away."
+ },
+ {
+  "id": "S51-014",
+  "scene": 51,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Can I have it back?"
+ },
+ {
+  "id": "S51-015",
+  "scene": 51,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm not there yet."
+ },
+ {
+  "id": "S51-016",
+  "scene": 51,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You don't have to be."
+ },
+ {
+  "id": "S51-017",
+  "scene": 51,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "I want to be. I'm just telling you I'm not. You hurt me twice, and the second time wasn't even aimed at me."
+ },
+ {
+  "id": "S51-018",
+  "scene": 51,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'll be here when you are. And if it takes long, I'll still be here."
+ },
+ {
+  "id": "S51-019",
+  "scene": 51,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Okay."
+ },
+ {
+  "id": "S51-020",
+  "scene": 51,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Can I come out now?"
+ },
+ {
+  "id": "S51-021",
+  "scene": 51,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Tara! How long have you been there?"
+ },
+ {
+  "id": "S51-022",
+  "scene": 51,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "This is the other one. I said I would make another one."
+ },
+ {
+  "id": "S51-023",
+  "scene": 51,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Is this me?"
+ },
+ {
+  "id": "S51-024",
+  "scene": 51,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes. You're deciding."
+ },
+ {
+  "id": "S51-025",
+  "scene": 51,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Well. The balance is getting cold."
+ },
+ {
+  "id": "S52-001",
+  "scene": 52,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "We got it."
+ },
+ {
+  "id": "S52-002",
+  "scene": 52,
+  "character": "INE",
+  "source": "on screen",
+  "cue": "",
+  "text": "We got it!"
+ },
+ {
+  "id": "S52-003",
+  "scene": 52,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I got the hotel project."
+ },
+ {
+  "id": "S52-004",
+  "scene": 52,
+  "character": "DAVID",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "You did?"
+ },
+ {
+  "id": "S52-005",
+  "scene": 52,
+  "character": "DAVID",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "I knew you could do it!"
+ },
+ {
+  "id": "S52-006",
+  "scene": 52,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You didn't know. I was terrified."
+ },
+ {
+  "id": "S52-007",
+  "scene": 52,
+  "character": "DAVID",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Fair. I'm very proud of you."
+ },
+ {
+  "id": "S52-008",
+  "scene": 52,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You can tell your family."
+ },
+ {
+  "id": "S52-009",
+  "scene": 52,
+  "character": "DAVID",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Are you sure?"
+ },
+ {
+  "id": "S52-010",
+  "scene": 52,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes."
+ },
+ {
+  "id": "S52-011",
+  "scene": 52,
+  "character": "DAVID",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Thank you. I should have asked before telling them about the meeting last time."
+ },
+ {
+  "id": "S52-012",
+  "scene": 52,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "We're learning."
+ },
+ {
+  "id": "S52-013",
+  "scene": 52,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I need a photographer when the project is complete. A good one."
+ },
+ {
+  "id": "S52-014",
+  "scene": 52,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Okay. Do you know any?"
+ },
+ {
+  "id": "S52-015",
+  "scene": 52,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I do."
+ },
+ {
+  "id": "S52-016",
+  "scene": 52,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your professional rate. And no family discount unless you offer one."
+ },
+ {
+  "id": "S52-017",
+  "scene": 52,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "I was planning to charge you extra."
+ },
+ {
+  "id": "S52-018",
+  "scene": 52,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Are you sure you want to work with me?"
+ },
+ {
+  "id": "S52-019",
+  "scene": 52,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I am. If you want to."
+ },
+ {
+  "id": "S53-001",
+  "scene": 53,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Hello, Mummy."
+ },
+ {
+  "id": "S53-002",
+  "scene": 53,
+  "character": "MARGARET",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "My dear. Is this a good time?"
+ },
+ {
+  "id": "S53-003",
+  "scene": 53,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes. Just a few minutes."
+ },
+ {
+  "id": "S53-004",
+  "scene": 53,
+  "character": "MARGARET",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "I made soup today. Would you like me to keep some?"
+ },
+ {
+  "id": "S53-005",
+  "scene": 53,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "What kind?"
+ },
+ {
+  "id": "S53-006",
+  "scene": 53,
+  "character": "MARGARET",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Afang."
+ },
+ {
+  "id": "S53-007",
+  "scene": 53,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Actually ... yes, please."
+ },
+ {
+  "id": "S53-008",
+  "scene": 53,
+  "character": "MARGARET",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Okay. Come whenever it's convenient. Or David can collect it."
+ },
+ {
+  "id": "S53-009",
+  "scene": 53,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you."
+ },
+ {
+  "id": "S53-010",
+  "scene": 53,
+  "character": "MARGARET",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "You're welcome. Go back to your work."
+ },
+ {
+  "id": "S53-011",
+  "scene": 53,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "What's funny?"
+ },
+ {
+  "id": "S53-012",
+  "scene": 53,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your mum is making soup."
+ },
+ {
+  "id": "S53-013",
+  "scene": 53,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Please tell me you said yes."
+ },
+ {
+  "id": "S53-014",
+  "scene": 53,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I did."
+ },
+ {
+  "id": "S53-015",
+  "scene": 53,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "There is a God in heaven."
+ },
+ {
+  "id": "S53-016",
+  "scene": 53,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Have you eaten?"
+ },
+ {
+  "id": "S53-017",
+  "scene": 53,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Not yet."
+ },
+ {
+  "id": "S53-018",
+  "scene": 53,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Let me warm something."
+ },
+ {
+  "id": "S53-019",
+  "scene": 53,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Only if we're both eating."
+ },
+ {
+  "id": "S54-001",
+  "scene": 54,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Turn towards the window. Only if you're ready for a photograph."
+ },
+ {
+  "id": "S54-002",
+  "scene": 54,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Ready."
+ },
+ {
+  "id": "S54-003",
+  "scene": 54,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "This is from the market. These are my samples."
+ },
+ {
+  "id": "S54-004",
+  "scene": 54,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You said I'd turn them into magic. I'm sorry it took me so long to open the cupboard."
+ },
+ {
+  "id": "S54-005",
+  "scene": 54,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Permission?"
+ },
+ {
+  "id": "S54-006",
+  "scene": 54,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "My sister."
+ },
+ {
+  "id": "S54-007",
+  "scene": 54,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "into her shoulder",
+  "text": "You said it, not me."
+ },
+ {
+  "id": "S54-008",
+  "scene": 54,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "My very expensive interior designer."
+ },
+ {
+  "id": "S54-009",
+  "scene": 54,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Don't start."
+ },
+ {
+  "id": "S54-010",
+  "scene": 54,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'll need a quotation for my office. A quotation o! I don't want family trouble."
+ },
+ {
+  "id": "S54-011",
+  "scene": 54,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Pay my invoice and there will be peace."
+ },
+ {
+  "id": "S54-012",
+  "scene": 54,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Congratulations. You worked really hard."
+ },
+ {
+  "id": "S54-013",
+  "scene": 54,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Auntie, your building is very fancy."
+ },
+ {
+  "id": "S54-014",
+  "scene": 54,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you, madam."
+ },
+ {
+  "id": "S54-015",
+  "scene": 54,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy. You came."
+ },
+ {
+  "id": "S54-016",
+  "scene": 54,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I wanted to see it for myself."
+ },
+ {
+  "id": "S54-017",
+  "scene": 54,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "She followed me."
+ },
+ {
+  "id": "S54-018",
+  "scene": 54,
+  "character": "MRS. OKON",
+  "source": "on screen",
+  "cue": "",
+  "text": "She invited me. She ironed my wrapper herself."
+ },
+ {
+  "id": "S54-019",
+  "scene": 54,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Let me show you."
+ },
+ {
+  "id": "S55-001",
+  "scene": 55,
+  "character": "HOTEL MANAGER",
+  "source": "on screen",
+  "cue": "",
+  "text": "They understood what we wanted and made it better than we imagined."
+ },
+ {
+  "id": "S55-002",
+  "scene": 55,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Your daughter is a talented woman."
+ },
+ {
+  "id": "S55-003",
+  "scene": 55,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "She's always been hardworking."
+ },
+ {
+  "id": "S55-004",
+  "scene": 55,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "You must be very proud of her."
+ },
+ {
+  "id": "S55-005",
+  "scene": 55,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "This is the part I designed first."
+ },
+ {
+  "id": "S55-006",
+  "scene": 55,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "All this money people are spending. You should remember the things you need to do at home."
+ },
+ {
+  "id": "S55-007",
+  "scene": 55,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, if there's something you need, we can discuss it another day."
+ },
+ {
+  "id": "S55-008",
+  "scene": 55,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm just reminding you that your family is still there."
+ },
+ {
+  "id": "S55-009",
+  "scene": 55,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I remember. But today I would like to celebrate what I've accomplished."
+ },
+ {
+  "id": "S55-010",
+  "scene": 55,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "This is Amara's day. She worked hard for it."
+ },
+ {
+  "id": "S55-011",
+  "scene": 55,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "It is beautiful."
+ },
+ {
+  "id": "S55-012",
+  "scene": 55,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you, Mummy."
+ },
+ {
+  "id": "S55-013",
+  "scene": 55,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I should go before it gets dark."
+ },
+ {
+  "id": "S55-014",
+  "scene": 55,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Okay. I'll walk you out."
+ },
+ {
+  "id": "S55-015",
+  "scene": 55,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "I didn't know you could do all this."
+ },
+ {
+  "id": "S55-016",
+  "scene": 55,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I could. I kept trying."
+ },
+ {
+  "id": "S55-017",
+  "scene": 55,
+  "character": "BEATRICE",
+  "source": "on screen",
+  "cue": "",
+  "text": "Well done."
+ },
+ {
+  "id": "S55-018",
+  "scene": 55,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you."
+ },
+ {
+  "id": "S55-019",
+  "scene": 55,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You okay?"
+ },
+ {
+  "id": "S55-020",
+  "scene": 55,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I think so."
+ },
+ {
+  "id": "S55-021",
+  "scene": 55,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "I'm proud of you."
+ },
+ {
+  "id": "S55-022",
+  "scene": 55,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know."
+ },
+ {
+  "id": "S56-001",
+  "scene": 56,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "You didn't have to bring anything."
+ },
+ {
+  "id": "S56-002",
+  "scene": 56,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I wanted to."
+ },
+ {
+  "id": "S56-003",
+  "scene": 56,
+  "character": "SAMUEL",
+  "source": "on screen",
+  "cue": "",
+  "text": "Finally, somebody in this family who understands presentation."
+ },
+ {
+  "id": "S56-004",
+  "scene": 56,
+  "character": "ELIZABETH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Samuel, sit down before you get an invoice for looking."
+ },
+ {
+  "id": "S56-005",
+  "scene": 56,
+  "character": "TARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Auntie, where are you sitting?"
+ },
+ {
+  "id": "S56-006",
+  "scene": 56,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Right here."
+ },
+ {
+  "id": "S56-007",
+  "scene": 56,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Mummy, can I help you with—"
+ },
+ {
+  "id": "S56-008",
+  "scene": 56,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Finish your food first."
+ },
+ {
+  "id": "S56-009",
+  "scene": 56,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Wait, let me fix my hair."
+ },
+ {
+  "id": "S56-010",
+  "scene": 56,
+  "character": "RUTH",
+  "source": "on screen",
+  "cue": "",
+  "text": "Is that a yes?"
+ },
+ {
+  "id": "S56-011",
+  "scene": 56,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "That's a yes."
+ },
+ {
+  "id": "S56-012",
+  "scene": 56,
+  "character": "MARGARET",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you, my daughter."
+ },
+ {
+  "id": "S57-001",
+  "scene": 57,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "One year."
+ },
+ {
+  "id": "S57-002",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "And you still leave clothes everywhere."
+ },
+ {
+  "id": "S57-003",
+  "scene": 57,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Character development is a slow process."
+ },
+ {
+  "id": "S57-004",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Hello, Mummy. How are you?"
+ },
+ {
+  "id": "S57-005",
+  "scene": 57,
+  "character": "MARGARET",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Happy anniversary, my children."
+ },
+ {
+  "id": "S57-006",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Thank you. And thank you for ... everything."
+ },
+ {
+  "id": "S57-007",
+  "scene": 57,
+  "character": "MARGARET",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "Enjoy your evening. We'll talk tomorrow."
+ },
+ {
+  "id": "S57-008",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Love you, Mummy."
+ },
+ {
+  "id": "S57-009",
+  "scene": 57,
+  "character": "MARGARET",
+  "source": "phone or memory",
+  "cue": "",
+  "text": "I love you too, my dear."
+ },
+ {
+  "id": "S57-010",
+  "scene": 57,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "What?"
+ },
+ {
+  "id": "S57-011",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "What?"
+ },
+ {
+  "id": "S57-012",
+  "scene": 57,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Nothing. You're smiling."
+ },
+ {
+  "id": "S57-013",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "I know."
+ },
+ {
+  "id": "S57-014",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "You know what I used to think? That every time something good happened, something bad was waiting behind it."
+ },
+ {
+  "id": "S57-015",
+  "scene": 57,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "And now?"
+ },
+ {
+  "id": "S57-016",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "Sometimes I still think that."
+ },
+ {
+  "id": "S57-017",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "But I'm learning not to leave before I find out."
+ },
+ {
+  "id": "S57-018",
+  "scene": 57,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "We have plenty of time."
+ },
+ {
+  "id": "S57-019",
+  "scene": 57,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "You've left out the plantain."
+ },
+ {
+  "id": "S57-020",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "That one, I'm not giving back."
+ },
+ {
+  "id": "S57-021",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "David?"
+ },
+ {
+  "id": "S57-022",
+  "scene": 57,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "Yes?"
+ },
+ {
+  "id": "S57-023",
+  "scene": 57,
+  "character": "AMARA",
+  "source": "on screen",
+  "cue": "",
+  "text": "There's love at home."
+ },
+ {
+  "id": "S57-024",
+  "scene": 57,
+  "character": "DAVID",
+  "source": "on screen",
+  "cue": "",
+  "text": "There is."
+ }
+]

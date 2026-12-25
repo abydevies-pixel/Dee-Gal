@@ -1,0 +1,922 @@
+﻿line_id,character,direction,text,est_seconds
+S01-001,BEATRICE,"brisk, critical",You have not eaten?,1.7
+S01-002,AMARA,"hopeful, then guarded",I'm not hungry.,1.3
+S01-003,BEATRICE,"brisk, critical",At least don't faint there and disgrace yourself. People have spent money.,5.1
+S01-004,AMARA,"hopeful, then guarded","Mummy, do I look nice?",2.1
+S01-005,BEATRICE,"brisk, critical",You look fine. Turn your head. There's something on your neck.,4.7
+S01-006,BEATRICE,"brisk, critical",Listen. A man can love you today and tomorrow his mother will change his mind. Don't let all this smiling deceive you. A married woman must have sense.,12.0
+S01-007,AMARA,"hopeful, then guarded",David's mother has been very—,2.1
+S01-008,BEATRICE,"brisk, critical",That is now. Wait until you enter her house. You think a woman just gives her son to another woman and goes to sleep?,10.3
+S01-009,RUTH,"bubbly, sensitive","Can I come in, or are you still doing secret bride things?",5.1
+S01-010,RUTH,"bubbly, sensitive",Ah! David is finished.,1.7
+S01-011,RUTH,"bubbly, sensitive",Mummy sent this. It's her old brooch. She said only if you want it. No pressure.,6.9
+S01-012,RUTH,"bubbly, sensitive",And she said to tell you that you don't need to worry about anything today. Just enjoy yourself.,7.7
+S01-013,AMARA,"hopeful, then guarded",Thank you.,1
+S01-014,RUTH,"bubbly, sensitive",Sorry. Are you a hug person?,2.6
+S01-015,AMARA,"hopeful, then guarded",I'm fine.,1
+S01-016,RUTH,"bubbly, sensitive",Noted. I'll ask next time.,2.1
+S01-017,BEATRICE,"brisk, critical",Keep it well. Tomorrow they'll say they gave you gold.,4.3
+S02-001,SAMUEL,"playful toast, pauses for laughs","I have been instructed not to embarrass my brother. Unfortunately, nobody has paid me enough to obey that instruction.",8.1
+S02-002,SAMUEL,"playful toast, pauses for laughs","He's a good man. But Amara, I must warn you: if you finish his plantain, he will remember it for seven business years.",9.9
+S02-003,MARGARET,"heartfelt, then teasing","I had two daughters. Today I have another. You don't have to earn your place here, my dear.",7.7
+S02-004,MARGARET,"heartfelt, then teasing","And if my son gives you trouble, call me. But please, small trouble only. I am retired.",7.3
+S03-001,DAVID,"tender, teasing",So. Mrs. Ekanem.,1.3
+S03-002,AMARA,"relaxed, later tense",Don't start.,1
+S03-003,DAVID,"tender, teasing",I have waited two years to start.,3.0
+S03-004,DAVID,"tender, teasing",There she is.,1.3
+S03-005,AMARA,"relaxed, later tense",Who?,1
+S03-006,DAVID,"tender, teasing",My wife. The one who laughs at my terrible jokes.,4.3
+S03-007,DAVID,"tender, teasing",Aha. We are negotiating property already.,2.6
+S03-008,DAVID,"tender, teasing",Everything okay?,1
+S03-009,AMARA,"relaxed, later tense",Your mum. She's very ... involved.,2.6
+S03-010,DAVID,"tender, teasing",She worries. I'll tell her we've arrived.,3.0
+S03-011,AMARA,"relaxed, later tense",David. We have our own home now.,3.0
+S03-012,DAVID,"tender, teasing",Of course.,1
+S03-013,AMARA,"relaxed, later tense",I don't want outsiders deciding things for us.,3.4
+S03-014,DAVID,"tender, teasing",Neither do I.,1.3
+S03-015,DAVID,"tender, teasing",We'll decide our own things. Together.,2.6
+S04-001,EVERYBODY,warm bustle around one closed person,Amara!,1
+S04-002,RUTH,warm bustle around one closed person,Permission?,1
+S04-003,MARGARET,"easy, welcoming","Welcome, my dear. Sit. You've had a long week.",3.9
+S04-004,ELIZABETH,warm bustle around one closed person,"Oh, leave that. Samuel is on plates today.",3.4
+S04-005,SAMUEL,warm bustle around one closed person,Imagine. A whole chief executive.,2.1
+S04-006,MARGARET,"easy, welcoming",Chief executive of what? Wash the plates.,3.0
+S04-007,TARA,innocent,You're sitting next to me.,2.1
+S04-008,AMARA,"polite, stiff",Let me help first.,1.7
+S04-009,MARGARET,"easy, welcoming","If you want to, later. Eat before the food gets cold.",4.7
+S04-010,DAVID,warm bustle around one closed person,"Mummy, she doesn't eat that much pepper.",3.0
+S04-011,MARGARET,"easy, welcoming",Then the fish at this end is hers. I remembered.,4.3
+S04-012,AMARA,"polite, stiff",You remembered that?,1.3
+S04-013,MARGARET,"easy, welcoming",You told me at the introduction.,2.6
+S04-014,ELIZABETH,warm bustle around one closed person,"Amara, how is that guest house project coming?",3.4
+S04-015,AMARA,"polite, stiff",Fine.,1
+S04-016,ELIZABETH,warm bustle around one closed person,David showed us a picture of the reception. You did that?,4.7
+S04-017,AMARA,"polite, stiff",Yes.,1
+S04-018,ELIZABETH,warm bustle around one closed person,It's gorgeous.,1
+S04-019,SAMUEL,warm bustle around one closed person,Our family has somebody with taste at last.,3.4
+S04-020,DAVID,warm bustle around one closed person,You're welcome to leave.,1.7
+S04-021,MARGARET,"easy, welcoming","More food, my dear?",1.7
+S04-022,AMARA,"polite, stiff",I'm okay.,1
+S04-023,TARA,innocent,You haven't eaten anything.,1.7
+S04-024,AMARA,"a little sharply, polite, stiff",I said I'm okay.,1.7
+S05-001,DAVID,"patient, puzzled",Mummy packed food for tomorrow.,2.1
+S05-002,AMARA,"suspicious, flat",Why?,1
+S05-003,DAVID,"patient, puzzled",Because she made enough for an army.,3.0
+S05-004,AMARA,"suspicious, flat",Does she think I can't cook?,2.6
+S05-005,DAVID,"patient, puzzled","Amara, it's food.",1.3
+S05-006,AMARA,"suspicious, flat",I'm asking a simple question.,2.1
+S05-007,DAVID,"patient, puzzled",I know what you're asking. No. She doesn't think that.,4.3
+S05-008,AMARA,"suspicious, flat",Your sisters were watching me all through lunch.,3.4
+S05-009,DAVID,"patient, puzzled",They were trying to talk to you.,3.0
+S05-010,AMARA,"suspicious, flat",Exactly. Trying too hard.,1.7
+S05-011,DAVID,"patient, puzzled",They're excited to know you.,2.1
+S05-012,AMARA,"suspicious, flat",That's what everybody says at first.,2.6
+S05-013,DAVID,"patient, puzzled",Everybody who?,1
+S05-014,DAVID,"patient, puzzled",You don't have to like every single thing about my family. You don't even have to come every Sunday. But please tell me when something actually happens.,11.6
+S05-015,AMARA,"suspicious, flat",Nothing happened.,1
+S05-016,DAVID,"patient, puzzled",Okay.,1
+S05-017,DAVID,"patient, puzzled",Are you eating?,1.3
+S05-018,AMARA,"suspicious, flat",Later.,1
+S06-001,DAVID,"gentle through a door (muffled, from another room)",Amara? I'm making tea. Do you want some?,3.4
+S06-002,AMARA,"quiet, almost softened",No. Thank you.,1.3
+S06-003,DAVID,"gentle through a door (muffled, from another room)","I'll make too much by accident, then. In case.",3.9
+S07-001,INE,"amused, then pointed",Your phone has been ringing since I came.,3.4
+S07-002,AMARA,defensive,It's my mother-in-law.,1.3
+S07-003,INE,"amused, then pointed",Ah. What does she want?,2.1
+S07-004,AMARA,defensive,That's what I'm trying to find out.,3.0
+S07-005,INE,"amused, then pointed",You could pick up.,1.7
+S07-006,AMARA,defensive,She calls to ask how I slept. Who does that?,4.3
+S07-007,INE,"amused, then pointed",Some people.,1
+S07-008,AMARA,defensive,There's always something behind it. She'll be able to say she tried.,5.1
+S07-009,INE,"amused, then pointed",Has she done that to you?,2.6
+S07-010,AMARA,defensive,Not yet.,1
+S07-011,INE,"amused, then pointed",Then why have you already convicted her?,3.0
+S07-012,AMARA,defensive,"Can we finish this, please?",2.1
+S07-013,MARGARET,"light, cheerful voice note (filtered: phone line, voice note or memory echo)","Hello, my dear. No need to call me back if you're busy. I saw beautiful curtains today and remembered your work. Have a lovely day.",10.7
+S08-001,AMARA,clipped,Did you tell Ruth our address?,2.6
+S08-002,DAVID,"careful (filtered: phone line, voice note or memory echo)",She asked if she could send something to you.,3.9
+S08-003,AMARA,clipped,I don't need anything.,1.7
+S08-004,DAVID,"careful (filtered: phone line, voice note or memory echo)",It's fabric samples. She thought of you.,3.0
+S08-005,AMARA,clipped,Why couldn't she ask me?,2.1
+S08-006,DAVID,"careful (filtered: phone line, voice note or memory echo)",You're right. She could have.,2.1
+S08-007,AMARA,clipped,Please tell her not to send me anything else.,3.9
+S08-008,DAVID,"careful (filtered: phone line, voice note or memory echo)",I will tell her you'd prefer she ask first.,3.9
+S08-009,BEATRICE,"accusing, echoing (filtered: phone line, voice note or memory echo)","After everything I do for you, this is how you repay me?",5.1
+S09-001,AMARA,"combative, then surprised",Your wall is in my window.,2.6
+S09-002,DAVID,"mock-formal, charmed","Madam, with respect, your window is in my wall.",3.9
+S09-003,AMARA,"combative, then surprised",Nobody can work in a room with no light.,3.9
+S09-004,DAVID,"mock-formal, charmed",Nobody can work in a room with no roof. That wall is carrying the roof.,6.4
+S09-005,AMARA,"combative, then surprised",Then teach it to carry the roof from somewhere else.,4.3
+S09-006,DAVID,"mock-formal, charmed",Actually ...,1
+S09-007,AMARA,"combative, then surprised",Actually what?,1
+S09-008,DAVID,"mock-formal, charmed","Actually, give me till tomorrow.",2.1
+S09-009,AMARA,"combative, then surprised",You're not going to argue?,2.1
+S09-010,DAVID,"mock-formal, charmed",You're right about the light. Why would I argue with light?,4.7
+S09-011,DAVID,"mock-formal, charmed",I want you to know that this is not a small thing for me.,6.0
+S09-012,AMARA,"combative, then surprised",What do you want for it?,2.6
+S09-013,DAVID,"mock-formal, charmed",Pardon?,1
+S09-014,AMARA,"combative, then surprised",The plantain. What do you want?,2.6
+S09-015,DAVID,"mock-formal, charmed",I want you to eat it before I change my mind.,4.7
+S09-016,DAVID,"mock-formal, charmed","Do you have a name, or do I just write ""the window woman"" on my drawing?",6.9
+S09-017,AMARA,"combative, then surprised",Amara.,1
+S09-018,DAVID,"mock-formal, charmed",David. I'm the wall.,1.7
+S09-019,DAVID,"mock-formal, charmed",There she is.,1.3
+S10-001,SAMUEL,showman,"Ladies and gentlemen, welcome to the Nigerian experience.",3.4
+S10-002,RUTH,eager,Amara! Your turn. Pick a card.,2.6
+S10-003,AMARA,"laughs once, then shuts down","No, I'm fine watching.",1.7
+S10-004,RUTH,eager,Okay. Come and judge Samuel's cheating.,2.6
+S10-005,TARA,"cosy, playful, then a sudden hush","Auntie, guess mine.",1.3
+S10-006,AMARA,"laughs once, then shuts down",I don't know how to—,2.1
+S10-007,AMARA,"laughs once, then shuts down",A chicken.,1
+S10-008,TARA,"cosy, playful, then a sudden hush",Yes!,1
+S10-009,ELIZABETH,"cosy, playful, then a sudden hush",Remember when David failed his driving test and refused to come home?,5.1
+S10-010,DAVID,"cosy, playful, then a sudden hush",Why must we discuss that incident?,2.6
+S10-011,MARGARET,nostalgic,He sat outside until Samuel went to look for him.,4.3
+S10-012,RUTH,eager,He thought Mummy would be angry.,2.6
+S10-013,MARGARET,nostalgic,I was angry that he didn't call me. Failing a test is not the end of the world.,7.7
+S10-014,SAMUEL,showman,We took him for ice cream.,2.6
+S10-015,DAVID,"cosy, playful, then a sudden hush","Please, the court has heard enough.",2.6
+S10-016,MARGARET,nostalgic,"Amara, what were you like at that age?",3.4
+S10-017,AMARA,"laughs once, then shuts down",I don't remember.,1.3
+S10-018,RUTH,eager,Surely you have some funny—,2.1
+S10-019,AMARA,"laughs once, then shuts down",I said I don't remember.,2.1
+S10-020,MARGARET,nostalgic,"All right, my dear. It's okay.",2.6
+S11-001,AMARA,"sharp, shaking",What are you doing here?,2.1
+S11-002,MARGARET,"startled, humble",Ah! David said you were both working late. I brought some soup.,5.1
+S11-003,AMARA,"sharp, shaking",How did you enter?,1.7
+S11-004,MARGARET,"startled, humble",The spare key David gave me. I was in the area. I thought—,5.6
+S11-005,AMARA,"sharp, shaking",You thought you could enter my house without permission?,3.9
+S11-006,MARGARET,"startled, humble",I should have called you first.,2.6
+S11-007,AMARA,"sharp, shaking",I don't care what David told you. This is my home.,4.7
+S11-008,MARGARET,"startled, humble",You're right. I'm sorry.,1.7
+S11-009,MARGARET,"startled, humble",I won't do it again.,2.1
+S11-010,AMARA,"sharp, shaking",Please go.,1
+S11-011,MARGARET,"startled, humble",Of course.,1
+S11-012,DAVID,"apologetic, firm",Mummy called. She said she had upset you.,3.4
+S11-013,AMARA,"sharp, shaking",Why does your mother have keys?,2.6
+S11-014,DAVID,"apologetic, firm",For emergencies. I should have discussed it with you.,3.9
+S11-015,AMARA,"sharp, shaking",Everybody in your family thinks they own this place.,3.9
+S11-016,DAVID,"apologetic, firm",No. We made a mistake. We'll correct it.,3.4
+S11-017,AMARA,"sharp, shaking",So you agree with me?,2.1
+S11-018,DAVID,"apologetic, firm","About the key, yes. Not about everybody trying to own our house.",5.1
+S11-019,DAVID,"apologetic, firm","From now on, no one enters without both of us knowing.",4.7
+S12-001,BEATRICE,wounded sarcasm,You finally remembered you have a mother.,3.0
+S12-002,AMARA,"tired, dutiful",I called on Tuesday.,1.7
+S12-003,BEATRICE,wounded sarcasm,A phone call is what I will eat?,3.4
+S12-004,BEATRICE,wounded sarcasm,Only these?,1
+S12-005,AMARA,"tired, dutiful","Mummy, I just bought things last week.",3.0
+S12-006,BEATRICE,wounded sarcasm,Don't worry. Enjoy your new family. Your mother will manage.,4.3
+S12-007,AMARA,"tired, dutiful",I brought your medication too.,2.1
+S12-008,BEATRICE,wounded sarcasm,And your husband's people?,1.7
+S12-009,AMARA,"tired, dutiful",They're okay.,1
+S12-010,BEATRICE,wounded sarcasm,"Are you sure? Don't tell them too much. Once they know your weak point, they'll use it to finish you.",8.6
+S12-011,AMARA,"tired, dutiful",I know.,1
+S12-012,BEATRICE,wounded sarcasm,You've added weight. Marriage is making you careless.,3.4
+S12-013,AMARA,"tired, dutiful",I have to go.,1.7
+S12-014,BEATRICE,wounded sarcasm,It's always because of David. Before you got married you had time for me.,6.0
+S12-015,AMARA,"under her breath, tired, dutiful",Let's see how long it lasts.,2.6
+S13-001,RUTH,"cheerful, then stung",This one is good quality. That one is beautiful until you wash it twice.,6.0
+S13-002,AMARA,"amused, then cold",How much?,1
+S13-003,RUTH,"cheerful, then stung","Is it woven with gold? Please, my brother sells things too. I know this business.",6.4
+S13-004,RUTH,"cheerful, then stung",Selfie for our first successful mission?,2.6
+S13-005,AMARA,"amused, then cold",I don't like pictures.,1.7
+S13-006,RUTH,"cheerful, then stung",Fair enough.,1
+S13-007,RUTH,"cheerful, then stung","You know, I've always wanted another sister. Liz behaves like my second mother.",5.6
+S13-008,AMARA,"amused, then cold",You already have a sister.,2.1
+S13-009,RUTH,"cheerful, then stung",And now I have two.,2.1
+S13-010,AMARA,"amused, then cold",You people don't have to keep saying that.,3.4
+S13-011,RUTH,"cheerful, then stung",Saying what?,1
+S13-012,AMARA,"amused, then cold",That I'm your sister.,1.7
+S13-013,RUTH,"cheerful, then stung",Oh. I only meant—,1.7
+S13-014,AMARA,"amused, then cold",I know what you meant.,2.1
+S13-015,AMARA,"amused, then cold",Thanks for the help.,1.7
+S13-016,RUTH,"cheerful, then stung",Anytime.,1
+S14-001,YOUNG AMARA,hopeful,"Mummy, look.",1
+S14-002,BEATRICE,"distracted, flat",Not now.,1
+S14-003,YOUNG AMARA,hopeful,Daddy!,1
+S14-004,FATHER,impersonal,Have you done your homework?,2.1
+S14-005,YOUNG AMARA,hopeful,Yes. Look what I—,1.7
+S14-006,FATHER,impersonal,Take your things off the table.,2.6
+S14-007,YOUNG AMARA,hopeful,Can I sit with you?,2.1
+S14-008,BEATRICE,"distracted, flat",Sit where you are. I don't want you spilling anything.,4.3
+S14-009,TEENAGE AMARA,"proud, then deflated",I came first in my class.,2.6
+S14-010,BEATRICE,"distracted, flat",And so? Is it not your school fees we pay?,4.3
+S15-001,SAMUEL,"joking (filtered: phone line, voice note or memory echo)",Chief! Are you still alive?,2.1
+S15-002,DAVID,"patient, frustrated",Barely. My wife has taken my wardrobe.,3.0
+S15-003,AMARA,"exposed, evasive",Because your clothes are everywhere.,2.1
+S15-004,SAMUEL,"joking (filtered: phone line, voice note or memory echo)","My sister, please train him well.",2.6
+S15-005,DAVID,"patient, frustrated",Betrayal!,1
+S15-006,SAMUEL,"joking (filtered: phone line, voice note or memory echo)",Mummy is trying to organize a small lunch for the anniversary of Daddy's passing. Next month. Nothing big.,7.7
+S15-007,DAVID,"patient, frustrated",We'll see. I'll talk to Amara.,2.6
+S15-008,DAVID,"patient, frustrated",Would you be comfortable coming?,2.1
+S15-009,AMARA,"exposed, evasive",Why do you tell them everything?,2.6
+S15-010,DAVID,"patient, frustrated",Everything?,1
+S15-011,AMARA,"exposed, evasive","My work, what I eat, where I go.",3.4
+S15-012,DAVID,"patient, frustrated",I talk about my wife. I don't give them private information about you.,5.6
+S15-013,AMARA,"exposed, evasive",It doesn't feel like that.,2.1
+S15-014,DAVID,"patient, frustrated",Tell me what you'd prefer I keep private.,3.4
+S15-015,AMARA,"exposed, evasive",I shouldn't have to tell you.,2.6
+S15-016,DAVID,"patient, frustrated","I'm not a mind reader, Amara.",2.6
+S15-017,DAVID,"patient, frustrated",Let's agree on it. Your work? Your plans? Anything emotional between us stays ours.,6.0
+S15-018,AMARA,"exposed, evasive",Fine.,1
+S16-001,DAVID,"soft, steady",No phones. No family. No tiles. One hour.,3.4
+S16-002,AMARA,"slow, confessing",You're the one who brought up tiles.,3.0
+S16-003,DAVID,"soft, steady",I withdraw the tiles.,1.7
+S16-004,AMARA,"slow, confessing",You want that.,1.3
+S16-005,DAVID,"soft, steady",The bicycle? It's too small for me.,3.0
+S16-006,AMARA,"slow, confessing",David.,1
+S16-007,DAVID,"soft, steady",One day. If you want it too. I'm not in a hurry.,5.1
+S16-008,AMARA,"slow, confessing",What if I'm not good at it?,3.0
+S16-009,DAVID,"soft, steady",At what?,1
+S16-010,AMARA,"slow, confessing","I hear myself sometimes. With my staff. With you. The way I say a thing. And it's her voice. It's my mother's exact voice, coming out of my mouth.",12.4
+S16-011,AMARA,"slow, confessing",Imagine a child hearing that every day.,3.0
+S16-012,DAVID,"soft, steady",Did your mother ever worry about it?,3.0
+S16-013,AMARA,"slow, confessing",About what?,1
+S16-014,DAVID,"soft, steady",How she sounded.,1.3
+S16-015,AMARA,"slow, confessing",No.,1
+S16-016,DAVID,"soft, steady",Then it's not the same voice.,2.6
+S16-017,AMARA,"slow, confessing",And if your family gets tired of me?,3.4
+S16-018,DAVID,"soft, steady",They won't.,1
+S16-019,AMARA,"slow, confessing","People do. My father did. He packed in one afternoon. I was seventeen. He told me to be a good girl and he moved to Port Harcourt, and now he has two sons who play football.",15.4
+S16-020,DAVID,"soft, steady",You've never told me about the afternoon.,3.0
+S16-021,AMARA,"slow, confessing","There's nothing to tell. He sent a text on our wedding day. ""Congratulations to you both."" You both. As if he couldn't remember your name.",10.7
+S16-022,DAVID,"soft, steady","I'm not going to pack, Amara.",2.6
+S16-023,AMARA,"slow, confessing",Everybody says that before they buy the bag.,3.4
+S17-001,CLIENT,"excitement soured by doubt (filtered: phone line, voice note or memory echo)",It's a full hotel lobby. We want a proposal in two weeks. Then you'll face the board.,7.3
+S17-002,AMARA,"controlled, prickly",Absolutely. I'll send my references today.,2.6
+S17-003,INE,"thrilled, then honest",This is huge!,1.3
+S17-004,AMARA,"controlled, prickly",Don't celebrate until it is signed.,2.6
+S17-005,AMARA,"controlled, prickly",David told her.,1.3
+S17-006,INE,"thrilled, then honest",He was probably proud.,1.7
+S17-007,AMARA,"controlled, prickly",Why does she need to know?,2.6
+S17-008,INE,"thrilled, then honest",You can ask him not to share work details. That's fair. But a prayer isn't evidence of a plot.,8.1
+S17-009,AMARA,"controlled, prickly",You don't understand.,1.3
+S17-010,INE,"thrilled, then honest",I understand that you don't trust her. I'm asking what she's done to deserve that.,6.4
+S17-011,INE,"thrilled, then honest",Maybe you have a reason to be careful. Just be careful of the right things.,6.4
+S18-001,SAMUEL,"easy, straightforward",This man imports tiles. I told him you should get the same price as other designers. Not a special family favour.,9.0
+S18-002,AMARA,"probing, slowly amused",You didn't need to do that.,2.6
+S18-003,SAMUEL,"easy, straightforward",True. But it took me two minutes.,3.0
+S18-004,AMARA,"probing, slowly amused",What's his number?,1.3
+S18-005,SAMUEL,"easy, straightforward",Please vet him yourself. I haven't used him recently.,3.9
+S18-006,AMARA,"probing, slowly amused",Why are you all like this?,2.6
+S18-007,SAMUEL,"easy, straightforward",Like what?,1
+S18-008,AMARA,"probing, slowly amused",Always offering to do things.,2.1
+S18-009,SAMUEL,"easy, straightforward",We like you.,1.3
+S18-010,AMARA,"probing, slowly amused",You don't know me.,1.7
+S18-011,SAMUEL,"easy, straightforward","Well, I'm trying.",1.3
+S18-012,AMARA,"probing, slowly amused",Is your mother expecting us to be at her house every weekend?,5.1
+S18-013,SAMUEL,"easy, straightforward",No. She's expecting me. I live ten minutes away and steal her food.,5.6
+S18-014,SAMUEL,"easy, straightforward","Seriously. If you can't come, don't come. We've all missed lunch before.",5.1
+S18-015,AMARA,"probing, slowly amused",And she doesn't hold it against you?,3.0
+S18-016,SAMUEL,"easy, straightforward",Sometimes she calls and asks where I am. I tell her. End of story.,6.0
+S18-017,AMARA,"probing, slowly amused",Just like that?,1.3
+S18-018,SAMUEL,"easy, straightforward",Usually. My brother is the one who takes two hours to explain traffic.,5.6
+S19-001,INE,kind,I'll come in early tomorrow.,2.1
+S19-002,AMARA,"exhausted, stubborn",It's fine. I can fix it.,2.6
+S19-003,INE,kind,You don't have to fix everything by yourself.,3.4
+S19-004,AMARA,"exhausted, stubborn",I said it's fine.,1.7
+S19-005,SUPPLIER,"late-night pressure and relief (filtered: phone line, voice note or memory echo)","Yes, madam. I have stock. Come tomorrow.",3.0
+S20-001,ELIZABETH,"urgent, later exhausted (filtered: phone line, voice note or memory echo)","Amara, I'm sorry. I would not ask if I had anybody else. We have an emergency on the ward, my husband is offshore, Mummy is at the dentist and Ruth is in Uyo. Can you pick Tara up from school?",17.1
+S20-002,AMARA,"wary, then gentle",So you need something.,1.7
+S20-003,ELIZABETH,"urgent, later exhausted (filtered: phone line, voice note or memory echo)","Yes. If you can't, please say so. I'll find another way.",4.7
+S20-004,AMARA,"wary, then gentle",What time does she close?,2.1
+S20-005,TARA,"solemn, factual","Mummy said you were busy, so I should not talk too much.",5.1
+S20-006,AMARA,"wary, then gentle",That's fine.,1
+S20-007,TARA,"solemn, factual",Do you know that an octopus has three hearts?,3.9
+S20-008,AMARA,"wary, then gentle",No.,1
+S20-009,TARA,"solemn, factual","So if one breaks, it still has two.",3.4
+S20-010,AMARA,"wary, then gentle",Is that how it works?,2.1
+S20-011,TARA,"solemn, factual",I don't know. I'm eight.,2.1
+S20-012,AMARA,"wary, then gentle",This one has no door.,2.1
+S20-013,TARA,"solemn, factual",It's because the people inside are frightened.,3.0
+S20-014,AMARA,"wary, then gentle",Of what?,1
+S20-015,TARA,"solemn, factual",Visitors.,1
+S20-016,AMARA,"wary, then gentle","They can have this. Then they can look first, and decide.",4.7
+S20-017,ELIZABETH,"urgent, later exhausted",You've saved my life. Did she eat?,3.0
+S20-018,AMARA,"wary, then gentle",Two meat pies. She negotiated.,2.1
+S20-019,AMARA,"wary, then gentle",So now we're even.,1.7
+S20-020,ELIZABETH,"urgent, later exhausted",Even for what?,1.3
+S20-021,AMARA,"wary, then gentle",The food. The things your family has sent. I've done this one. We're even.,6.0
+S20-022,ELIZABETH,"urgent, later exhausted",I didn't know we were counting.,2.6
+S20-023,ELIZABETH,"urgent, later exhausted","For the record, I'd have asked you even if we had never given you a spoon. You're her auntie. That's who people call.",9.9
+S21-001,DAVID,"courteous, then firm","Mummy, how was the journey?",2.1
+S21-002,BEATRICE,needling,Manageable. Where is your wife?,2.1
+S21-003,AMARA,tense,Mummy.,1
+S21-004,BEATRICE,needling,You didn't tell me you had changed the curtains.,3.9
+S21-005,AMARA,tense,I did them last week.,2.1
+S21-006,BEATRICE,needling,"These things are expensive. But when your mother asks for help, there are excuses.",6.0
+S21-007,AMARA,tense,"Mummy, you have everything you asked for.",3.0
+S21-008,BEATRICE,needling,Now you're counting.,1.3
+S21-009,BEATRICE,needling,Look at your new people. All of you matching clothes.,4.3
+S21-010,AMARA,tense,It's from the wedding.,1.7
+S21-011,BEATRICE,needling,You think you're one of them now?,3.0
+S21-012,AMARA,tense,I never said that.,1.7
+S21-013,BEATRICE,needling,Just remember who gave birth to you.,3.0
+S21-014,DAVID,"courteous, then firm","Please, Mummy. We have malt or juice.",3.0
+S21-015,BEATRICE,needling,Anything.,1
+S21-016,BEATRICE,needling,You're a good man. If only your wife would behave like one who knows what she has.,7.3
+S21-017,DAVID,"courteous, then firm","Mummy, Amara is doing well. I'd rather we didn't talk about her like that.",6.0
+S21-018,BEATRICE,needling,Ah. So I cannot correct my own daughter?,3.4
+S21-019,DAVID,"courteous, then firm",You can speak to her. Respectfully.,2.6
+S22-001,DAVID,"low, careful",What?,1
+S22-002,AMARA,"torn, vulnerable",To my mother.,1.3
+S22-003,DAVID,"low, careful",I don't like anyone talking to you that way.,3.9
+S22-004,AMARA,"torn, vulnerable",She'll think I've been talking about her.,3.0
+S22-005,DAVID,"low, careful",I only responded to what she said in front of me.,4.7
+S22-006,AMARA,"torn, vulnerable",She is my mother.,1.7
+S22-007,DAVID,"low, careful",Yes.,1
+S22-008,AMARA,"torn, vulnerable",She has done a lot for me.,3.0
+S22-009,DAVID,"low, careful",I'm not saying she hasn't.,2.1
+S22-010,DAVID,"low, careful",Both things can be true. Someone can provide for you and still hurt you.,6.0
+S22-011,AMARA,"torn, vulnerable",Can we not discuss my family?,2.6
+S22-012,DAVID,"low, careful",All right.,1
+S22-013,AMARA,"torn, vulnerable",Were you ever afraid of your mother?,3.0
+S22-014,DAVID,"low, careful",Sometimes when I'd done something silly. But not afraid that she'd stop loving me.,6.0
+S22-015,AMARA,"torn, vulnerable",Lucky you.,1
+S23-001,RUTH,"eager, then uncertain",Nothing big. Just food and cake.,2.6
+S23-002,DAVID,affectionate family planning,She's not comfortable with a crowd.,2.6
+S23-003,ELIZABETH,practical,Then no crowd. Ask her.,2.1
+S23-004,RUTH,"eager, then uncertain",What if we just bring the cake to her?,3.9
+S23-005,MARGARET,"wise, light",No arriving without an invitation. We learned that one.,3.9
+S23-006,DAVID,affectionate family planning,Thank you.,1
+S23-007,MARGARET,"wise, light","I meant well, but it wasn't my place. A home is a home.",5.6
+S23-008,RUTH,"eager, then uncertain",Sometimes I feel like she doesn't like me.,3.4
+S23-009,ELIZABETH,practical,You don't need to force it. Let her come to you.,4.7
+S23-010,RUTH,"eager, then uncertain",But I want her to feel included.,3.0
+S23-011,MARGARET,"wise, light",Then leave a door open. Don't pull her through it.,4.3
+S23-012,DAVID,affectionate family planning,Mummy wants us to have a small birthday dinner. Just the family. Are you interested?,6.4
+S23-013,AMARA,affectionate family planning,I don't celebrate birthdays.,1.7
+S23-014,DAVID,affectionate family planning,Okay. We can stay home.,2.1
+S23-015,AMARA,affectionate family planning,No ... it's fine. Dinner is fine. Just no big thing.,4.7
+S24-001,DAVID,"warning, low",Still okay?,1
+S24-002,AMARA,rising panic turned to attack,Yes.,1
+S24-003,TARA,celebration that breaks,I drew you with your long hair.,3.0
+S24-004,AMARA,rising panic turned to attack,That's nice. Thank you.,1.7
+S24-005,MARGARET,steady boundary,"My dear, just this one thing.",2.6
+S24-006,RUTH,"apologetic, tearful",No singing if you don't want.,2.6
+S24-007,YOUNG AMARA,celebration that breaks,"Mummy, are we doing my birthday?",2.6
+S24-008,BEATRICE,celebration that breaks,Do you think money grows on trees? Stop disturbing me.,4.3
+S24-009,MARGARET,steady boundary,"Make a wish, if you'd like.",2.6
+S24-010,AMARA,rising panic turned to attack,Why are you taking pictures?,2.1
+S24-011,RUTH,"apologetic, tearful","Sorry, I—",1
+S24-012,AMARA,rising panic turned to attack,So you can post it and tell everyone how wonderful your family is?,5.6
+S24-013,DAVID,"warning, low","Amara, she's put it down.",2.1
+S24-014,AMARA,rising panic turned to attack,"You all keep doing this. The food, the messages, the presents. For what?",5.6
+S24-015,MARGARET,steady boundary,We wanted to celebrate you.,2.1
+S24-016,AMARA,rising panic turned to attack,I didn't ask you to celebrate me.,3.0
+S24-017,ELIZABETH,celebration that breaks,Then we can stop.,1.7
+S24-018,AMARA,rising panic turned to attack,You people keep pretending. Nobody is this nice for nothing.,4.3
+S24-019,SAMUEL,celebration that breaks,Amara—,1
+S24-020,AMARA,rising panic turned to attack,"Don't. You don't need to act like my brother, and you—",4.7
+S24-021,AMARA,rising panic turned to attack,Please stop calling me your sister.,2.6
+S24-022,RUTH,"apologetic, tearful",I really thought we were becoming friends.,3.0
+S24-023,AMARA,rising panic turned to attack,You don't know anything about me.,2.6
+S24-024,DAVID,"warning, low",That's enough.,1
+S24-025,AMARA,rising panic turned to attack,Of course you're defending them.,2.1
+S24-026,DAVID,"warning, low",I'm asking you not to hurt them.,3.0
+S24-027,MARGARET,steady boundary,"Amara, if we crossed a line, we can talk about it. But we will not insult each other at this table.",9.0
+S24-028,AMARA,rising panic turned to attack,Fine.,1
+S24-029,DAVID,"warning, low",Let me take you home.,2.1
+S24-030,AMARA,rising panic turned to attack,Don't bother.,1
+S25-001,AMARA,cornered,Don't start.,1
+S25-002,DAVID,"tired, firm",I need to talk to you.,2.6
+S25-003,AMARA,cornered,Your family has already done enough.,2.6
+S25-004,DAVID,"tired, firm",Ruth took a picture without asking. That was her mistake. She apologized immediately.,5.6
+S25-005,AMARA,cornered,You don't know what people do when you're not there.,4.3
+S25-006,DAVID,"tired, firm",Tell me what they've done when I'm not there.,3.9
+S25-007,AMARA,cornered,It's the way they—,1.7
+S25-008,DAVID,"tired, firm",What?,1
+S25-009,AMARA,cornered,Why are you interrogating me?,2.1
+S25-010,DAVID,"tired, firm",Because you accused my mother of pretending to love you. You told my sister not to call you her sister.,8.6
+S25-011,DAVID,"tired, firm",I love you. I won't let anyone mistreat you. And I won't pretend that what happened tonight was okay.,8.1
+S25-012,AMARA,cornered,So you're choosing them?,1.7
+S25-013,DAVID,"tired, firm",I'm not choosing a side. I'm asking us to be responsible for how we treat people.,6.9
+S25-014,AMARA,cornered,Maybe you should have married somebody from a perfect family.,4.3
+S25-015,DAVID,"tired, firm",I didn't marry your family. I married you.,3.4
+S25-016,DAVID,"tired, firm",But I can't do the work of love for both of us. Please talk to me. Or talk to somebody you trust.,9.4
+S26-001,RUTH,subdued,Should I apologize again?,1.7
+S26-002,ELIZABETH,morning after,"For taking the picture, yes. But you don't need to apologize for liking her.",6.0
+S26-003,RUTH,subdued,Maybe I made her feel pressured.,2.6
+S26-004,MARGARET,"clear, loving",Perhaps. So we will give her space.,3.0
+S26-005,DAVID,ashamed,"Mummy, I'm sorry.",1.3
+S26-006,MARGARET,"clear, loving",You didn't say those things.,2.1
+S26-007,DAVID,ashamed,She's not speaking to me.,2.1
+S26-008,MARGARET,"clear, loving",Loving somebody is not the same as allowing them to hurt you.,5.1
+S26-009,DAVID,ashamed,I know.,1
+S26-010,MARGARET,"clear, loving",Don't punish her. Don't abandon her. And don't keep explaining away what she does. Let her take responsibility.,7.7
+S27-001,MRS. ETIM,measured,What would you each like to get from our conversation?,4.3
+S27-002,DAVID,earnest,I want us to be able to talk without attacking each other.,5.1
+S27-003,AMARA,"resistant, then honest",I want his family to leave me alone.,3.4
+S27-004,MRS. ETIM,measured,What does leaving you alone look like?,3.0
+S27-005,AMARA,"resistant, then honest",No unnecessary calls. No gifts. No trying to act like we're best friends.,5.6
+S27-006,MRS. ETIM,measured,You would prefer they ask before calling or giving you things?,4.7
+S27-007,AMARA,"resistant, then honest",Yes.,1
+S27-008,MRS. ETIM,measured,That is something you can communicate. Can we also explore why these offers feel threatening?,6.4
+S27-009,AMARA,"resistant, then honest",Because people aren't nice for no reason.,3.0
+S27-010,MRS. ETIM,measured,What usually happens after somebody is nice to you?,3.9
+S27-011,AMARA,"resistant, then honest",They bring it up. They say you owe them. Or they start telling you what you should do.,7.7
+S27-012,MRS. ETIM,measured,Has that happened in David's family?,2.6
+S27-013,AMARA,"resistant, then honest",Not yet.,1
+S27-014,MRS. ETIM,measured,"So we're dealing with two things: actual boundaries that matter to you, and an expectation that those boundaries will eventually be violated.",9.4
+S27-015,DAVID,earnest,That's what I've been—,1.7
+S27-016,MRS. ETIM,measured,"Amara, what would help you distinguish an expectation from an actual event?",5.1
+S27-017,AMARA,"resistant, then honest",I don't know.,1.3
+S27-018,MRS. ETIM,measured,That's an honest answer. We can start there.,3.4
+S27-019,AMARA,"resistant, then honest",And what if I'm right?,2.1
+S27-020,MRS. ETIM,measured,Then you can respond to what actually happened and protect your boundaries. You don't have to ignore warning signs to learn how to notice kindness.,10.7
+S28-001,TEENAGE AMARA,pleading,Everyone's presenting with these materials.,2.1
+S28-002,FATHER,dismissive,Your mother will sort it out.,2.6
+S28-003,BEATRICE,"threatening, casual","If I hear that you were outside with your friends instead of washing plates, you'll return every kobo.",7.7
+S29-001,TARA,direct,"Hello, Auntie Amara.",1.3
+S29-002,AMARA,humbled,"Hello, Tara.",1
+S29-003,TARA,direct,Are you angry with us?,2.1
+S29-004,AMARA,humbled,No.,1
+S29-005,TARA,direct,I thought I did something bad. Mummy said I didn't.,4.3
+S29-006,AMARA,humbled,You didn't. You did nothing wrong.,2.6
+S29-007,TARA,direct,Was my card ugly?,1.7
+S29-008,AMARA,humbled,No. It was beautiful.,1.7
+S29-009,TARA,direct,But you left it there.,2.1
+S29-010,AMARA,humbled,"I'm sorry. I was upset about other things, and I didn't treat you very nicely.",6.4
+S29-011,TARA,direct,I can make another one.,2.1
+S29-012,AMARA,humbled,I would like that.,1.7
+S29-013,RUTH,"polite, hurt","Tara, Liz is looking for you.",2.6
+S29-014,AMARA,humbled,I got your message.,1.7
+S29-015,RUTH,"polite, hurt",Okay.,1
+S29-016,AMARA,humbled,Thank you.,1
+S29-017,AMARA,humbled,I'm sorry about the way I spoke to you.,3.9
+S29-018,RUTH,"polite, hurt",I know the picture bothered you. I'll ask next time.,4.3
+S29-019,AMARA,humbled,It's not just that. I was ... rude.,3.4
+S29-020,RUTH,"polite, hurt","You hurt me, Amara.",1.7
+S29-021,AMARA,humbled,I know.,1
+S29-022,RUTH,"polite, hurt",We don't have to sort everything out today.,3.4
+S30-001,AMARA,halting,I spoke to Ruth today.,2.1
+S30-002,DAVID,"tired, tender",She told me you two talked.,2.6
+S30-003,AMARA,halting,Is she okay?,1.3
+S30-004,DAVID,"tired, tender",She's still hurt. She needs time.,2.6
+S30-005,AMARA,halting,I'm sorry I said you were choosing them.,3.4
+S30-006,DAVID,"tired, tender",Thank you.,1
+S30-007,AMARA,halting,I felt like everybody was against me.,3.0
+S30-008,DAVID,"tired, tender",I know that was how you felt.,3.0
+S30-009,DAVID,"tired, tender",I need you to be able to tell me that without deciding it must be true.,6.9
+S30-010,AMARA,halting,I'm trying.,1
+S30-011,DAVID,"tired, tender",I know.,1
+S30-012,AMARA,halting,What if I do it again?,2.6
+S30-013,DAVID,"tired, tender","Then you notice it. You apologize. We try again. But I need to see effort, not just hear promises.",8.1
+S30-014,DAVID,"tired, tender",Want some?,1
+S30-015,AMARA,halting,"Yes, please.",1
+S31-001,AMARA,"curious, then alarmed",For the table. If they're suitable.,2.6
+S31-002,MARGARET,wistful,They're lovely. Thank you.,1.7
+S31-003,ELIZABETH,"kind, plain","Hi, Amara.",1
+S31-004,AMARA,"curious, then alarmed",Hi.,1
+S31-005,MARGARET,wistful,He made mistakes. I made mistakes. We tried to say sorry when we did.,6.0
+S31-006,MARGARET,wistful,I miss him.,1.3
+S31-007,AMARA,"curious, then alarmed",Were you always like this?,2.1
+S31-008,MARGARET,wistful,"Like what, my dear?",1.7
+S31-009,AMARA,"curious, then alarmed",Close.,1
+S31-010,ELIZABETH,"kind, plain",We fought plenty as children.,2.1
+S31-011,SAMUEL,"fond, comic",Elizabeth once tried to sell my bicycle.,3.0
+S31-012,ELIZABETH,"kind, plain",You broke my radio!,1.7
+S31-013,MARGARET,wistful,We weren't perfect. We just wanted this house to be a place our children could come back to.,7.7
+S31-014,ELIZABETH,"kind, plain","Mummy, she—",1
+S31-015,DAVID,"remembrance, a test passed",Everything okay?,1
+S31-016,AMARA,"curious, then alarmed",They're discussing me again.,1.7
+S31-017,DAVID,"remembrance, a test passed",Did you hear what they said?,2.6
+S31-018,AMARA,"curious, then alarmed",I heard Elizabeth.,1.3
+S31-019,DAVID,"remembrance, a test passed",What words did you hear?,2.1
+S31-020,AMARA,"curious, then alarmed","She said, ""Mummy, she...""",1.7
+S31-021,DAVID,"remembrance, a test passed",Shall we ask them?,1.7
+S31-022,AMARA,"curious, then alarmed","Liz, I'm sorry to interrupt. Were you talking about me?",4.3
+S31-023,ELIZABETH,"kind, plain",No. I'm talking about Tara's teacher. She's been asking for a meeting.,5.1
+S31-024,AMARA,"curious, then alarmed",Oh.,1
+S31-025,ELIZABETH,"kind, plain",Is everything all right?,1.7
+S31-026,AMARA,"curious, then alarmed",I thought ... never mind. I'm sorry.,3.0
+S31-027,ELIZABETH,"kind, plain",It's okay to ask. You don't need to leave every time something worries you.,6.0
+S32-001,BEATRICE,ominous,Look at the time. I've been waiting.,3.0
+S32-002,AMARA,searching,I told you I'd come after lunch.,3.0
+S32-003,BEATRICE,ominous,"With them, of course.",1.7
+S32-004,AMARA,searching,"Mummy, this is the medicine I brought you last month.",4.3
+S32-005,BEATRICE,ominous,I'm managing it.,1.3
+S32-006,AMARA,searching,It's not something you manage. You're supposed to take it every day.,5.1
+S32-007,BEATRICE,ominous,"So that it finishes, and you say I'm costing you money? Leave it.",5.6
+S32-008,BEATRICE,ominous,You are forgetting your real family.,2.6
+S32-009,AMARA,searching,"Mummy, I'm not forgetting you.",2.1
+S32-010,BEATRICE,ominous,That woman is smiling now. Wait until you have children. She'll tell you how to raise them.,7.3
+S32-011,AMARA,searching,Has she ever done anything like that to me?,3.9
+S32-012,BEATRICE,ominous,Must you experience fire before you know it burns?,3.9
+S32-013,AMARA,searching,But what if it's not fire?,2.6
+S32-014,BEATRICE,ominous,What are you talking about?,2.1
+S32-015,AMARA,searching,Nothing.,1
+S33-001,AMARA,"calm, visionary",Most hotel lobbies are designed to impress you. I'd like this one to receive you. A person arrives tired. They've been travelling. They're wondering if they are dressed properly for the place.,13.7
+S33-002,AMARA,"calm, visionary",So nothing in this room should ask them to prove anything. There is a chair. The chair is already facing them.,9.0
+S33-003,CHIEF MRS. BASSEY,intrigued,"Miss Effiong, who taught you to think about a room like that?",5.1
+S33-004,AMARA,"calm, visionary",I think ... I've been in the other kind.,3.9
+S34-001,ELIZABETH,calm command,"Mama. Mama Beatrice, it's Elizabeth. David's sister. You're in my hospital. I'm here.",5.6
+S34-002,BEATRICE,"faint, confused",My ... wrapper.,1.3
+S34-003,ELIZABETH,calm command,I have it. Nobody is looking. Can you squeeze my hand?,4.7
+S34-004,ELIZABETH,calm command,"Call Dr. Edet. Now, please, not when he finishes his tea.",4.7
+S34-005,DAVID,"panicked on a bad line (filtered: phone line, voice note or memory echo)",I'm on the Akamkpa road. I'm one hour away. Amara's phone is ringing out. How is she?,7.3
+S34-006,SAMUEL,breathless,Liz is with her. They want a deposit before they admit her.,5.1
+S34-007,DAVID,"panicked on a bad line (filtered: phone line, voice note or memory echo)",How much? The network is ... Samuel? Samuel?,3.4
+S34-008,SAMUEL,breathless,Beatrice Effiong. Whatever it is.,2.1
+S34-009,CLERK,medical urgency,Relationship to the patient?,1.7
+S34-010,SAMUEL,breathless,Family.,1
+S35-001,DAVID,"soothing, evasive",She's stable. She's sleeping. Look at me. She's stable.,3.9
+S35-002,AMARA,"breathless, guilty",Eleven missed calls. I was talking about chairs. I was standing there talking about chairs.,6.4
+S35-003,DAVID,"soothing, evasive",You were working. You couldn't have known.,3.0
+S35-004,AMARA,"breathless, guilty","The medicine was full, David. I saw the pack. I saw it last week, and she told me she was managing it, and I was late, and I left.",12.4
+S35-005,ELIZABETH,"gentle, exact","Her blood pressure was dangerously high. It's coming down slowly, which is how we want it. There's no sign of a stroke. She'll be here a few days, and then she'll need to actually take her tablets.",15.9
+S35-006,AMARA,"breathless, guilty",You were with her?,1.7
+S35-007,ELIZABETH,"gentle, exact",From the door.,1.3
+S35-008,AMARA,"breathless, guilty",Was she frightened?,1.3
+S35-009,ELIZABETH,"gentle, exact",Yes. She asked for you. Then she told me my uniform was not well ironed. So I knew she would be fine.,9.4
+S35-010,AMARA,"breathless, guilty",How long has your mother been here?,3.0
+S35-011,DAVID,"soothing, evasive",Since four.,1
+S35-012,AMARA,"breathless, guilty",The deposit. The admission. What do I need to sign? Where do I pay?,6.0
+S35-013,DAVID,"soothing, evasive",It's handled. Don't think about that tonight.,3.0
+S35-014,AMARA,"breathless, guilty",Handled how?,1
+S35-015,DAVID,"soothing, evasive",Tomorrow. Go and hold your mother's hand.,3.0
+S35-016,ELIZABETH,"gentle, exact",Tell her. She'll want to know.,2.6
+S35-017,DAVID,"soothing, evasive",She's had enough for one day.,2.6
+S35-018,ELIZABETH,"gentle, exact",David. That is not yours to decide.,3.0
+S36-001,BEATRICE,"weak, suspicious, then bare",You're still here.,1.3
+S36-002,MARGARET,almost whispering,I'm a widow and I don't sleep. It's a very good arrangement for hospitals.,6.0
+S36-003,BEATRICE,"weak, suspicious, then bare",What do you want?,1.7
+S36-004,MARGARET,almost whispering,"This orange, mostly.",1.3
+S36-005,BEATRICE,"weak, suspicious, then bare",I'm serious. A person doesn't sit in a plastic chair all night for nothing.,6.0
+S36-006,MARGARET,almost whispering,"When my husband was dying, it was in this hospital. The other wing. A woman I didn't know came and sat with me. She was selling groundnuts outside. She sat for two hours, and she didn't say one word, and then she went back to her groundnuts.",20.1
+S36-007,BEATRICE,"weak, suspicious, then bare",What did she want?,1.7
+S36-008,MARGARET,almost whispering,I've been thinking about it for six years. I think she saw a chair next to me and nobody in it.,9.0
+S36-009,BEATRICE,"weak, suspicious, then bare",Nobody has ever sat with me.,2.6
+S36-010,MARGARET,almost whispering,Then they were foolish.,1.7
+S37-001,AMARA,"icy, hurt","Effiong, Beatrice. She's being discharged. I'd like to settle the bill.",4.7
+S37-002,CLERK,discovery and betrayal,"It's settled, madam. Deposit, drugs, tests, ward. Everything.",3.4
+S37-003,AMARA,"icy, hurt",That's not possible. By whom?,2.1
+S37-004,CLERK,discovery and betrayal,"Mr. Samuel Ekanem paid the deposit. The balance is from Mrs. Margaret Ekanem. Four hundred and eighty thousand naira. You have good people, madam.",10.3
+S37-005,BEATRICE,bitter,So.,1
+S37-006,AMARA,"icy, hurt",Did you know?,1.3
+S37-007,BEATRICE,bitter,Nobody told me. They let me eat that woman's orange.,4.3
+S37-008,BEATRICE,bitter,"Now they have bought you. Next time you open your mouth in that house, somebody will remember my hospital bill. You'll see. I told you. Did I not tell you?",12.9
+S37-009,AMARA,"icy, hurt","""It's handled.""",1
+S37-010,DAVID,"caught, sincere",I was going to tell you.,2.6
+S37-011,AMARA,"icy, hurt",When?,1
+S37-012,DAVID,"caught, sincere","When you had slept. When she was home. Amara, they needed a deposit in ten minutes, and Samuel was the one standing there.",9.9
+S37-013,AMARA,"icy, hurt","I'm not asking about the ten minutes. I'm asking about the three days. I have thanked your brother for coming. I have thanked your mother for sitting. And they stood there and let me talk, and all of them knew. Everybody knew but me.",18.9
+S37-014,DAVID,"caught, sincere",You're right. I should have told you that night.,3.9
+S37-015,AMARA,"icy, hurt",Why didn't you?,1.3
+S37-016,DAVID,"caught, sincere",Because I knew you would look at me the way you're looking at me now.,6.4
+S37-017,AMARA,"icy, hurt",So you managed me.,1.7
+S37-018,DAVID,"caught, sincere",I was wrong to hide it. But please hear me. What they did wasn't wrong.,6.4
+S38-001,RUTH,"furious, shaking",Amara. How's your mum?,1.7
+S38-002,MARGARET,"wounded, quiet authority","Come and eat, my dear. You must be so tired.",4.3
+S38-003,DAVID,the breaking point,Amara. Don't do this.,1.7
+S38-004,AMARA,"hard, level, then vicious",Four hundred and eighty thousand. You can count it.,3.9
+S38-005,SAMUEL,stunned,"Please, put that away. Nobody asked you for it.",3.9
+S38-006,AMARA,"hard, level, then vicious",Not yet.,1
+S38-007,AMARA,"hard, level, then vicious","Soup, nine containers. Fabric samples. One supplier. One brooch. One birthday cake. I don't know what you people charge for cake. Tell me. I'll pay that too.",11.6
+S38-008,RUTH,"furious, shaking",You wrote it down?,1.7
+S38-009,AMARA,"hard, level, then vicious",Somebody always does.,1.3
+S38-010,ELIZABETH,the breaking point,"Tara, go to your grandmother's room, please.",3.0
+S38-011,SAMUEL,stunned,Your mother was on a trolley. What did you want me to do? Send you an invoice?,7.3
+S38-012,AMARA,"hard, level, then vicious",I wanted you to ask me!,2.6
+S38-013,ELIZABETH,the breaking point,You're right to be angry that you weren't told. I said so to David. Be angry about that. But don't stand here and call it a trick.,11.6
+S38-014,AMARA,"hard, level, then vicious","Then what is it? What is it for? Every one of you, always smiling, always feeding me, always so good. What is it for?",10.3
+S38-015,MARGARET,"wounded, quiet authority","My dear, sit down. Let us talk about—",3.4
+S38-016,AMARA,"hard, level, then vicious",No. I know what it is.,2.6
+S38-017,AMARA,"hard, level, then vicious","Your husband died, and this house went quiet, and you couldn't bear it. So you collect people. You feed them so that they can't leave. That's not love, ma. That's a lonely woman buying company.",15.0
+S38-018,RUTH,"furious, shaking",Get out.,1
+S38-019,MARGARET,"wounded, quiet authority",Ruth.,1
+S38-020,RUTH,"furious, shaking","No, Mummy! She can say anything she likes about me. Not that.",5.1
+S38-021,MARGARET,"wounded, quiet authority",Ruth. Sit.,1
+S38-022,MARGARET,"wounded, quiet authority",Samuel. Take the money.,1.7
+S38-023,SAMUEL,stunned,"Mummy, I'm not going to—",2.1
+S38-024,MARGARET,"wounded, quiet authority","She has told us it is a debt. If paying it will let her sleep, then take it. Write her a receipt.",9.4
+S38-025,MARGARET,"wounded, quiet authority","There. You don't owe this family anything. Not for the bill, not for the soup. It is finished.",7.7
+S38-026,MARGARET,"wounded, quiet authority","Now I'm going to ask you to leave my house. Not for ever. Today. I cannot be kind to you today, and I don't want to say something I'll be sorry for.",13.7
+S39-001,DAVID,"crying, controlled",Give me the keys.,1.7
+S39-002,AMARA,panicking,"Say it. Whatever you're going to say, say it.",3.9
+S39-003,DAVID,"crying, controlled",I hid the bill. That's mine. I'll carry it. You had a right to walk in there and be angry with me.,9.4
+S39-004,AMARA,panicking,David—,1
+S39-005,DAVID,"crying, controlled","But you looked for the softest place she has. You looked for it, and you found it, and you pushed. That was my father, Amara. You picked up my father and threw him at her.",15.0
+S39-006,DAVID,"crying, controlled","I have told everybody to be patient. I've told them she's been hurt, she's learning, give her time. I've stood in the middle until I don't know my own shape. I can't explain this one. I don't want to.",16.7
+S39-007,AMARA,panicking,So you're leaving.,1.3
+S39-008,DAVID,"crying, controlled",I didn't say that.,1.7
+S39-009,AMARA,panicking,"You're standing there with your face like that, and you're leaving.",4.7
+S39-010,DAVID,"crying, controlled","I'm going to sit with my mother this evening. I'll sleep at Samuel's tonight, because if I come home I'll pretend it's all right, and it is not all right. Tomorrow I'll come home, and we'll talk.",15.9
+S40-001,FATHER,flat,Be a good girl.,1.7
+S40-002,AMARA,"whispering, barely a whisper",Everybody says that.,1.3
+S41-001,BEATRICE,"flat, a flicker of worry",I told you.,1.3
+S41-002,BEATRICE,"flat, a flicker of worry",Come in. You're letting in mosquitoes.,2.6
+S42-001,SAMUEL,"soft, truthful",Jesus. It's serious.,1.3
+S42-002,DAVID,"broken, wry",I drove past the flat. Her car's gone.,3.4
+S42-003,SAMUEL,"soft, truthful",Her mother's?,1
+S42-004,DAVID,"broken, wry",Where else? I told her I would come home in the morning. I told her in plain English.,7.7
+S42-005,SAMUEL,"soft, truthful",Maybe she doesn't speak that one.,2.6
+S42-006,DAVID,"broken, wry","I thought if I loved her enough, she would stop being afraid. I thought it was like water. You just keep pouring.",9.4
+S42-007,SAMUEL,"soft, truthful",And if the cup is upside down?,3.0
+S42-008,DAVID,"broken, wry",Since when are you wise?,2.1
+S42-009,SAMUEL,"soft, truthful",It's late. It'll pass.,1.7
+S42-010,SAMUEL,"soft, truthful","Can I tell you something? When I took that money, she looked at me as if I'd hit her. She paid every kobo, and she looked robbed.",11.6
+S42-011,DAVID,"broken, wry",I should have told her about the bill.,3.4
+S42-012,SAMUEL,"soft, truthful",Yes. You should.,1.3
+S42-013,DAVID,"broken, wry",You're supposed to say it's not my fault.,3.4
+S42-014,SAMUEL,"soft, truthful","That one is your fault. What she said to Mummy is her fault. Let everybody carry their own load, or we'll be here till Christmas.",10.7
+S42-015,SAMUEL,"soft, truthful",There he is.,1.3
+S43-001,RUTH,protective,Mummy. Come to bed.,1.7
+S43-002,MARGARET,"honest, weary","She wasn't completely wrong, you know.",2.6
+S43-003,RUTH,protective,Don't say that. She was cruel.,2.6
+S43-004,MARGARET,"honest, weary",She was cruel. And she wasn't completely wrong. A person can be both.,5.6
+S43-005,MARGARET,"honest, weary","After the burial, you all went back to your lives, as you should. And I would stand in this kitchen and cook for six people. I didn't know how to cook for one. I still don't.",15.4
+S43-006,MARGARET,"honest, weary","So yes. I like a full table. I like it too much, perhaps. I walked into that girl's kitchen with my soup, and I didn't ask who it was for.",12.9
+S43-007,RUTH,protective,It was love.,1.3
+S43-008,MARGARET,"honest, weary","It was love. And it was also me, being afraid of a quiet house. She has sharp eyes, that one. I wish she'd use them on her own pain.",12.4
+S43-009,RUTH,protective,Will you forgive her?,1.7
+S43-010,MARGARET,"honest, weary","I already have, I think. But she can't have it by post. She'll have to come and get it.",8.1
+S43-011,RUTH,protective,Should I put this away?,2.1
+S43-012,MARGARET,"honest, weary",Leave it.,1
+S44-001,INE,"blunt, loving",It's still two metres.,1.7
+S44-002,AMARA,"numb, then breaking",I'm checking.,1
+S44-003,INE,"blunt, loving",Where are you sleeping?,1.7
+S44-004,AMARA,"numb, then breaking",I paid them. I thought you'd be proud of me. I don't owe anybody anything.,6.4
+S44-005,INE,"blunt, loving",How does it feel?,1.7
+S44-006,AMARA,"numb, then breaking",Clean.,1
+S44-007,INE,"blunt, loving",You look terrible for a clean person.,3.0
+S44-008,AMARA,"numb, then breaking","She told me to go, and I thought, good. Finally. Finally one of them has shown me. And then she said, ""Not for ever."" Ine, I have been waiting six months for that woman to be wicked, and when I made her, when I really made her, she said, ""Not for ever.""",22.3
+S44-009,INE,"blunt, loving","Can I say something as your friend, and not as somebody on your payroll?",6.0
+S44-010,AMARA,"numb, then breaking",You'll say it anyway.,1.7
+S44-011,INE,"blunt, loving","You set an exam for these people. You didn't tell them there was an exam. Every time they passed, you made the next one harder. And yesterday you finally set one that nobody could pass, and you've been carrying the result in your pocket.",18.9
+S44-012,INE,"blunt, loving",David has called the office six times. He isn't asking me to put you on. He's asking me if you've eaten.,9.0
+S44-013,AMARA,"numb, then breaking",I left before he could.,2.1
+S44-014,INE,"blunt, loving",I know.,1
+S44-015,AMARA,"numb, then breaking",He said he'd be home at nine.,3.0
+S44-016,INE,"blunt, loving",And was he?,1.3
+S44-017,AMARA,"numb, then breaking",I don't know. I wasn't there.,2.6
+S45-001,MRS. OKON,"cheerful, then hurt",I made too much pepper soup. I said let me bring for Mama Amara. How is the body?,7.7
+S45-002,BEATRICE,"dismissive, later secretly happy",We've eaten.,1
+S45-003,MRS. OKON,"cheerful, then hurt","Keep it for tomorrow, then.",2.1
+S45-004,BEATRICE,"dismissive, later secretly happy",Take it. I don't want something that I'll hear about later.,4.7
+S45-005,AMARA,dawning realisation,"Mummy, she's the one who found you. She carried your slipper to the hospital.",6.0
+S45-006,BEATRICE,"dismissive, later secretly happy",Exactly. You see how it starts?,2.6
+S45-007,AMARA,dawning realisation,When last did anybody visit you?,2.6
+S45-008,BEATRICE,"dismissive, later secretly happy",I don't like visitors.,1.7
+S45-009,AMARA,dawning realisation,No. When?,1
+S45-010,BEATRICE,"dismissive, later secretly happy (muffled, from another room)","No, no, that's not how you cook it. Who taught you that? ... Yes, I took them. Both ... Yes, with food. You're worse than a nurse.",11.6
+S45-011,AMARA,dawning realisation,Who is that?,1.3
+S45-012,BEATRICE,"dismissive, later secretly happy",Nobody. Wrong number.,1.3
+S45-013,AMARA,dawning realisation,How long has she been calling you?,3.0
+S45-014,BEATRICE,"dismissive, later secretly happy",Every evening. Since the hospital.,2.1
+S45-015,AMARA,dawning realisation,Since Sunday too? After what I ... She called after that?,4.7
+S45-016,BEATRICE,"dismissive, later secretly happy",What happened on Sunday?,1.7
+S45-017,AMARA,dawning realisation,She didn't tell you?,1.7
+S45-018,BEATRICE,"dismissive, later secretly happy","She said you were tired, and that I should make sure you were eating.",6.0
+S46-001,AMARA,"reading, wondering whisper","""I ate one slice.""",1.7
+S47-001,MRS. ETIM,very gentle,You paid the debt.,1.7
+S47-002,AMARA,"raw, slow",All of it.,1.3
+S47-003,MRS. ETIM,very gentle,And what did you find on the other side?,3.9
+S47-004,AMARA,"raw, slow",Nobody. There was nobody there.,2.1
+S47-005,AMARA,"raw, slow",I used to write down everything my mother gave me.,4.3
+S47-006,MRS. ETIM,very gentle,What made you do that?,2.1
+S47-007,AMARA,"raw, slow","So that if she said I'd forgotten her sacrifices, I could show her I hadn't.",6.4
+S47-008,AMARA,"raw, slow",I thought every family behaved like that.,3.0
+S47-009,MRS. ETIM,very gentle,What did it mean to accept something from someone?,3.9
+S47-010,AMARA,"raw, slow",That I owed them.,1.7
+S47-011,MRS. ETIM,very gentle,And your husband's family?,1.7
+S47-012,AMARA,"raw, slow",They give me things. I wait for them to ask for something back.,5.6
+S47-013,MRS. ETIM,very gentle,What happens while you're waiting?,2.1
+S47-014,AMARA,"raw, slow",I look for reasons not to like them.,3.4
+S47-015,AMARA,"raw, slow",Sometimes ... I'm angry when they're nice to me. I don't even know why.,6.0
+S47-016,MRS. ETIM,very gentle,What feeling is underneath that anger?,2.6
+S47-017,AMARA,"raw, slow",I wish my mother was like her.,3.0
+S47-018,AMARA,"raw, slow",And I hate that I wish that.,3.0
+S47-019,MRS. ETIM,very gentle,You can grieve what you didn't receive. You can care about your mother and be honest about what hurt you.,8.6
+S47-020,AMARA,"raw, slow",I don't know how to change.,2.6
+S47-021,MRS. ETIM,very gentle,"One relationship, one decision at a time.",3.0
+S48-001,AMARA,"calm, brave",You kept it.,1.3
+S48-002,BEATRICE,"defensive, then stripped bare",It was in the box.,2.1
+S48-003,AMARA,"calm, brave",You wrote on the back. You folded it so many times that it's nearly in two pieces.,7.3
+S48-004,BEATRICE,"defensive, then stripped bare",It was a good drawing.,2.1
+S48-005,AMARA,"calm, brave",You never told me.,1.7
+S48-006,AMARA,"calm, brave","Mummy, I need to talk to you.",3.0
+S48-007,BEATRICE,"defensive, then stripped bare",What is it?,1.3
+S48-008,AMARA,"calm, brave","When I was growing up, why was it so difficult for you to say you were proud of me?",8.1
+S48-009,BEATRICE,"defensive, then stripped bare",Who put this in your head?,2.6
+S48-010,AMARA,"calm, brave",Nobody. It's something I've wanted to ask you for a long time.,5.1
+S48-011,BEATRICE,"defensive, then stripped bare",Did you lack anything? Did I not pay your school fees?,4.7
+S48-012,AMARA,"calm, brave",You did. And I'm grateful.,2.1
+S48-013,BEATRICE,"defensive, then stripped bare",Then what is the problem?,2.1
+S48-014,AMARA,"calm, brave","I was afraid to come home with bad news. I was afraid to ask you for anything. Even when I did well, I didn't know whether you'd be happy with me.",13.3
+S48-015,BEATRICE,"defensive, then stripped bare","Your father left most of the work to me, and then he left. I did what I could. I had no time to be pampering anybody.",11.1
+S48-016,AMARA,"calm, brave",I know it was hard for you.,3.0
+S48-017,AMARA,"calm, brave","But I was a child, Mummy.",2.6
+S48-018,AMARA,"calm, brave",I needed you to love me without making me feel as though I had to pay for it.,7.7
+S48-019,BEATRICE,"defensive, then stripped bare",You think I didn't love you?,2.6
+S48-020,AMARA,"calm, brave",I think you loved me in the way you knew. But I was hurt in the way I experienced it.,8.6
+S48-021,BEATRICE,"defensive, then stripped bare",My own mother never asked me how I felt. I was working before I was your age.,7.3
+S48-022,AMARA,"calm, brave",I'm sorry you went through that.,2.6
+S48-023,BEATRICE,"defensive, then stripped bare","When your father was going, he gave me a paper. Did you know that? He had written down everything he spent on me. Seventeen years. My hospital, when I had you. It was on the list.",15.4
+S48-024,BEATRICE,"defensive, then stripped bare","I said to myself, nobody will ever do that to me again. Before anybody can count for me, I will count first.",9.4
+S48-025,AMARA,"calm, brave",And then you counted for me.,2.6
+S48-026,BEATRICE,"defensive, then stripped bare",Yes.,1
+S48-027,BEATRICE,"defensive, then stripped bare",I don't know what you want me to say.,3.9
+S48-028,AMARA,"calm, brave",I wanted us to talk. That's all.,3.0
+S48-029,BEATRICE,"defensive, then stripped bare",I was not a perfect mother.,2.6
+S48-030,AMARA,"calm, brave",I wasn't asking for perfection.,2.1
+S48-031,AMARA,"calm, brave",I can't keep living as if love is a debt. And I won't let anyone tell me I have betrayed you because somebody else loves me.,11.1
+S48-032,BEATRICE,"defensive, then stripped bare",Your husband's mother is not your mother.,3.0
+S48-033,AMARA,"calm, brave",I know. You're my mother. That doesn't mean I can't love her too.,5.6
+S48-034,AMARA,"calm, brave","I'm going to see my husband today. I'll call you tomorrow, about your tablets. And if you'd like, we can talk again.",9.4
+S48-035,BEATRICE,"defensive, then stripped bare",Amara.,1
+S48-036,BEATRICE,"defensive, then stripped bare",Have you eaten?,1.3
+S48-037,AMARA,"calm, brave",Not yet.,1
+S48-038,BEATRICE,"defensive, then stripped bare",There's rice in the kitchen.,2.1
+S48-039,AMARA,"calm, brave","Thank you, Mummy.",1.3
+S48-040,BEATRICE,"defensive, then stripped bare",There's pepper soup also. From Mrs. Okon.,3.0
+S48-041,AMARA,"calm, brave",You took it?,1.3
+S48-042,BEATRICE,"defensive, then stripped bare",She brought it again. The woman doesn't hear word.,3.9
+S49-001,DAVID,"hurt, loving",You chose the place.,1.7
+S49-002,AMARA,"plain, steady, no excuses",I wanted to see if the wall was still holding.,4.3
+S49-003,DAVID,"hurt, loving",It took me nine days to move that load. I never told you. I didn't want you to think you owed me a window.,10.3
+S49-004,AMARA,"plain, steady, no excuses","I'm going to say something, and I don't want you to help me.",5.6
+S49-005,AMARA,"plain, steady, no excuses","What I said to your mother about your father was the worst thing I have ever said to a person. I knew it was. I chose it because I knew. I wasn't confused, and I wasn't frightened, not at that second. I wanted her to stop being good, so that I could stop waiting. I'm sorry. I'm not sorry that you were upset. I'm sorry that I did it.",29.6
+S49-006,DAVID,"hurt, loving",Thank you.,1
+S49-007,AMARA,"plain, steady, no excuses","And then you told me you would come home at nine o'clock, and I left at eight the night before.",8.6
+S49-008,DAVID,"hurt, loving",I came home at nine.,2.1
+S49-009,AMARA,"plain, steady, no excuses",I know.,1
+S49-010,DAVID,"hurt, loving","I had bread. I'd rehearsed a whole speech. I stood there, holding bread. You had put my shirt on the pillow, and I thought you had ... it looked like something you do for someone who has died.",16.3
+S49-011,AMARA,"plain, steady, no excuses","My father packed in the afternoon. I've spent thirteen years making sure that I would be the one holding the bag. You never bought the bag, David. I did.",12.4
+S49-012,DAVID,"hurt, loving",Can I say mine?,1.7
+S49-013,AMARA,"plain, steady, no excuses",Please.,1
+S49-014,DAVID,"hurt, loving","I hid that bill because I was afraid of you. Not of your anger. Of having to stand there and watch you hurt, and not be able to fix it. I called it protecting you. It wasn't. I decided what you could handle, and I told everybody else before I told you.",22.3
+S49-015,AMARA,"plain, steady, no excuses",It made me feel like a child outside a door.,4.3
+S49-016,DAVID,"hurt, loving","I know that now. I won't do it again. If it's bad news, you'll hear it first, and you'll hear it from me.",9.9
+S49-017,DAVID,"hurt, loving","I can't be the only one holding the roof, Amara.",4.3
+S49-018,AMARA,"plain, steady, no excuses",No. We move the load.,2.1
+S49-019,AMARA,"plain, steady, no excuses",I'm seeing Mrs. Etim on my own. I've gone twice. I'm not doing it so you'll take me back. I would do it even if you didn't.,11.6
+S49-020,DAVID,"hurt, loving","Take you back? Amara, I've been laying two plates. It's embarrassing. Samuel came over and thought I had a visitor.",8.6
+S49-021,DAVID,"hurt, loving",You'll have to go and see her yourself. I won't carry that one for you.,6.4
+S49-022,AMARA,"plain, steady, no excuses",I don't want you to.,2.1
+S50-001,MARGARET,"honest, tender",Come and sit.,1.3
+S50-002,AMARA,"trembling, direct",I owe you an apology.,2.1
+S50-003,MARGARET,"honest, tender",Okay.,1
+S50-004,AMARA,"trembling, direct","You have been kind to me, and I've treated you like you've been trying to harm me.",7.3
+S50-005,AMARA,"trembling, direct","I thought if I made you angry enough, you would show me who you really were.",6.9
+S50-006,MARGARET,"honest, tender",And what did you think I really was?,3.4
+S50-007,AMARA,"trembling, direct",I thought you were waiting for me to make a mistake.,4.7
+S50-008,MARGARET,"honest, tender","My dear, I was waiting to get to know you.",4.3
+S50-009,AMARA,"trembling, direct","When you called, I ignored you. When you offered me food, I got angry. I know those things must have hurt you.",9.4
+S50-010,MARGARET,"honest, tender",They did.,1
+S50-011,MARGARET,"honest, tender",The birthday hurt me. What you said about my husband hurt me more. I wouldn't want anybody to speak to you that way either.,10.3
+S50-012,AMARA,"trembling, direct",I'm sorry. Truly.,1.3
+S50-013,AMARA,"trembling, direct",You were calling my mother every night. Even after that Sunday. And you never told her what I'd done.,8.1
+S50-014,MARGARET,"honest, tender",That was between you and me. She was ill.,3.9
+S50-015,AMARA,"trembling, direct","I took the worst thing that ever happened to you, and I used it to win an argument.",7.7
+S50-016,MARGARET,"honest, tender","You were cruel about it. You weren't blind about it. This house was very quiet, my dear. Some of that soup was for me.",10.3
+S50-017,AMARA,"trembling, direct",That doesn't make it a trick.,2.6
+S50-018,MARGARET,"honest, tender",No. It makes it soup.,2.1
+S50-019,MARGARET,"honest, tender",Thank you for saying it to my face. And I'm sorry for coming into your home without asking. Your privacy matters.,9.0
+S50-020,AMARA,"trembling, direct",I appreciate that.,1.3
+S50-021,MARGARET,"honest, tender","We can start again, if you want.",3.0
+S50-022,AMARA,"trembling, direct",Can I ask you something?,2.1
+S50-023,MARGARET,"honest, tender",Yes.,1
+S50-024,AMARA,"trembling, direct",When you said I didn't have to earn my place ... did you really mean that?,6.9
+S50-025,MARGARET,"honest, tender",I did. Belonging doesn't mean you can hurt people. It means a mistake doesn't have to be the end of the relationship.,9.4
+S50-026,MARGARET,"honest, tender",Would you like a hug?,2.1
+S51-001,DAVID,facing everyone,"We can go home, and come next week.",3.4
+S51-002,AMARA,"humble, clear","If I go home, I'll never come.",3.0
+S51-003,AMARA,"humble, clear","I won't stay long. I came to say it to all of you, because I did it in front of all of you.",9.9
+S51-004,AMARA,"humble, clear","Elizabeth. You covered my mother before you did anything else. She told me. She has told me three times. I never thanked you, because I was busy looking for what was behind it. Thank you. And you told me to be angry about the right thing, and I didn't listen.",21.4
+S51-005,ELIZABETH,frank,I was very angry with you.,2.6
+S51-006,AMARA,"humble, clear",I know.,1
+S51-007,ELIZABETH,frank,I'm less angry today.,1.7
+S51-008,AMARA,"humble, clear","Samuel. They asked who you were to her, and you said family.",5.1
+S51-009,SAMUEL,gentle humour,The woman was holding a form. I panicked.,3.4
+S51-010,AMARA,"humble, clear",I threw money at you beside your own food. I'm sorry.,4.7
+S51-011,SAMUEL,gentle humour,"I kept it, you know. The money. I want to be honest. You said you wanted to pay, so I let you pay.",9.9
+S51-012,AMARA,"humble, clear",Good. I'm glad you kept it.,2.6
+S51-013,AMARA,"humble, clear","This is the most expensive napkin in Calabar. I thought it would make me free. I've read it every night, and all it says is that I had a family for six months, and I paid them to go away.",17.1
+S51-014,SAMUEL,gentle humour,Can I have it back?,2.1
+S51-015,RUTH,guarded,I'm not there yet.,1.7
+S51-016,AMARA,"humble, clear",You don't have to be.,2.1
+S51-017,RUTH,guarded,"I want to be. I'm just telling you I'm not. You hurt me twice, and the second time wasn't even aimed at me.",9.9
+S51-018,AMARA,"humble, clear","I'll be here when you are. And if it takes long, I'll still be here.",6.4
+S51-019,RUTH,guarded,Okay.,1
+S51-020,TARA,facing everyone,Can I come out now?,2.1
+S51-021,ELIZABETH,frank,Tara! How long have you been there?,3.0
+S51-022,TARA,facing everyone,This is the other one. I said I would make another one.,5.1
+S51-023,AMARA,"humble, clear",Is this me?,1.3
+S51-024,TARA,facing everyone,Yes. You're deciding.,1.3
+S51-025,MARGARET,"warm, dry",Well. The balance is getting cold.,2.6
+S52-001,AMARA,joyful,We got it.,1.3
+S52-002,INE,ecstatic,We got it!,1.3
+S52-003,AMARA,joyful,I got the hotel project.,2.1
+S52-004,DAVID,"booming with pride (filtered: phone line, voice note or memory echo)",You did?,1
+S52-005,DAVID,"booming with pride (filtered: phone line, voice note or memory echo)",I knew you could do it!,2.6
+S52-006,AMARA,joyful,You didn't know. I was terrified.,2.6
+S52-007,DAVID,"booming with pride (filtered: phone line, voice note or memory echo)",Fair. I'm very proud of you.,2.6
+S52-008,AMARA,joyful,You can tell your family.,2.1
+S52-009,DAVID,"booming with pride (filtered: phone line, voice note or memory echo)",Are you sure?,1.3
+S52-010,AMARA,joyful,Yes.,1
+S52-011,DAVID,"booming with pride (filtered: phone line, voice note or memory echo)",Thank you. I should have asked before telling them about the meeting last time.,6.0
+S52-012,AMARA,joyful,We're learning.,1
+S52-013,AMARA,joyful,I need a photographer when the project is complete. A good one.,5.1
+S52-014,RUTH,"cautious, professional",Okay. Do you know any?,2.1
+S52-015,AMARA,joyful,I do.,1
+S52-016,AMARA,joyful,Your professional rate. And no family discount unless you offer one.,4.7
+S52-017,RUTH,"cautious, professional",I was planning to charge you extra.,3.0
+S52-018,RUTH,"cautious, professional",Are you sure you want to work with me?,3.9
+S52-019,AMARA,joyful,I am. If you want to.,2.6
+S53-001,AMARA,"easy, surprised at herself","Hello, Mummy.",1
+S53-002,MARGARET,"light (filtered: phone line, voice note or memory echo)",My dear. Is this a good time?,3.0
+S53-003,AMARA,"easy, surprised at herself",Yes. Just a few minutes.,2.1
+S53-004,MARGARET,"light (filtered: phone line, voice note or memory echo)",I made soup today. Would you like me to keep some?,4.7
+S53-005,AMARA,"easy, surprised at herself",What kind?,1
+S53-006,MARGARET,"light (filtered: phone line, voice note or memory echo)",Afang.,1
+S53-007,AMARA,"easy, surprised at herself","Actually ... yes, please.",1.7
+S53-008,MARGARET,"light (filtered: phone line, voice note or memory echo)",Okay. Come whenever it's convenient. Or David can collect it.,4.3
+S53-009,AMARA,"easy, surprised at herself",Thank you.,1
+S53-010,MARGARET,"light (filtered: phone line, voice note or memory echo)",You're welcome. Go back to your work.,3.0
+S53-011,DAVID,hopeful comedy,What's funny?,1
+S53-012,AMARA,"easy, surprised at herself",Your mum is making soup.,2.1
+S53-013,DAVID,hopeful comedy,Please tell me you said yes.,2.6
+S53-014,AMARA,"easy, surprised at herself",I did.,1
+S53-015,DAVID,hopeful comedy,There is a God in heaven.,2.6
+S53-016,AMARA,"easy, surprised at herself",Have you eaten?,1.3
+S53-017,DAVID,hopeful comedy,Not yet.,1
+S53-018,AMARA,"easy, surprised at herself",Let me warm something.,1.7
+S53-019,DAVID,hopeful comedy,Only if we're both eating.,2.1
+S54-001,RUTH,moved,Turn towards the window. Only if you're ready for a photograph.,4.7
+S54-002,AMARA,open,Ready.,1
+S54-003,RUTH,moved,This is from the market. These are my samples.,3.9
+S54-004,AMARA,open,You said I'd turn them into magic. I'm sorry it took me so long to open the cupboard.,7.7
+S54-005,RUTH,moved,Permission?,1
+S54-006,AMARA,open,My sister.,1
+S54-007,RUTH,"into her shoulder, moved","You said it, not me.",2.1
+S54-008,SAMUEL,teasing,My very expensive interior designer.,2.1
+S54-009,AMARA,open,Don't start.,1
+S54-010,SAMUEL,teasing,I'll need a quotation for my office. A quotation o! I don't want family trouble.,6.4
+S54-011,AMARA,open,Pay my invoice and there will be peace.,3.4
+S54-012,ELIZABETH,pride and homecoming,Congratulations. You worked really hard.,2.1
+S54-013,TARA,pride and homecoming,"Auntie, your building is very fancy.",2.6
+S54-014,AMARA,open,"Thank you, madam.",1.3
+S54-015,AMARA,open,Mummy. You came.,1.3
+S54-016,BEATRICE,"stiff, curious",I wanted to see it for myself.,3.0
+S54-017,BEATRICE,"stiff, curious",She followed me.,1.3
+S54-018,MRS. OKON,gleeful,She invited me. She ironed my wrapper herself.,3.4
+S54-019,AMARA,open,Let me show you.,1.7
+S55-001,HOTEL MANAGER,"public celebration, small thaw",They understood what we wanted and made it better than we imagined.,5.1
+S55-002,MARGARET,gracious,Your daughter is a talented woman.,2.6
+S55-003,BEATRICE,"reluctant, sincere at the end",She's always been hardworking.,1.7
+S55-004,MARGARET,gracious,You must be very proud of her.,3.0
+S55-005,AMARA,self-assured,This is the part I designed first.,3.0
+S55-006,BEATRICE,"reluctant, sincere at the end",All this money people are spending. You should remember the things you need to do at home.,7.3
+S55-007,AMARA,self-assured,"Mummy, if there's something you need, we can discuss it another day.",5.1
+S55-008,BEATRICE,"reluctant, sincere at the end",I'm just reminding you that your family is still there.,4.3
+S55-009,AMARA,self-assured,I remember. But today I would like to celebrate what I've accomplished.,5.1
+S55-010,MARGARET,gracious,This is Amara's day. She worked hard for it.,3.9
+S55-011,BEATRICE,"reluctant, sincere at the end",It is beautiful.,1.3
+S55-012,AMARA,self-assured,"Thank you, Mummy.",1.3
+S55-013,BEATRICE,"reluctant, sincere at the end",I should go before it gets dark.,3.0
+S55-014,AMARA,self-assured,Okay. I'll walk you out.,2.1
+S55-015,BEATRICE,"reluctant, sincere at the end",I didn't know you could do all this.,3.4
+S55-016,AMARA,self-assured,I could. I kept trying.,2.1
+S55-017,BEATRICE,"reluctant, sincere at the end",Well done.,1
+S55-018,AMARA,self-assured,Thank you.,1
+S55-019,DAVID,"public celebration, small thaw",You okay?,1
+S55-020,AMARA,self-assured,I think so.,1.3
+S55-021,DAVID,"public celebration, small thaw",I'm proud of you.,1.7
+S55-022,AMARA,self-assured,I know.,1
+S56-001,MARGARET,tender,You didn't have to bring anything.,2.6
+S56-002,AMARA,unguarded,I wanted to.,1.3
+S56-003,SAMUEL,theatrical,"Finally, somebody in this family who understands presentation.",3.4
+S56-004,ELIZABETH,a place at the table,"Samuel, sit down before you get an invoice for looking.",4.3
+S56-005,TARA,a place at the table,"Auntie, where are you sitting?",2.1
+S56-006,AMARA,unguarded,Right here.,1
+S56-007,AMARA,unguarded,"Mummy, can I help you with—",2.6
+S56-008,MARGARET,tender,Finish your food first.,1.7
+S56-009,AMARA,unguarded,"Wait, let me fix my hair.",2.6
+S56-010,RUTH,a place at the table,Is that a yes?,1.7
+S56-011,AMARA,unguarded,That's a yes.,1.3
+S56-012,MARGARET,tender,"Thank you, my daughter.",1.7
+S57-001,DAVID,"loving, amused",One year.,1
+S57-002,AMARA,"soft, happy",And you still leave clothes everywhere.,2.6
+S57-003,DAVID,"loving, amused",Character development is a slow process.,2.6
+S57-004,AMARA,"soft, happy","Hello, Mummy. How are you?",2.1
+S57-005,MARGARET,"moved (filtered: phone line, voice note or memory echo)","Happy anniversary, my children.",1.7
+S57-006,AMARA,"soft, happy",Thank you. And thank you for ... everything.,3.4
+S57-007,MARGARET,"moved (filtered: phone line, voice note or memory echo)",Enjoy your evening. We'll talk tomorrow.,2.6
+S57-008,AMARA,"soft, happy","Love you, Mummy.",1.3
+S57-009,MARGARET,"moved (filtered: phone line, voice note or memory echo)","I love you too, my dear.",2.6
+S57-010,DAVID,"loving, amused",What?,1
+S57-011,AMARA,"soft, happy",What?,1
+S57-012,DAVID,"loving, amused",Nothing. You're smiling.,1.3
+S57-013,AMARA,"soft, happy",I know.,1
+S57-014,AMARA,"soft, happy","You know what I used to think? That every time something good happened, something bad was waiting behind it.",8.1
+S57-015,DAVID,"loving, amused",And now?,1
+S57-016,AMARA,"soft, happy",Sometimes I still think that.,2.1
+S57-017,AMARA,"soft, happy",But I'm learning not to leave before I find out.,4.3
+S57-018,DAVID,"loving, amused",We have plenty of time.,2.1
+S57-019,DAVID,"loving, amused",You've left out the plantain.,2.1
+S57-020,AMARA,"soft, happy","That one, I'm not giving back.",2.6
+S57-021,AMARA,"soft, happy",David?,1
+S57-022,DAVID,"loving, amused",Yes?,1
+S57-023,AMARA,"soft, happy",There's love at home.,1.7
+S57-024,DAVID,"loving, amused",There is.,1
