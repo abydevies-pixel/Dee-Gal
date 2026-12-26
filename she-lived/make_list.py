@@ -135,6 +135,62 @@ W = {
 129:("Elizabeth Packard","USA, 1860","Committed to an asylum by her husband for disagreeing, then changed the laws."),
 130:("Tituba","Salem, 1692","Enslaved woman among the first accused in the witch trials."),
 }
+
+CULT = [
+("C1","Foot-binding (China)","Oh no","Girls' feet broken and bound for about a thousand years; some women alive in the 2000s still had bound feet."),
+("C2","The scold's bridle (Britain)","Oh no","An iron cage locked over a woman's head, a metal bit on her tongue, as punishment for 'nagging'."),
+("C3","Wife selling (England)","Oh no","Husbands led wives to market on a halter and sold them, into the 1800s."),
+("C4","Coverture (England and USA)","Oh no","Once married, a woman legally stopped existing; property, wages and children were her husband's."),
+("C5","The Magdalene Laundries (Ireland)","Oh no","'Fallen women' locked away doing unpaid labour; the last one closed in 1996."),
+("C6","Chhaupadi (Nepal)","Oh no","Women banished to huts during their periods; banned 2005, criminalised 2017, still practised."),
+("C7","Leblouh (Mauritania)","Oh no","Girls force-fed to become plump enough for marriage."),
+("C8","Trokosi (Ghana and Togo)","Oh no","Girls given to shrines to atone for a relative's crime."),
+("C9","Bride kidnapping (Kyrgyzstan)","Oh no","Women snatched off the street and pressured into marriage; illegal but still practised."),
+("C10","Breast ironing (Cameroon)","Oh no","Mothers flatten daughters' chests with hot stones, believing it protects them."),
+("C11","Sati (India)","Oh no","Widows burned on their husbands' funeral pyres, and how it was banned in 1829."),
+("C12","Witch hunts (Europe)","Oh no","Tens of thousands executed, most of them women: who was accused, and why."),
+("C13","'Hysteria' and the asylum (Victorian era)","Oh no","Husbands could have inconvenient wives committed."),
+("C14","Comfort women (WWII Asia)","Oh no","Women forced into military brothels, and the decades-long fight for an apology."),
+("C15","The Radium Girls (USA)","Oh no","Factory workers told to lick radium-painted brushes, who glowed and then died."),
+("C16","The Mosuo (China)","Wow","'The kingdom of women': no husbands, and 'walking marriages' where partners visit at night."),
+("C17","The Minangkabau (Indonesia)","Wow","The world's largest matrilineal society; homes and land pass mother to daughter."),
+("C18","The Khasi (India)","Wow","The youngest daughter inherits everything."),
+("C19","Haudenosaunee Clan Mothers (Iroquois)","Wow","Women chose chiefs and could remove them; they inspired early American suffragists."),
+("C20","The Agojie (Dahomey)","Wow","A real all-female army that terrified European soldiers."),
+("C21","The Haenyeo (Jeju, Korea)","Wow","Women free-divers, some in their 80s, who were their families' breadwinners."),
+("C22","Nüshu (China)","Wow","A secret script only women could read, passed between 'sworn sisters' for centuries."),
+("C23","Women in ancient Egypt","Wow","Could own property, sign contracts, divorce and sue, thousands of years ago."),
+("C24","Spartan women","Wow","Owned much of the land, trained athletically, and were mocked by other Greeks for their freedom."),
+("C25","The Kandakes of Kush (Sudan)","Wow","Warrior queens, one of whom faced down Rome."),
+("C26","Scythian warrior women","Wow","Women buried with weapons, possibly the real Amazons."),
+("C27","The Tuareg (Sahara)","Wow","Men wear the veil, women own the tents, and divorce is celebrated with a party."),
+("C28","Divorce temples (Edo Japan)","Wow","A wife could run to a temple and, after about two years, be legally divorced."),
+("C29","The Lex Oppia protest (Rome, 195 BC)","Wow","Women flooded the streets until a law restricting them was repealed."),
+("C30","The Beguines (medieval Europe)","Wow","Communities of independent women living without husbands or nuns' vows."),
+("C31","Bletchley Park (WWII Britain)","Wow","About three-quarters of the codebreaking staff were women."),
+("C32","Albania's sworn virgins","What the","Women who swore celibacy and then lived legally and socially as men."),
+("C33","'Sitting on a man' (Igbo, Nigeria)","What the","Women surrounded an abusive man's hut, singing insults and banging on it until he apologised."),
+("C34","Husband-and-wife trial by combat (medieval Germany)","What the","Fencing manuals show the husband waist-deep in a pit with one arm tied, the wife with a stone in a sack."),
+("C35","Ghost marriage (China)","What the","Women who died unmarried were married off after death, sometimes to dead men."),
+("C36","Chastity belts","What the","Mostly a myth: who invented the story, and why everyone still believes it."),
+("C37","Ohaguro (Japan)","What the","Blackened teeth as the height of beauty, for men too in some periods."),
+("C38","Venetian chopines","What the","Platform shoes up to about 50 cm tall; women needed servants to walk."),
+("C39","Victorian beauty","What the","Arsenic wafers, belladonna eye drops and lead make-up: beauty that could kill."),
+("C40","Medieval hairlines","What the","Women plucked their foreheads bald to look more beautiful."),
+("C41","Fattening rooms (Efik, Nigeria)","What the","Brides spent weeks resting and eating, then were celebrated as a mark of status."),
+("C42","The 'wandering womb' (ancient Greece)","What the","Doctors believed the womb roamed the body, and treated it with smells."),
+("C43","The Vestal Virgins (Rome)","What the","Priestesses buried alive if they broke their vow."),
+("C44","The leap year proposal","What the","The legend that women may propose on 29 February, and where it really came from."),
+("C45","The Babylonian marriage auction","What the","Herodotus claimed brides were auctioned and the money given to the plainest. Is it true?"),
+("C46","Tang dynasty China","Era","Women played polo, rode horses and wore men's clothes, and one became emperor."),
+("C47","Heian Japan","Era","Court women wrote Japan's great literature while men wrote in Chinese."),
+("C48","The Sultanate of Women (Ottoman Empire)","Era","About 130 years when women effectively ran the empire."),
+("C49","Song dynasty China","Era","Foot-binding spread and widows were rewarded for never remarrying."),
+("C50","The Abbasid qiyan (Baghdad)","Era","Enslaved singing girls who became the celebrated poets and stars of their age."),
+("C51","Viking women","Era","Could divorce, own land and run farms, plus the 'shieldmaiden' debate."),
+("C52","Medieval Wales","Era","The laws of Hywel Dda gave women divorce and property rights ahead of England."),
+("C53","Joseon Korea","Era","Women hid under cloaks in public, yet some ran businesses behind the scenes."),
+]
 PICKS=[1,2,3,11,20,22,24,27,28,33,37,38,42,45,48,49,51,53,54,57,62,66,67,68,71,75,76,77,79,80,82,88,89,90,92,93,94,99,100]
 BACK=[n for n in W if n not in PICKS]
 PLUM=RGBColor(0x6B,0x2D,0x5C)
@@ -152,11 +208,21 @@ def table(nums):
         row[0].text=str(n); row[1].text=''; rr=row[1].paragraphs[0].add_run(name); rr.bold=True; row[2].text=place; row[3].text=angle
     for row in t.rows:
         for c,w in zip(row.cells,[Cm(1.1),Cm(3.8),Cm(3.6),Cm(9.0)]): c.width=w
-h=d.add_heading('She Lived — Women List',0); h.runs[0].font.color.rgb=PLUM
+h=d.add_heading('She Lived — Story List',0); h.runs[0].font.color.rgb=PLUM
 d.add_paragraph('Numbers stay fixed, so you can ask for any woman by number. Legends and debated stories are marked in the angle.')
 x=d.add_heading(f'List 1: Chosen ({len(PICKS)} women)',1); x.runs[0].font.color.rgb=PLUM
 table(PICKS)
 d.add_page_break()
 x=d.add_heading(f'List 2: Backlog ({len(BACK)} women)',1); x.runs[0].font.color.rgb=PLUM
 table(BACK)
-d.save('/home/user/Dee-Gal/she-lived/She_Lived_Women_List.docx'); print(len(PICKS),len(BACK))
+d.add_page_break()
+x=d.add_heading(f'List 3: Cultures, eras and dynasties ({len(CULT)} topics)',1); x.runs[0].font.color.rgb=PLUM
+d.add_paragraph('Reaction: Oh no = terrible, Wow = amazing, What the = bizarre, Era = whole era or dynasty.')
+t=d.add_table(rows=1,cols=4); t.style='Table Grid'; t.alignment=WD_TABLE_ALIGNMENT.CENTER
+for c,h in zip(t.rows[0].cells,["#","Topic","Reaction","Hook"]):
+    c.text=''; r=c.paragraphs[0].add_run(h); r.bold=True; r.font.color.rgb=RGBColor(255,255,255); shade(c,'6B2D5C')
+for n,topic,react,hook in CULT:
+    row=t.add_row().cells; row[0].text=n; row[1].text=''; rr=row[1].paragraphs[0].add_run(topic); rr.bold=True; row[2].text=react; row[3].text=hook
+for row in t.rows:
+    for c,w in zip(row.cells,[Cm(1.2),Cm(4.6),Cm(2.0),Cm(9.7)]): c.width=w
+d.save('/home/user/Dee-Gal/she-lived/She_Lived_Women_List.docx'); print(len(PICKS),len(BACK),len(CULT))
