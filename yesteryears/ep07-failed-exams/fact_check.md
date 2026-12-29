@@ -1,6 +1,6 @@
 # Episode 7 fact check
 
-Covers `script.txt` (long version). `script_short.txt` is the earlier 3,072-word version.
+Covers `script.txt`, where each life opens at the exam. `script_v2_full_lives.txt` is the earlier 81-minute version with childhoods, and `script_short.txt` is the 3,072-word version. Some items below appear only in those versions: Guiteau's father, bar exam, marriage and ship collision; Princip's military school story and Zerajic's grave; the burglar.
 
 Title: 5 Failed Exams That Got Millions of People Killed
 
@@ -37,16 +37,16 @@ Method: web search summaries only. Full pages were blocked, so nothing here was 
 
 # Additions for the long version
 
-Estimated runtime: about 81 minutes at 144 words a minute (the pace of the episode 1, 3 and 5 timelines).
+Estimated runtime: about 69 minutes at 144 words a minute (the pace of the episode 1, 3 and 5 timelines).
 
 Estimated chapters:
 - 00:00 Intro
 - 01:09 Charles Guiteau
-- 13:37 Gavrilo Princip
-- 27:16 Pol Pot
-- 40:16 Huang Chao
-- 55:01 Hong Xiuquan
-- 73:43 The sixth life
+- 09:59 Gavrilo Princip
+- 20:55 Pol Pot
+- 31:51 Huang Chao
+- 45:32 Hong Xiuquan
+- 62:55 The sixth life
 
 ## Supported by search results
 - Glasses being treated as a sign of an educated person, and patients pushed out in beds, now appear in secondary sources.
