@@ -1,5 +1,7 @@
 # Episode 7 fact check
 
+Covers `script.txt` (long version). `script_short.txt` is the earlier 3,072-word version.
+
 Title: 5 Failed Exams That Got Millions of People Killed
 
 Method: web search summaries only. Full pages were blocked, so nothing here was checked against a full article or book.
@@ -32,3 +34,34 @@ Method: web search summaries only. Full pages were blocked, so nothing here was 
 
 ## Invented for the script
 - Small domestic details and private thoughts, such as smells, moods and reactions.
+
+# Additions for the long version
+
+Estimated runtime: about 81 minutes at 144 words a minute (the pace of the episode 1, 3 and 5 timelines).
+
+Estimated chapters:
+- 00:00 Intro
+- 01:09 Charles Guiteau
+- 13:37 Gavrilo Princip
+- 27:16 Pol Pot
+- 40:16 Huang Chao
+- 55:01 Hong Xiuquan
+- 73:43 The sixth life
+
+## Supported by search results
+- Glasses being treated as a sign of an educated person, and patients pushed out in beds, now appear in secondary sources.
+- Pol Pot's 1950 road-building trip to Yugoslavia; burning on tyres and rubbish; Duch as a former maths teacher; about a dozen known S-21 survivors.
+- Princip's arm amputation (sources disagree which arm), chains, and the prison psychiatrist's 1916 visits.
+- Wei Zhuang trapped in Chang'an while there for the exams; his poem lost, then found at Dunhuang.
+- The 1856 Taiping purge. Most results say "tens of thousands"; the script's 20,000 is from general knowledge.
+- Zeng Guofan failing in 1835 and 1836; the public criticism of his essay (popular sites only); his brother nicknamed "the Butcher".
+- Civil service reform following Garfield's death.
+
+## Written from general knowledge: CHECK BEFORE RECORDING
+All quoted speech in the script belongs here unless listed as supported above.
+- **Guiteau:** bar exam, petty-thief case, marriage and the cupboard, ship collision, sparing Garfield because of his wife, the hired cab, Bell's machine and the mattress, Garfield's 80-pound weight loss.
+- **Princip:** the military school story, Zerajic's grave, Major Tankosic later helping with the guns, the shallow river, the Archduke's last words, the "animals" quote, the secret burial map, Serbia losing one in six.
+- **Pol Pot:** the "wouldn't hurt a chicken" quote, his brother seeing the portrait, Haing Ngor's story, the S-21 rule about crying, the boy with the pinned number, the 1979 call for teachers.
+- **Huang Chao:** striking Wang Xianzhi, sparing the scholar's house, the Emperor's polo joke, mulberry trees, substitutes in the army, cannibalism outside the walls, the captured women's reply. The 3,000 poets was searched for three times and still not found.
+- **Hong:** Confucius whipped in the dream, being refused baptism in 1847, the threatened 40 strokes, numbered wives, the Bible corrections, his son's wish to take the exam.
+- **Zeng:** his father's failures, the burglar (the script calls it probably untrue), the history books and pawned clothes, the suicide attempts, viewing Hong's body.
