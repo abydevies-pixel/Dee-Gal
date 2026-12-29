@@ -4,15 +4,15 @@ Covers `script.txt` only. The older drafts (`script_v2_full_lives.txt`, `script_
 
 **Method:** web searches, read as summaries. No full article or book was opened, because full pages are blocked in this environment. "Supported" means a search result backed it, not that the original was read.
 
-Estimated runtime: about 68 minutes at 144 words a minute.
+Estimated runtime: about 67 minutes at 144 words a minute.
 
 - 00:00 Intro
 - 01:09 Charles Guiteau
-- 09:37 Gavrilo Princip
-- 20:07 Pol Pot
-- 30:36 Huang Chao
-- 44:22 Hong Xiuquan
-- 61:00 The sixth life
+- 09:36 Gavrilo Princip
+- 20:05 Pol Pot
+- 30:33 Huang Chao
+- 44:17 Hong Xiuquan
+- 60:53 The sixth life
 
 ## Corrected or cut after checking
 - Zeng Guofan: his father PASSED on the same occasion as Zeng's famous sixth failure. Script had him still failing.
