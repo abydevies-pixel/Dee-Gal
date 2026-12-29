@@ -1,0 +1,584 @@
+beat,start,end,duration_s,motion,scene,image,script_segment
+1,00:00:00.000,00:00:07.917,7.917,fade,examhall,images/beat_001.png,"You are about to fail an exam. Five times, in five different lives. And every time, people will die."
+2,00:00:07.917,00:00:16.250,8.333,pan,gallery,images/beat_002.png,You're already thinking of the painter. The one from Vienna. He's not on this list. The list doesn't need him.
+3,00:00:16.250,00:00:22.083,5.833,push,void,images/beat_003.png,"The first time, it's one person. The last time, it's more than twenty million."
+4,00:00:22.083,00:00:28.750,6.667,pull,void,images/beat_004.png,"You'll be a con man, a schoolboy, a teacher, a smuggler, and a son of God."
+5,00:00:28.750,00:00:32.500,3.75,push,examhall,images/beat_005.png,"You'll sit in lecture halls in Michigan and Paris,"
+6,00:00:32.500,00:00:41.667,9.167,push,cell,images/beat_006.png,and in a brick cell in China so narrow that you can touch both walls with your elbows. The questions will change.
+7,00:00:41.667,00:00:51.250,9.583,pan,wall,images/beat_007.png,"The language will change. But there'll always be a moment when you look for your name on a list, and it isn't there."
+8,00:00:51.250,00:00:57.917,6.667,push,void,images/beat_008.png,"What matters is what you do next. And at the very end, there's a sixth life."
+9,00:00:57.917,00:01:02.084,4.167,pull,wall,images/beat_009.png,"In that one, you fail as well. Over and over."
+10,00:01:02.084,00:01:09.167,7.083,push,examhall,images/beat_010.png,But you do something none of the others ever thought of. Sharpen your pencil. You may begin.
+11,00:01:09.167,00:01:16.667,7.5,fade,michigan,images/beat_011.png,"Life number one. The year is 1859 and you are sitting in a hall in Ann Arbor, Michigan,"
+12,00:01:16.667,00:01:20.000,3.333,pan,michigan,images/beat_012.png,staring at a question that you can't answer.
+13,00:01:20.000,00:01:26.250,6.25,push,michigan,images/beat_013.png,"You're about 18. Your grandfather has left you a thousand dollars, which is a fortune,"
+14,00:01:26.250,00:01:35.417,9.167,pull,michigan,images/beat_014.png,"and you've put on your best coat and brought it here, to buy yourself a place among the great men of America."
+15,00:01:35.417,00:01:42.500,7.083,push,michigan,images/beat_015.png,All you have to do is pass the entrance exams for the University of Michigan. You fail.
+16,00:01:42.500,00:01:50.000,7.5,push,michigan,images/beat_016.png,"There's no conspiracy. You simply haven't learned enough. They tell you to go away, study, and come back."
+17,00:01:50.000,00:01:56.250,6.25,pan,void,images/beat_017.png,But that's advice for ordinary people. And you're not ordinary. You are destined for greatness.
+18,00:01:56.250,00:02:04.167,7.917,push,street_us,images/beat_018.png,Nobody has told you this. You've just noticed. Your name is Charles Guiteau. And you never do go back.
+19,00:02:04.167,00:02:10.417,6.25,pull,street_us,images/beat_019.png,"Instead, you spend the next twenty years waiting for the world to realise its mistake."
+20,00:02:10.417,00:02:17.084,6.667,push,commune,images/beat_020.png,"You join a religious commune, where they turn your name into a joke. Charles Get Out."
+21,00:02:17.084,00:02:22.917,5.833,push,street_us,images/beat_021.png,"You become a lawyer, and you're terrible. You become a preacher, and you're worse."
+22,00:02:22.917,00:02:31.667,8.75,pan,boarding,images/beat_022.png,"By 1880, you're nearly forty, you sleep in boarding houses, you run away from the bill, and you own one suit."
+23,00:02:31.667,00:02:40.834,9.167,push,street_us,images/beat_023.png,And then you discover politics. It's an election year. The Republicans have chosen a farmer's son and former teacher named James Garfield.
+24,00:02:40.834,00:02:49.167,8.333,pull,street_us,images/beat_024.png,"So you write a speech supporting him. You print it, and you hand out copies to anyone who'll take one."
+25,00:02:49.167,00:02:55.000,5.833,push,street_us,images/beat_025.png,"Almost nobody reads it. In November, Garfield wins the election. Obviously, that was you."
+26,00:02:55.000,00:03:01.667,6.667,push,whitehouse,images/beat_026.png,You need to understand how government jobs work in 1881. There's no test. There's no interview.
+27,00:03:01.667,00:03:07.917,6.25,pan,whitehouse,images/beat_027.png,"When a new president wins, he gives out jobs to the people who helped him."
+28,00:03:07.917,00:03:15.000,7.083,push,whitehouse,images/beat_028.png,"Thousands of jobs. Postmasters, clerks, ambassadors. It's called the spoils system, and it means that every morning,"
+29,00:03:15.000,00:03:22.083,7.083,pull,whitehouse,images/beat_029.png,a line of hungry men stretches out of the White House door. And now you're in it.
+30,00:03:22.083,00:03:29.583,7.5,push,whitehouse,images/beat_030.png,"First, you'd like to be the consul in Vienna. Then you decide that Paris would suit you better."
+31,00:03:29.583,00:03:37.083,7.5,push,whitehouse,images/beat_031.png,You don't speak French. You go to the White House day after day. You use the writing paper.
+32,00:03:37.083,00:03:43.333,6.25,pan,whitehouse,images/beat_032.png,"You leave notes for the President, as though the two of you were old friends."
+33,00:03:43.333,00:03:49.583,6.25,push,street_us,images/beat_033.png,"By May, your shoes have holes in them. You walk through the rain without socks."
+34,00:03:49.583,00:03:54.166,4.583,pull,boarding,images/beat_034.png,And you're still sure that the letter from Paris is coming.
+35,00:03:54.166,00:04:02.916,8.75,push,office,images/beat_035.png,"Then you go to the State Department one more time. And the Secretary of State, James Blaine, has finally had enough."
+36,00:04:02.916,00:04:12.083,9.167,shake,office,images/beat_036.png,He turns on you and tells you never to speak to him about the Paris consulship again as long as you live.
+37,00:04:12.083,00:04:16.250,4.167,pan,boarding,images/beat_037.png,You go back to your boarding house. You lie down.
+38,00:04:16.250,00:04:23.750,7.5,push,boarding,images/beat_038.png,"And that night, just before you fall asleep, an idea arrives. You believe that God has sent it."
+39,00:04:23.750,00:04:30.833,7.083,pull,gunshop,images/beat_039.png,"If the President were gone, everything would be better. You borrow fifteen dollars and buy a revolver."
+40,00:04:30.833,00:04:37.500,6.667,push,gunshop,images/beat_040.png,"There are two in the shop. A plain one, and one with a fancy ivory handle."
+41,00:04:37.500,00:04:44.167,6.667,push,gunshop,images/beat_041.png,"The story goes that you choose the fancy one, because it'll look better in a museum."
+42,00:04:44.167,00:04:48.334,4.167,pan,river_us,images/beat_042.png,You've never fired a gun. You practise by the river.
+43,00:04:48.334,00:04:56.251,7.917,push,church_us,images/beat_043.png,And then you follow the President of the United States around Washington for weeks. You follow him to church.
+44,00:04:56.251,00:05:04.168,7.917,pull,street_us,images/beat_044.png,You follow him down the street at night. It's easy. He has no bodyguard. Nobody thinks he needs one.
+45,00:05:04.168,00:05:12.085,7.917,push,station_us,images/beat_045.png,"One morning in June, you're at the railway station with the gun in your pocket, and he's right there."
+46,00:05:12.085,00:05:20.418,8.333,push,station_us,images/beat_046.png,"But his wife is on his arm. She's been very ill. She's thin and pale, and she's leaning on him."
+47,00:05:20.418,00:05:27.085,6.667,pan,station_us,images/beat_047.png,You look at her. And you go home. It's the last decent thing you'll ever do.
+48,00:05:27.085,00:05:33.335,6.25,push,station_us,images/beat_048.png,"On July 2nd, 1881, you go back to the station. You get your shoes shined."
+49,00:05:33.335,00:05:40.835,7.5,pull,station_us,images/beat_049.png,"You hire a cab to take you to jail afterwards, so the crowd can't get hold of you."
+50,00:05:40.835,00:05:46.252,5.417,push,station_us,images/beat_050.png,"You've thought of everything. At about twenty past nine, James Garfield walks in."
+51,00:05:46.252,00:05:52.502,6.25,push,station_us,images/beat_051.png,He's on his way to a holiday with his sons. He's in a wonderful mood.
+52,00:05:52.502,00:06:01.252,8.75,shake,station_us,images/beat_052.png,"You step up behind him, and you fire twice. The first bullet grazes his arm. The second goes into his back."
+53,00:06:01.252,00:06:08.335,7.083,push,station_us,images/beat_053.png,"He cries out, my God, what is this? They catch you at the door. You're perfectly calm."
+54,00:06:08.335,00:06:15.002,6.667,pull,station_us,images/beat_054.png,"You tell them that you did it, that you want to go to jail for it,"
+55,00:06:15.002,00:06:21.252,6.25,push,sickroom,images/beat_055.png,and that the Vice President is president now. But he isn't. Because Garfield doesn't die.
+56,00:06:21.252,00:06:27.502,6.25,push,sickroom,images/beat_056.png,And here's the strange part. The bullet has missed his spine. It's missed everything important.
+57,00:06:27.502,00:06:34.585,7.083,pan,sickroom,images/beat_057.png,It has settled in a place where it could probably stay for the rest of his life.
+58,00:06:34.585,00:06:42.918,8.333,push,street_us,images/beat_058.png,"There are old soldiers all over America, walking around with worse. All that his doctors have to do is nothing."
+59,00:06:42.918,00:06:51.668,8.75,pull,station_us,images/beat_059.png,"Instead, a doctor kneels down on the station floor and pushes his finger into the wound to look for the bullet."
+60,00:06:51.668,00:06:58.335,6.667,push,sickroom,images/beat_060.png,He hasn't washed it. Then he tries a metal probe. Then another doctor has a go.
+61,00:06:58.335,00:07:03.752,5.417,push,sickroom,images/beat_061.png,"In Europe, surgeons have been cleaning their hands and their tools for years."
+62,00:07:03.752,00:07:09.169,5.417,pan,sickroom,images/beat_062.png,Many American doctors think it's a silly fashion. They can't see any germs.
+63,00:07:09.169,00:07:16.252,7.083,push,void,images/beat_063.png,"If you've met a certain doctor from Budapest on this channel, you're probably screaming at the screen."
+64,00:07:16.252,00:07:24.169,7.917,pull,sickroom,images/beat_064.png,"They look for that bullet for weeks. They even bring in Alexander Graham Bell, the inventor of the telephone,"
+65,00:07:24.169,00:07:32.086,7.917,push,workshop,images/beat_065.png,who has built a machine that can find metal inside the human body. It works beautifully in his workshop.
+66,00:07:32.086,00:07:39.586,7.5,push,sickroom,images/beat_066.png,"At the bedside, it hums everywhere. Part of the trouble may be the metal springs in the mattress."
+67,00:07:39.586,00:07:45.419,5.833,pan,sickroom,images/beat_067.png,The rest is that the chief doctor will only let him search one side.
+68,00:07:45.419,00:07:53.336,7.917,push,sickroom,images/beat_068.png,"The bullet is on the other side. All summer, the President of the United States rots from the inside."
+69,00:07:53.336,00:08:01.253,7.917,pull,sickroom,images/beat_069.png,A wound the size of a finger becomes a tunnel. He loses around eighty pounds. He's polite to everyone.
+70,00:08:01.253,00:08:10.003,8.75,push,cell_us,images/beat_070.png,"On September 19th, seventy-nine days after you shot him, he dies. And you couldn't be happier. Finally, everyone knows your name."
+71,00:08:10.003,00:08:16.670,6.667,push,court_us,images/beat_071.png,Your trial is the greatest show in America. You insult the judge. You insult the witnesses.
+72,00:08:16.670,00:08:25.837,9.167,pan,court_us,images/beat_072.png,"You insult your own lawyer, who happens to be your brother-in-law, and the only man in the country willing to defend you."
+73,00:08:25.837,00:08:30.420,4.583,push,court_us,images/beat_073.png,You sell autographs. You announce that you'll be running for president.
+74,00:08:30.420,00:08:36.253,5.833,pull,court_us,images/beat_074.png,"And then, somewhere in all of that madness, you make one very good point."
+75,00:08:36.253,00:08:40.420,4.167,push,court_us,images/beat_075.png,"The doctors killed him, you say. I just shot him."
+76,00:08:40.420,00:08:46.253,5.833,push,court_us,images/beat_076.png,It's the finest legal argument of your career. The jury needs about an hour.
+77,00:08:46.253,00:08:54.586,8.333,pan,gallows_us,images/beat_077.png,"On June 30th, 1882, you climb the gallows and unfold a sheet of paper. You've written a poem that morning."
+78,00:08:54.586,00:09:02.086,7.5,push,gallows_us,images/beat_078.png,"You read it out loud in a high, childish voice. It's called I Am Going to the Lordy."
+79,00:09:02.086,00:09:08.753,6.667,pull,gallows_us,images/beat_079.png,"It isn't good either. And then comes the punchline, and you're not alive to hear it."
+80,00:09:08.753,00:09:17.920,9.167,push,congress,images/beat_080.png,The country is so horrified that a man could kill a president over a job that Congress decides to change the system.
+81,00:09:17.920,00:09:20.420,2.5,push,congress,images/beat_081.png,"In 1883, they pass a law."
+82,00:09:20.420,00:09:28.337,7.917,pan,whitehouse,images/beat_082.png,"From now on, you can't get certain government jobs just by knowing somebody, or by standing in a queue."
+83,00:09:28.337,00:09:35.837,7.5,push,examhall,images/beat_083.png,"From now on, you have to pass an exam. One failed student. One dead president. Turn the page."
+84,00:09:35.837,00:09:43.337,7.5,fade,road,images/beat_084.png,"Life number two. The year is 1912 and you are 17 years old, and your feet are bleeding,"
+85,00:09:43.337,00:09:48.754,5.417,push,road,images/beat_085.png,because you've walked to this exam. Nearly three hundred kilometres. Over the mountains.
+86,00:09:48.754,00:09:53.337,4.583,push,belgrade,images/beat_086.png,"Your name is Gavrilo. You're from Bosnia, which belongs to Austria-Hungary,"
+87,00:09:53.337,00:10:00.837,7.5,pan,bosnia,images/beat_087.png,"an empire run by people you've never met, and you hate it more than anything in the world."
+88,00:10:00.837,00:10:07.504,6.667,push,bosnia,images/beat_088.png,"You hated it so loudly, in the streets of Sarajevo, that your school threw you out."
+89,00:10:07.504,00:10:15.837,8.333,pull,belgrade,images/beat_089.png,"So you've come here on foot, to Belgrade, the capital of free Serbia, with nothing but the clothes you're wearing,"
+90,00:10:15.837,00:10:22.504,6.667,push,belgrade,images/beat_090.png,and a plan. You'll finish school in a free country. And then you'll be a poet.
+91,00:10:22.504,00:10:27.921,5.417,push,belgrade,images/beat_091.png,You're small. You're pale. You've never been without a book in your life.
+92,00:10:27.921,00:10:32.504,4.583,pan,school,images/beat_092.png,You sit the exam at the best school in the city.
+93,00:10:32.504,00:10:37.504,5.0,push,school,images/beat_093.png,You fail. You're not stupid. Everyone who's ever met you knows that.
+94,00:10:37.504,00:10:45.837,8.333,pull,school,images/beat_094.png,"But you've spent two years reading about dead heroes instead of mathematics, and the exam doesn't ask about dead heroes."
+95,00:10:45.837,00:10:55.004,9.167,push,belgrade,images/beat_095.png,"Fine, then. You'll be a soldier. That autumn, war is about to break out against the Ottoman Empire, and Serbia needs volunteers."
+96,00:10:55.004,00:11:02.921,7.917,push,recruit,images/beat_096.png,"Every boy you know is signing up. You find the man in charge, Major Tankosić, a famous guerrilla fighter."
+97,00:11:02.921,00:11:08.338,5.417,pan,recruit,images/beat_097.png,He looks you up and down like something that a customer has returned.
+98,00:11:08.338,00:11:15.005,6.667,push,recruit,images/beat_098.png,"You are too small, he says. And too weak. He waves you away with his hand."
+99,00:11:15.005,00:11:24.588,9.583,pull,attic,images/beat_099.png,"You're 18. You've been told that you're no good for school, and no good for war. You go back to a freezing room."
+100,00:11:24.588,00:11:33.755,9.167,push,cafe,images/beat_100.png,"And your friends come home from the front with medals and stories, and you have to sit there and listen to them."
+101,00:11:33.755,00:11:41.672,7.917,push,cafe,images/beat_101.png,"Years later, a man who knew you well will say that it was that moment, more than any other,"
+102,00:11:41.672,00:11:48.755,7.083,pan,cafe,images/beat_102.png,that made you want to do something so enormous that nobody could ever wave you away again.
+103,00:11:48.755,00:11:53.755,5.0,push,cafe,images/beat_103.png,"And in the spring of 1914, you find it. In a newspaper."
+104,00:11:53.755,00:12:02.505,8.75,pull,cafe,images/beat_104.png,"A friend shows you a cutting. The Archduke Franz Ferdinand, heir to the whole empire, will be visiting Sarajevo in June."
+105,00:12:02.505,00:12:09.588,7.083,push,park,images/beat_105.png,You and two friends sit in the park and talk it over. All of you are 19.
+106,00:12:09.588,00:12:15.421,5.833,push,park,images/beat_106.png,"All of you are poor. All three of you have tuberculosis, or soon will."
+107,00:12:15.421,00:12:20.421,5.0,pan,park,images/beat_107.png,"You've got no money, no weapons, and no idea what you're doing."
+108,00:12:20.421,00:12:29.588,9.167,push,cellar,images/beat_108.png,"But in Belgrade, there are people who can help with that. A secret society of army officers, known as the Black Hand."
+109,00:12:29.588,00:12:37.921,8.333,pull,cellar,images/beat_109.png,And one of the men who arranges your guns is a certain Major Tankosić. You're not too small this time.
+110,00:12:37.921,00:12:47.088,9.167,push,cellar,images/beat_110.png,"They give you four pistols, six bombs, and a little paper packet of cyanide each, so that nobody will be caught alive."
+111,00:12:47.088,00:12:52.921,5.833,push,park,images/beat_111.png,They take you to a park and teach you to shoot at a tree.
+112,00:12:52.921,00:12:59.588,6.667,pan,border,images/beat_112.png,"Then they smuggle you over the border, through swamps, and rivers, and farmhouses, back into Bosnia."
+113,00:12:59.588,00:13:05.005,5.417,push,sarajevo,images/beat_113.png,"June 28th, 1914. A beautiful, sunny Sunday. There are seven of you now."
+114,00:13:05.005,00:13:13.338,8.333,pull,sarajevo,images/beat_114.png,"You hand out the weapons in a cake shop, and you spread out along the river road, among the crowd."
+115,00:13:13.338,00:13:19.171,5.833,push,sarajevo,images/beat_115.png,"The newspapers have kindly printed the route. At about ten o'clock, the cars come."
+116,00:13:19.171,00:13:27.088,7.917,push,sarajevo,images/beat_116.png,The first boy sees the Archduke roll right past him. He has a bomb in his pocket. He freezes.
+117,00:13:27.088,00:13:33.755,6.667,pan,sarajevo,images/beat_117.png,"The second one doesn't. His name is Nedeljko Čabrinović, and he's one of your best friends."
+118,00:13:33.755,00:13:42.922,9.167,push,sarajevo,images/beat_118.png,He cracks his bomb against a lamp post and throws it. But the driver sees it coming and puts his foot down.
+119,00:13:42.922,00:13:49.589,6.667,shake,sarajevo,images/beat_119.png,"The bomb bounces off the back of the car, rolls under the next one, and explodes."
+120,00:13:49.589,00:13:56.672,7.083,push,sarajevo,images/beat_120.png,"Around twenty people are hurt. Čabrinović swallows his cyanide and jumps into the river, to be sure."
+121,00:13:56.672,00:14:02.922,6.25,push,sarajevo,images/beat_121.png,"The cyanide is old. It only makes him sick. And it's a hot, dry summer."
+122,00:14:02.922,00:14:10.005,7.083,pan,sarajevo,images/beat_122.png,"The river is a few inches deep. They drag him out, vomiting and soaked to the ankles,"
+123,00:14:10.005,00:14:19.172,9.167,push,sarajevo,images/beat_123.png,while the Archduke's car races past the rest of you so quickly that nobody can do a thing. It races past you.
+124,00:14:19.172,00:14:27.505,8.333,pull,sarajevo,images/beat_124.png,"And that's that. It's over. You've failed again. Of course you have. At the town hall, the Archduke is furious."
+125,00:14:27.505,00:14:34.588,7.083,push,townhall,images/beat_125.png,"The mayor, who's too frightened to change his speech, welcomes him to the city with open arms."
+126,00:14:34.588,00:14:41.255,6.667,push,townhall,images/beat_126.png,"Mr Mayor, he snaps, I come here on a visit, and I am greeted with bombs."
+127,00:14:41.255,00:14:50.422,9.167,pan,townhall,images/beat_127.png,"Then he does something decent. He says that he wants to go to the hospital, to visit the men who were hurt."
+128,00:14:50.422,00:14:58.339,7.917,push,townhall,images/beat_128.png,"They agree on a new, safer route. Straight along the river, very fast. Everybody thinks it's a splendid idea."
+129,00:14:58.339,00:15:04.589,6.25,pull,sarajevo,images/beat_129.png,"Nobody tells the driver. You've wandered across the road, to a corner outside a delicatessen."
+130,00:15:04.589,00:15:12.506,7.917,push,sarajevo,images/beat_130.png,People will tell you that you went in for a sandwich. You didn't. There's no evidence of any sandwich.
+131,00:15:12.506,00:15:20.006,7.5,push,sarajevo,images/beat_131.png,"You're just a boy standing in the street, wondering what to do with the rest of his life."
+132,00:15:20.006,00:15:27.506,7.5,pan,sarajevo,images/beat_132.png,"The Archduke's car comes along the river. And following the old route, it turns right. Into your street."
+133,00:15:27.506,00:15:35.423,7.917,shake,sarajevo,images/beat_133.png,"The governor leans forward and shouts, what is this? This is the wrong way! The driver hits the brakes."
+134,00:15:35.423,00:15:42.090,6.667,pull,sarajevo,images/beat_134.png,And the car stops. Right in front of you. So close that you could touch it.
+135,00:15:42.090,00:15:50.007,7.917,push,sarajevo,images/beat_135.png,"It's an open car. There he is, in a pale blue uniform and a hat full of green feathers."
+136,00:15:50.007,00:15:56.674,6.667,push,sarajevo,images/beat_136.png,"And beside him, in a white dress, is his wife, Sophie. It's nearly their wedding anniversary."
+137,00:15:56.674,00:16:03.757,7.083,shake,sarajevo,images/beat_137.png,You don't have room to throw a bomb. So you take out the pistol. You fire twice.
+138,00:16:03.757,00:16:10.007,6.25,push,sarajevo,images/beat_138.png,"For a few seconds, everyone thinks that you've missed. They both sit there, perfectly upright."
+139,00:16:10.007,00:16:16.674,6.667,pull,sarajevo,images/beat_139.png,The car starts to reverse. Then a thin line of blood runs from the Archduke's mouth.
+140,00:16:16.674,00:16:23.757,7.083,push,sarajevo,images/beat_140.png,"Sophie cries out, for heaven's sake, what's happened to you? And she slides down onto his knees."
+141,00:16:23.757,00:16:31.674,7.917,push,sarajevo,images/beat_141.png,She's been hit as well. You'll say later that you're sorry about her. You'll never say it about him.
+142,00:16:31.674,00:16:38.341,6.667,pan,sarajevo,images/beat_142.png,"The Archduke holds her. And he says, Sophie, Sophie, don't die. Stay alive for our children."
+143,00:16:38.341,00:16:46.674,8.333,push,sarajevo,images/beat_143.png,"There are three of them. The youngest is ten. Somebody asks him if he's in pain. It's nothing, he says."
+144,00:16:46.674,00:16:55.007,8.333,pull,sarajevo,images/beat_144.png,"He says it again and again, quieter each time. It's nothing. It's nothing. By half past eleven, they're both dead."
+145,00:16:55.007,00:17:02.090,7.083,push,sarajevo,images/beat_145.png,"You put the gun to your own head, but somebody grabs your arm. You swallow the cyanide."
+146,00:17:02.090,00:17:09.590,7.5,push,sarajevo,images/beat_146.png,"You bring it straight back up. And the crowd falls on you with fists, and sticks, and swords."
+147,00:17:09.590,00:17:16.673,7.083,pan,beach,images/beat_147.png,"And for a few weeks, it's just a murder. The newspapers move on. People go on holiday."
+148,00:17:16.673,00:17:23.340,6.667,push,cabinet,images/beat_148.png,"But in Vienna, there are men who've been waiting years for an excuse to crush Serbia."
+149,00:17:23.340,00:17:28.340,5.0,pull,cabinet,images/beat_149.png,"And in Berlin, there are men who tell them to go ahead."
+150,00:17:28.340,00:17:35.840,7.5,push,cabinet,images/beat_150.png,"On July 28th, exactly one month after your two shots, Austria declares war. Russia moves to help Serbia."
+151,00:17:35.840,00:17:42.923,7.083,shake,cabinet,images/beat_151.png,Germany declares war on Russia. Then on France. Then Britain comes in. It takes about a week.
+152,00:17:42.923,00:17:50.006,7.083,pan,cabinet,images/beat_152.png,"All those treaties, all those railway timetables, all those generals with their plans in their desk drawers."
+153,00:17:50.006,00:17:55.839,5.833,push,void,images/beat_153.png,You didn't build any of it. You just happened to be holding the match.
+154,00:17:55.839,00:18:05.006,9.167,pull,court_bih,images/beat_154.png,"In October, they put you on trial. You're so small that you can barely see over the men in front of you."
+155,00:18:05.006,00:18:12.506,7.5,push,court_bih,images/beat_155.png,"You say that you're not a criminal, because you got rid of a man who was doing evil."
+156,00:18:12.506,00:18:20.839,8.333,push,court_bih,images/beat_156.png,"But when someone tells the court about the Archduke's last words to his wife, you sit with your eyes closed."
+157,00:18:20.839,00:18:25.839,5.0,pan,court_bih,images/beat_157.png,One of the other boys stands up and apologises to the children.
+158,00:18:25.839,00:18:32.922,7.083,push,corridor,images/beat_158.png,"And afterwards, when a lawyer pushes you about it, you say, do you think I'm an animal?"
+159,00:18:32.922,00:18:37.505,4.583,pull,corridor,images/beat_159.png,Do you think I have no feelings? You ought to hang.
+160,00:18:37.505,00:18:45.422,7.917,push,court_bih,images/beat_160.png,"But the law says that nobody under twenty can be executed, and you're nineteen years and eleven months old."
+161,00:18:45.422,00:18:50.005,4.583,push,court_bih,images/beat_161.png,They actually check your birth certificate. It's a matter of weeks.
+162,00:18:50.005,00:18:54.588,4.583,pan,fortress,images/beat_162.png,"They give you twenty years instead, in a fortress called Theresienstadt."
+163,00:18:54.588,00:19:03.755,9.167,push,fortress,images/beat_163.png,"They lock you in a stone cell, alone, in chains. In winter, the water freezes in the jug. There are no visitors."
+164,00:19:03.755,00:19:12.922,9.167,pull,fortress,images/beat_164.png,"A psychiatrist comes to see you. He tells you what's going on outside. The trenches. The gas. Whole towns, whole countries, gone."
+165,00:19:12.922,00:19:20.839,7.917,push,fortress,images/beat_165.png,You tell him that you can't believe a war like that could have started because of what you did.
+166,00:19:20.839,00:19:27.922,7.083,push,fortress,images/beat_166.png,He writes down that you're very calm. And that you seem to have no hope at all.
+167,00:19:27.922,00:19:34.589,6.667,pan,fortress,images/beat_167.png,The tuberculosis gets into your bones. Your arm rots until they have to take it off.
+168,00:19:34.589,00:19:41.672,7.083,push,fortress,images/beat_168.png,"By the end, you weigh about as much as a child. On April 28th, 1918, you die."
+169,00:19:41.672,00:19:47.922,6.25,pull,graveyard,images/beat_169.png,"You're 23. They bury you at night, in secret, in a grave with no name."
+170,00:19:47.922,00:19:54.589,6.667,push,graveyard,images/beat_170.png,A soldier who's there draws himself a little map so he won't forget where it is.
+171,00:19:54.589,00:20:01.672,7.083,push,graveyard,images/beat_171.png,"The guns stop less than seven months later. By then, more than fifteen million people are dead."
+172,00:20:01.672,00:20:05.422,3.75,pan,void,images/beat_172.png,You wanted to be a poet. Turn the page.
+173,00:20:05.422,00:20:13.339,7.917,fade,paris,images/beat_173.png,"Life number three. The year is 1952 and you are in Paris, and you've just failed your exams. Again."
+174,00:20:13.339,00:20:21.672,8.333,pull,paris,images/beat_174.png,"You're 27, or thereabouts. You came here from Cambodia three years ago, on a government scholarship, to study radio electronics."
+175,00:20:21.672,00:20:27.922,6.25,push,cambodia,images/beat_175.png,Only about a hundred young people were chosen. Your family told everyone they'd ever met.
+176,00:20:27.922,00:20:33.339,5.417,push,paris,images/beat_176.png,Your name is Saloth Sâr. Most people watching this have never heard it.
+177,00:20:33.339,00:20:40.422,7.083,pan,paris,images/beat_177.png,They'll know the other one. And everybody likes you. I want you to remember that. You're polite.
+178,00:20:40.422,00:20:47.089,6.667,push,paris,images/beat_178.png,You're gentle. You have a smile that people will still be talking about fifty years later.
+179,00:20:47.089,00:20:52.506,5.417,pull,cambodia,images/beat_179.png,"Your younger brother says that you're so gentle, you wouldn't harm a fly."
+180,00:20:52.506,00:20:57.089,4.583,push,paris,images/beat_180.png,But you've stopped going to lectures. You go to meetings instead.
+181,00:20:57.089,00:21:05.006,7.917,push,flat,images/beat_181.png,"In the evenings, in a friend's flat, a group of Cambodian students shut the windows, and light their cigarettes,"
+182,00:21:05.006,00:21:13.339,8.333,pan,flat,images/beat_182.png,"and talk about how to free their country from the French, and the King, and the whole rotten old world."
+183,00:21:13.339,00:21:19.172,5.833,push,flat,images/beat_183.png,"They read Marx, and they read Stalin. You sit at the back and smile."
+184,00:21:19.172,00:21:25.839,6.667,pull,flat,images/beat_184.png,"Decades later, when the others learn who you've become, they'll be astonished. Him? The quiet one?"
+185,00:21:25.839,00:21:33.339,7.5,push,paris,images/beat_185.png,You haven't failed because you're stupid. You've failed because you've found something that you like better than radios.
+186,00:21:33.339,00:21:40.839,7.5,push,ship,images/beat_186.png,"So they take away your scholarship. And in the last days of 1952, you get on a boat."
+187,00:21:40.839,00:21:48.339,7.5,pan,cambodia,images/beat_187.png,"You left as the pride of your family. You come home with no degree, no diploma, no certificate."
+188,00:21:48.339,00:21:53.756,5.417,push,cambodia,images/beat_188.png,Nothing to show for more than three years. Nothing that anyone can see.
+189,00:21:53.756,00:22:00.423,6.667,pull,classroom,images/beat_189.png,So what does a man do when he can't pass an exam? He becomes a teacher.
+190,00:22:00.423,00:22:08.340,7.917,push,classroom,images/beat_190.png,"You teach history, geography, and French literature at a private school in Phnom Penh. And you're good at it."
+191,00:22:08.340,00:22:15.423,7.083,push,classroom,images/beat_191.png,"You wear a white shirt and dark trousers. You speak softly, without any notes. You never shout."
+192,00:22:15.423,00:22:22.090,6.667,pan,classroom,images/beat_192.png,"You recite French poetry by heart, and your students write down every word. They adore you."
+193,00:22:22.090,00:22:29.590,7.5,push,classroom,images/beat_193.png,One of them will become a famous writer. He'll remember your voice for the rest of his life.
+194,00:22:29.590,00:22:33.757,4.167,pull,classroom,images/beat_194.png,He'll say that it was impossible not to like you.
+195,00:22:33.757,00:22:41.674,7.917,push,classroom,images/beat_195.png,"And every day, when the bell goes, you pack up your books, and you walk out of the gate,"
+196,00:22:41.674,00:22:50.007,8.333,push,alley_kh,images/beat_196.png,and you go to work on the secret communist party that you're building in the back streets of the city.
+197,00:22:50.007,00:22:59.590,9.583,pan,classroom,images/beat_197.png,"In 1963, the police get too close. You vanish. One day you're there, and the next day there's another teacher in your classroom."
+198,00:22:59.590,00:23:05.840,6.25,push,jungle,images/beat_198.png,You live in the jungle for years. You get malaria. You eat what there is.
+199,00:23:05.840,00:23:12.923,7.083,pull,border_kh,images/beat_199.png,And the world outside does your work for you. The war in Vietnam spills over the border.
+200,00:23:12.923,00:23:21.256,8.333,push,border_kh,images/beat_200.png,"American planes drop bombs on the countryside, hundreds of thousands of tons of them. The army throws out the King."
+201,00:23:21.256,00:23:27.089,5.833,push,jungle,images/beat_201.png,"And from the burned villages, thousands of furious, frightened teenagers walk into the forest,"
+202,00:23:27.089,00:23:33.756,6.667,pan,jungle,images/beat_202.png,looking for somebody to tell them what to do. You've always been good with the young.
+203,00:23:33.756,00:23:40.006,6.25,push,phnompenh,images/beat_203.png,"By 1975, your army is at the edge of the capital. People know its name."
+204,00:23:40.006,00:23:46.673,6.667,pull,jungle,images/beat_204.png,"The Khmer Rouge. But if you ask them who its leader is, nobody can tell you."
+205,00:23:46.673,00:23:52.923,6.25,push,phnompenh,images/beat_205.png,"April 17th, 1975. Your soldiers march into Phnom Penh. They're children, a lot of them."
+206,00:23:52.923,00:24:00.423,7.5,push,phnompenh,images/beat_206.png,"They wear black, and sandals cut from old tyres. And people run out into the streets to cheer,"
+207,00:24:00.423,00:24:06.673,6.25,pan,phnompenh,images/beat_207.png,"and wave white shirts from the windows, because after five years, the war is over."
+208,00:24:06.673,00:24:13.340,6.667,push,phnompenh,images/beat_208.png,"The soldiers don't smile back. By the afternoon, they're going from door to door with loudspeakers."
+209,00:24:13.340,00:24:21.257,7.917,pull,phnompenh,images/beat_209.png,Everybody has to leave. The Americans are going to bomb the city. It's only for two or three days.
+210,00:24:21.257,00:24:27.507,6.25,push,phnompenh,images/beat_210.png,Don't lock your house. Don't bring much. There are two million people in Phnom Penh.
+211,00:24:27.507,00:24:35.007,7.5,push,exodus,images/beat_211.png,"And all of them walk out, on a few roads, in the hottest month of the year. Shopkeepers."
+212,00:24:35.007,00:24:42.090,7.083,pan,exodus,images/beat_212.png,"Grandmothers. Women in labour. They empty the hospitals, and families push the patients along in their beds,"
+213,00:24:42.090,00:24:48.340,6.25,push,exodus,images/beat_213.png,with the drip still hanging from the pole. Thousands of people die on those roads.
+214,00:24:48.340,00:24:54.173,5.833,pull,empty_pp,images/beat_214.png,Nobody goes home in three days. The city stays empty for nearly four years.
+215,00:24:54.173,00:25:00.423,6.25,push,empty_pp,images/beat_215.png,You walk through it a few days later. Imagine that. Grass between the paving stones.
+216,00:25:00.423,00:25:04.590,4.167,push,empty_pp,images/beat_216.png,Shoes in the road. Silence. You used to teach here.
+217,00:25:04.590,00:25:10.840,6.25,pan,empty_pp,images/beat_217.png,Because you've had an idea. The country's going to start again from nothing. No money.
+218,00:25:10.840,00:25:17.923,7.083,push,empty_pp,images/beat_218.png,You blow up the national bank. No markets. No temples. No post. No private property. No schools.
+219,00:25:17.923,00:25:26.256,8.333,pull,fields,images/beat_219.png,"Everyone will dress in black, and work in the fields, and grow rice, more rice than anyone has ever grown."
+220,00:25:26.256,00:25:36.256,10.0,push,fields,images/beat_220.png,"And nobody asks whether it's possible. Because the people who know how rice grows are frightened, and the people who can count are dead."
+221,00:25:36.256,00:25:42.506,6.25,push,fields,images/beat_221.png,An education is now the most dangerous thing you can have. Teachers. Doctors. Lawyers. Students.
+222,00:25:42.506,00:25:50.423,7.917,pan,fields,images/beat_222.png,"Anyone who speaks French, like you. Survivors remember throwing their glasses away, because glasses meant that you could read."
+223,00:25:50.423,00:25:56.673,6.25,push,hut,images/beat_223.png,There's a doctor named Haing Ngor. He tells your soldiers that he drives a taxi.
+224,00:25:56.673,00:26:03.340,6.667,pull,hut,images/beat_224.png,"They don't believe him. They torture him, and he keeps saying it. I drive a taxi."
+225,00:26:03.340,00:26:08.757,5.417,push,hut,images/beat_225.png,"And then his wife goes into labour, too early, and it goes wrong."
+226,00:26:08.757,00:26:14.174,5.417,push,hut,images/beat_226.png,He knows exactly what to do. He's delivered babies all his working life.
+227,00:26:14.174,00:26:20.424,6.25,pan,hut,images/beat_227.png,"But he has no instruments, and if anyone sees him work, they'll all be killed."
+228,00:26:20.424,00:26:25.841,5.417,push,hut,images/beat_228.png,"So he holds her. And she dies, and the baby dies with her."
+229,00:26:25.841,00:26:34.174,8.333,pull,oscars,images/beat_229.png,"He survives. Years later, in America, he plays another survivor in a film about it, and he wins an Oscar."
+230,00:26:34.174,00:26:40.424,6.25,push,oscars,images/beat_230.png,"He wears her picture round his neck, in a locket, until the day he dies."
+231,00:26:40.424,00:26:46.674,6.25,push,fields,images/beat_231.png,That's one family. You could stop at every house in the country and hear another.
+232,00:26:46.674,00:26:54.591,7.917,pan,s21,images/beat_232.png,"In the capital, you take over a high school. Three floors of classrooms around a courtyard, with palm trees."
+233,00:26:54.591,00:26:59.591,5.0,push,s21,images/beat_233.png,"You put barbed wire along the balconies, so that nobody can jump."
+234,00:26:59.591,00:27:07.091,7.5,pull,s21,images/beat_234.png,"You put iron beds in the classrooms, and shackles on the beds. It has a code name. S-21."
+235,00:27:07.091,00:27:12.924,5.833,push,s21,images/beat_235.png,The man you put in charge is called Duch. He used to teach mathematics.
+236,00:27:12.924,00:27:17.924,5.0,push,s21,images/beat_236.png,"He's extremely organised. Everybody who arrives is measured, and numbered, and photographed."
+237,00:27:17.924,00:27:25.007,7.083,pan,s21,images/beat_237.png,Then they're tortured until they confess. To working for the CIA. To working for Vietnam. To anything.
+238,00:27:25.007,00:27:33.757,8.75,push,s21,images/beat_238.png,"The confessions are written out, corrected in the margins, like homework, and filed. There's a list of rules on a board."
+239,00:27:33.757,00:27:40.007,6.25,pull,s21,images/beat_239.png,"One of them says that while you're being whipped, you must not cry at all."
+240,00:27:40.007,00:27:47.924,7.917,push,s21,images/beat_240.png,"Somewhere around fifteen thousand people or more go in through the gate. Teachers, and farmers, and mothers with babies."
+241,00:27:47.924,00:27:55.007,7.083,push,s21,images/beat_241.png,"In the end, most of them are your own soldiers, because you've begun to see traitors everywhere."
+242,00:27:55.007,00:28:00.840,5.833,pan,s21,images/beat_242.png,Around a dozen are known to have survived. One of them was a painter.
+243,00:28:00.840,00:28:05.007,4.167,push,s21,images/beat_243.png,They kept him alive because he could paint your portrait.
+244,00:28:05.007,00:28:11.257,6.25,pull,museum,images/beat_244.png,You can still see the photographs today. They're on the walls of the same classrooms.
+245,00:28:11.257,00:28:19.174,7.917,push,museum,images/beat_245.png,"Rows and rows of faces, looking straight into the lens. Some of them are children. There's no joke here."
+246,00:28:19.174,00:28:26.674,7.5,push,canteen,images/beat_246.png,"And all this time, nobody knows it's you. There's a government called the Organisation. But who is it?"
+247,00:28:26.674,00:28:32.924,6.25,pan,canteen,images/beat_247.png,"Then, one day, they put up a portrait of the leader in a village canteen."
+248,00:28:32.924,00:28:39.591,6.667,push,canteen,images/beat_248.png,"And a thin old farmer, who's been working in the fields until he can hardly stand,"
+249,00:28:39.591,00:28:45.841,6.25,pull,canteen,images/beat_249.png,looks up from his bowl of watery rice. It's his little brother. The gentle one.
+250,00:28:45.841,00:28:54.174,8.333,push,canteen,images/beat_250.png,He doesn't say anything. He's much too frightened to say anything. You have a new name now. You're Pol Pot.
+251,00:28:54.174,00:29:00.424,6.25,push,fields,images/beat_251.png,"In less than four years, around one in five people in your country is dead."
+252,00:29:00.424,00:29:09.174,8.75,pan,fields,images/beat_252.png,"Starved, or worked to death, or left to die of a fever that any one of those doctors could have treated,"
+253,00:29:09.174,00:29:14.591,5.417,push,fields,images/beat_253.png,or murdered in a field at night. Nearly two million people. Perhaps more.
+254,00:29:14.591,00:29:22.091,7.5,pull,phnompenh,images/beat_254.png,"At the end of 1978, Vietnam invades. In two weeks, it's finished. You leave the city by helicopter."
+255,00:29:22.091,00:29:29.174,7.083,push,s21,images/beat_255.png,And the first people who come back into Phnom Penh follow the smell to a high school.
+256,00:29:29.174,00:29:34.174,5.0,push,jungle,images/beat_256.png,You go back into the jungle. And here's what's hard to believe.
+257,00:29:34.174,00:29:40.007,5.833,pan,jungle,images/beat_257.png,You live for almost twenty more years. You marry again. You have a daughter.
+258,00:29:40.007,00:29:46.257,6.25,push,un,images/beat_258.png,"For more than ten years, your side even keeps Cambodia's seat at the United Nations."
+259,00:29:46.257,00:29:54.590,8.333,pull,jungle,images/beat_259.png,"In 1997, a reporter finds you. You're an old man with white hair and a fan, and you're very polite."
+260,00:29:54.590,00:30:02.923,8.333,push,jungle,images/beat_260.png,"He asks about the dead. You tell him that you came to carry out a struggle, not to kill people."
+261,00:30:02.923,00:30:10.423,7.5,push,jungle,images/beat_261.png,"You ask him to look at you. Am I a savage person? My conscience, you say, is clear."
+262,00:30:10.423,00:30:17.506,7.083,pan,jungle,images/beat_262.png,"A few months later, in April 1998, you die in bed. You never face an international court."
+263,00:30:17.506,00:30:25.423,7.917,push,jungle,images/beat_263.png,They burn your body on a heap of old tyres and rubbish. And the high school is still there.
+264,00:30:25.423,00:30:32.923,7.5,pull,museum,images/beat_264.png,It never went back to being a school. The faces are still on the walls. Turn the page.
+265,00:30:32.923,00:30:38.756,5.833,fade,void,images/beat_265.png,Life number four. And now we have to go back. A long way back.
+266,00:30:38.756,00:30:45.006,6.25,push,changan_night,images/beat_266.png,"It's the middle of the 800s, and you are standing in the dark in Chang'an,"
+267,00:30:45.006,00:30:50.839,5.833,pan,changan_night,images/beat_267.png,"the capital of China, waiting for a list to go up on a wall."
+268,00:30:50.839,00:30:57.506,6.667,push,changan,images/beat_268.png,This is perhaps the greatest city on earth. A million people. Streets as wide as rivers.
+269,00:30:57.506,00:31:05.006,7.5,pull,examcorridor,images/beat_269.png,"And this is the hardest test in the world, the imperial examination. If you pass, you get everything."
+270,00:31:05.006,00:31:12.089,7.083,push,examcorridor,images/beat_270.png,"A robe, a title, a job for life. In theory, any man in China can sit it."
+271,00:31:12.089,00:31:18.339,6.25,push,examcorridor,images/beat_271.png,In theory. Around a thousand men have sat it with you. About thirty will pass.
+272,00:31:18.339,00:31:25.006,6.667,pan,changan_night,images/beat_272.png,"And you don't look like the rest of them. You smell of horses, leather, and salt."
+273,00:31:25.006,00:31:32.923,7.917,push,saltroad,images/beat_273.png,"Your family trades in it, and some of that's even legal. The government controls all the salt in China,"
+274,00:31:32.923,00:31:42.090,9.167,pull,saltroad,images/beat_274.png,"and charges a brutal price, so men like you carry it along back roads at night, with a sword on your hip."
+275,00:31:42.090,00:31:49.590,7.5,push,saltroad,images/beat_275.png,"When men are on the run from the law, they hide at your house. You're rich. You're feared."
+276,00:31:49.590,00:31:57.923,8.333,push,wall_tang,images/beat_276.png,But you love poetry. And you want to be a gentleman. The sun comes up. They paste up the list.
+277,00:31:57.923,00:32:04.590,6.667,pan,wall_tang,images/beat_277.png,"You push through the crowd, and you run your finger down the names. Yours isn't there."
+278,00:32:04.590,00:32:12.090,7.5,push,wall_tang,images/beat_278.png,You come back and try again. You push through the crowd. You run your finger down the names.
+279,00:32:12.090,00:32:19.173,7.083,pull,wall_tang,images/beat_279.png,"Yours isn't there. And while you're standing at that wall for the second time, or the third,"
+280,00:32:19.173,00:32:27.506,8.333,push,wall_tang,images/beat_280.png,"you start to notice whose names are. In this exam, they don't always cover up the names on the papers."
+281,00:32:27.506,00:32:32.923,5.417,push,court_tang,images/beat_281.png,The examiners know exactly who you are. They know whose son you are.
+282,00:32:32.923,00:32:39.173,6.25,pan,court_tang,images/beat_282.png,"The poor scholars bring poems to the houses of great men, begging to be noticed."
+283,00:32:39.173,00:32:45.840,6.667,push,changan,images/beat_283.png,"The rich ones don't have to bring anything. The winners ride through the city on horseback,"
+284,00:32:45.840,00:32:52.923,7.083,pull,lake,images/beat_284.png,"and there's a banquet by the lake, and the whole town comes out to see the flowers."
+285,00:32:52.923,00:32:57.923,5.0,push,saltroad,images/beat_285.png,"And you walk home, two weeks on the road, smelling of salt."
+286,00:32:57.923,00:33:05.840,7.917,push,gate_tang,images/beat_286.png,"The story goes that on your way out of the gate, you write a poem. It's about a flower."
+287,00:33:05.840,00:33:12.507,6.667,pan,lake,images/beat_287.png,"Not the peony, which rich people love, and which blooms in the spring for the winners."
+288,00:33:12.507,00:33:18.340,5.833,push,gate_tang,images/beat_288.png,"The chrysanthemum. The one that opens in the autumn, when everything else is dying."
+289,00:33:18.340,00:33:26.673,8.333,pull,gate_tang,images/beat_289.png,"When autumn comes, you write, I'll wait for the day. When my flower opens, every other flower will be dead."
+290,00:33:26.673,00:33:35.423,8.75,push,changan,images/beat_290.png,Its scent will rise to the sky and soak through Chang'an. And the whole city will be dressed in golden armour.
+291,00:33:35.423,00:33:42.090,6.667,push,gate_tang,images/beat_291.png,"It's a beautiful poem. It's also a threat. Meanwhile, on the throne, there's a new emperor."
+292,00:33:42.090,00:33:49.173,7.083,pan,polo,images/beat_292.png,"He's a boy of eleven, and he grows into a teenager who's interested in only one thing."
+293,00:33:49.173,00:33:55.006,5.833,push,polo,images/beat_293.png,"Sport. He loves cockfighting, and gambling on geese, and above all, he loves polo."
+294,00:33:55.006,00:34:03.756,8.75,pull,polo,images/beat_294.png,"One day, he says to his court jester, you know, if there were an imperial exam in polo, I'd come first."
+295,00:34:03.756,00:34:11.673,7.917,push,polo,images/beat_295.png,"And the jester says, yes, Your Majesty. But if a wise king were marking it, I'm afraid you'd fail."
+296,00:34:11.673,00:34:18.756,7.083,push,famine,images/beat_296.png,"The Emperor laughs. He's got no idea. Because out in the east, the sky has gone dry."
+297,00:34:18.756,00:34:26.256,7.5,pan,famine,images/beat_297.png,"The harvests fail, and then the locusts come. People grind up grass seeds for flour. They eat bark."
+298,00:34:26.256,00:34:35.006,8.75,push,famine,images/beat_298.png,"And the officials write to the capital to say that everything's fine, and the tax collectors come and collect the tax."
+299,00:34:35.006,00:34:43.756,8.75,pull,famine,images/beat_299.png,Families pull down their own houses to sell the wood. They sell their children. And then there's nothing left to sell.
+300,00:34:43.756,00:34:51.256,7.5,push,rebels,images/beat_300.png,"In the mid 870s, another salt smuggler raises an army. And you gather your brothers, and your cousins,"
+301,00:34:51.256,00:34:58.756,7.5,push,rebels,images/beat_301.png,"and all of those men that you hid in your house, and you ride out to join him."
+302,00:34:58.756,00:35:03.756,5.0,pan,rebels,images/beat_302.png,"At first, he's in charge. Then the government offers him a deal."
+303,00:35:03.756,00:35:09.589,5.833,push,rebels,images/beat_303.png,"A nice little job, if he'll stop. He's delighted. He's going to take it."
+304,00:35:09.589,00:35:16.672,7.083,pull,rebels,images/beat_304.png,They haven't offered you anything. Nobody's even mentioned you. One more list. And your name isn't there.
+305,00:35:16.672,00:35:24.172,7.5,shake,rebels,images/beat_305.png,"You're so angry that you hit him over the head, hard enough to wound him. The deal's off."
+306,00:35:24.172,00:35:32.089,7.917,push,rebels,images/beat_306.png,"The two of you split the army. Not long afterwards, he's killed, and his men come over to you."
+307,00:35:32.089,00:35:37.089,5.0,pan,march,images/beat_307.png,And now you do something that nobody expects. You walk across China.
+308,00:35:37.089,00:35:44.172,7.083,push,march,images/beat_308.png,"You've got no real base, no supply line, and hundreds of thousands of hungry people behind you."
+309,00:35:44.172,00:35:51.255,7.083,pull,march,images/beat_309.png,So you keep on moving. You cross the Yangtze. Your men cut a road through the mountains.
+310,00:35:51.255,00:35:58.755,7.5,push,march,images/beat_310.png,"You go through one province after another, and the government's generals are always about a week behind you."
+311,00:35:58.755,00:36:06.255,7.5,push,march,images/beat_311.png,"Some of them prefer it that way. If they ever caught you, they'd be out of a job."
+312,00:36:06.255,00:36:15.422,9.167,pan,town,images/beat_312.png,"In one town, they say, your soldiers are burning a street at night, when you hear that a famous scholar lives there."
+313,00:36:15.422,00:36:23.755,8.333,push,town,images/beat_313.png,You make them put out the torches and walk past his house in the dark. You still can't help it.
+314,00:36:23.755,00:36:31.672,7.917,pull,guangzhou,images/beat_314.png,"In 879, you reach the far south, and the great port of Guangzhou. It's the richest harbour in Asia."
+315,00:36:31.672,00:36:37.922,6.25,push,guangzhou,images/beat_315.png,"Ships come here from Baghdad, and Persia, and India, for silk, and tea, and porcelain."
+316,00:36:37.922,00:36:43.755,5.833,push,guangzhou,images/beat_316.png,There are mosques. There are streets where you wouldn't hear a word of Chinese.
+317,00:36:43.755,00:36:52.505,8.75,pan,siege,images/beat_317.png,"You camp outside the walls. And you write to the government. Make me the governor of this city, and I'll stop."
+318,00:36:52.505,00:36:58.338,5.833,push,siege,images/beat_318.png,"You mean it, I think. A robe. A title. It's all you ever wanted."
+319,00:36:58.338,00:37:05.005,6.667,pull,court_tang,images/beat_319.png,"At court, they argue about it. Give a port full of treasure to a salt smuggler?"
+320,00:37:05.005,00:37:13.755,8.75,push,court_tang,images/beat_320.png,"And in the end, they send you an offer. It's a job as a sort of officer in a palace guard."
+321,00:37:13.755,00:37:20.838,7.083,push,siege,images/beat_321.png,You read the letter. Then you read it again. And you take the city in a day.
+322,00:37:20.838,00:37:30.838,10.0,pan,baghdad,images/beat_322.png,"What happens next is one of the worst things in this video, and we only really know about it because of an Arab writer,"
+323,00:37:30.838,00:37:36.255,5.417,push,baghdad,images/beat_323.png,"on the other side of the world, who heard it from the sailors."
+324,00:37:36.255,00:37:42.922,6.667,pull,guangzhou_after,images/beat_324.png,"Your army goes from street to street. They kill the Chinese, and they kill the foreigners."
+325,00:37:42.922,00:37:48.339,5.417,push,guangzhou_after,images/beat_325.png,"Muslims, Christians, Jews, Persians. People who'd come across an ocean to sell spices."
+326,00:37:48.339,00:37:53.339,5.0,push,baghdad,images/beat_326.png,He says that a hundred and twenty thousand of them were killed.
+327,00:37:53.339,00:37:58.339,5.0,pan,guangzhou_after,images/beat_327.png,Historians think that number's far too high. Nobody thinks it was small.
+328,00:37:58.339,00:38:06.672,8.333,push,mulberry,images/beat_328.png,"He says that you even cut down the mulberry trees, so that there were no more leaves for the silkworms."
+329,00:38:06.672,00:38:14.589,7.917,pull,baghdad,images/beat_329.png,"And in the ports of Arabia, merchants who'd never heard your name wondered why there was no more silk."
+330,00:38:14.589,00:38:22.922,8.333,push,fever,images/beat_330.png,"But the south has its revenge. Your men are northerners. They start to shake, and burn, and die of fever."
+331,00:38:22.922,00:38:29.172,6.25,push,fever,images/beat_331.png,"Three or four in every ten, people say. Your officers beg you to go home."
+332,00:38:29.172,00:38:34.172,5.0,pan,march,images/beat_332.png,"So you turn round. And this time, you know where you're going."
+333,00:38:34.172,00:38:43.339,9.167,push,pass,images/beat_333.png,"In the first days of 881, you break through the last mountain pass. The government's sent its best soldiers to stop you."
+334,00:38:43.339,00:38:50.839,7.5,pull,changan,images/beat_334.png,"Except that the rich families of the capital have paid poor men to go in their sons' place,"
+335,00:38:50.839,00:38:54.589,3.75,push,pass,images/beat_335.png,"sick men and beggars, who've never held a spear."
+336,00:38:54.589,00:39:03.756,9.167,push,palace_tang,images/beat_336.png,"The Emperor hears the news and runs away in the night, with a few princes and a few of his favourite women."
+337,00:39:03.756,00:39:11.256,7.5,pan,palace_tang,images/beat_337.png,"He doesn't tell anybody. His ministers turn up to work in the morning, and there's no one there."
+338,00:39:11.256,00:39:17.923,6.667,push,entry,images/beat_338.png,"And that afternoon, the gates of Chang'an open. And you ride in, in a golden carriage."
+339,00:39:17.923,00:39:25.840,7.917,pull,entry,images/beat_339.png,"Your soldiers come behind you, with red silk in their hair and their armour shining in the winter sun."
+340,00:39:25.840,00:39:33.340,7.5,push,entry,images/beat_340.png,"The line's so long that nobody can see the end of it. The whole city, dressed in gold."
+341,00:39:33.340,00:39:40.423,7.083,push,entry,images/beat_341.png,"People come out to stare. One of your generals rides up and down, calling out to them."
+342,00:39:40.423,00:39:45.006,4.583,pan,entry,images/beat_342.png,He says that you've come for the sake of the people.
+343,00:39:45.006,00:39:52.089,7.083,push,entry,images/beat_343.png,"You're not like the last family, who never cared if you lived or died. Don't be afraid."
+344,00:39:52.089,00:39:59.172,7.083,pull,entry,images/beat_344.png,"And your soldiers, who remember being hungry, push silver and silk into the hands of the poor."
+345,00:39:59.172,00:40:05.005,5.833,push,entry,images/beat_345.png,"For a few days, it might almost be true. Your name is Huang Chao."
+346,00:40:05.005,00:40:10.838,5.833,push,palace_tang,images/beat_346.png,You couldn't get a job in this city. So you make yourself its emperor.
+347,00:40:10.838,00:40:17.921,7.083,pan,sack,images/beat_347.png,"And then the looting starts. They can't stop it, or they don't try. They burn the markets."
+348,00:40:17.921,00:40:24.171,6.25,push,sack,images/beat_348.png,"They hunt down anyone with imperial blood, even the babies. They go after the officials,"
+349,00:40:24.171,00:40:32.921,8.75,pull,sack,images/beat_349.png,"the men with the robes and the titles, and they pull them out from behind the walls of their own houses."
+350,00:40:32.921,00:40:37.504,4.583,push,sack,images/beat_350.png,You know those names. You read them on a list once.
+351,00:40:37.504,00:40:47.504,10.0,push,gate_tang,images/beat_351.png,"And one morning, someone writes a poem on the gate of a government office, making fun of you. Your general goes mad with rage."
+352,00:40:47.504,00:40:57.504,10.0,pan,sack,images/beat_352.png,"And the old histories say that he has the whole city searched for anyone who's able to write a poem, and has them killed."
+353,00:40:57.504,00:41:05.004,7.5,push,sack,images/beat_353.png,"Anyone else who can read is put to hard labour. In all, more than three thousand people die."
+354,00:41:05.004,00:41:10.421,5.417,pull,sack,images/beat_354.png,Over a poem. All you ever wanted was to be one of them.
+355,00:41:10.421,00:41:15.421,5.0,push,hideout,images/beat_355.png,"There's a young man in the city that winter, called Wei Zhuang."
+356,00:41:15.421,00:41:20.421,5.0,push,hideout,images/beat_356.png,He's come to Chang'an for the most ordinary reason in the world.
+357,00:41:20.421,00:41:27.504,7.083,pan,hideout,images/beat_357.png,"He's come to sit the exam. Now he's trapped. He hides, and he starves, and he watches."
+358,00:41:27.504,00:41:35.837,8.333,push,hideout,images/beat_358.png,"And when he finally gets out, he writes it all down, in one of the longest poems of the age."
+359,00:41:35.837,00:41:40.837,5.0,pull,poem,images/beat_359.png,He tells it in the voice of a woman who was there.
+360,00:41:40.837,00:41:45.837,5.0,push,poem,images/beat_360.png,She says that the treasure houses burned until the silk was ash.
+361,00:41:45.837,00:41:52.504,6.667,push,poem,images/beat_361.png,"She says that on the Street of Heaven, you walked on the bones of the great."
+362,00:41:52.504,00:41:59.171,6.667,pan,study_wei,images/beat_362.png,"It makes him famous. And then it makes him nervous, because the great have got relatives."
+363,00:41:59.171,00:42:05.004,5.833,push,study_wei,images/beat_363.png,He spends the rest of his life trying to get rid of every copy.
+364,00:42:05.004,00:42:12.921,7.917,pull,study_wei,images/beat_364.png,"He tells his family never even to mention it. And it works. For a thousand years, the poem's lost."
+365,00:42:12.921,00:42:22.088,9.167,push,cave,images/beat_365.png,"And then, in 1900, somebody opens up a sealed cave in the desert, packed with thousands of scrolls. And there it is."
+366,00:42:22.088,00:42:27.921,5.833,push,study_wei,images/beat_366.png,"He passed the exam, by the way. In the end. He was nearly sixty."
+367,00:42:27.921,00:42:34.171,6.25,pan,palace_tang,images/beat_367.png,You hold the city for a little over two years. But you can't run it.
+368,00:42:34.171,00:42:39.588,5.417,push,siege_ca,images/beat_368.png,"You never learned how. Nobody plants anything. Armies close in from every side,"
+369,00:42:39.588,00:42:46.671,7.083,pull,siege_ca,images/beat_369.png,"and the price of rice goes up and up, until there are stories of people eating people."
+370,00:42:46.671,00:42:56.671,10.0,push,valley,images/beat_370.png,"In 883, you run. In the summer of 884, you're in a valley in the east, not very far from where you were born."
+371,00:42:56.671,00:43:02.921,6.25,push,valley,images/beat_371.png,You've got a handful of men left. One account says that you do it yourself.
+372,00:43:02.921,00:43:08.754,5.833,pan,valley,images/beat_372.png,"Another says that it's your nephew who takes your head, hoping for a reward,"
+373,00:43:08.754,00:43:16.254,7.5,push,valley,images/beat_373.png,"and that he meets some soldiers on the way, who take his as well, and hand in both."
+374,00:43:16.254,00:43:23.337,7.083,pull,chengdu,images/beat_374.png,"They bring the women of your household to the Emperor, all of them daughters of good families."
+375,00:43:23.337,00:43:31.254,7.917,push,chengdu,images/beat_375.png,"And he asks them, how could you follow a bandit? And the one in front looks up at him,"
+376,00:43:31.254,00:43:39.587,8.333,push,chengdu,images/beat_376.png,"and says, you had an army of a million men, and you couldn't keep him out. And you're asking us?"
+377,00:43:39.587,00:43:45.420,5.833,pan,chengdu,images/beat_377.png,"He has them executed. The dynasty lasts another twenty-three years, but it's a ghost."
+378,00:43:45.420,00:43:55.003,9.583,push,collapse,images/beat_378.png,"In 907, one of your own old generals pushes the last emperor off the throne and finishes the job. China breaks into pieces."
+379,00:43:55.003,00:44:03.336,8.333,pull,river_ca,images/beat_379.png,"And Chang'an, the greatest city in the world, is pulled down for its timber and floated away down the river."
+380,00:44:03.336,00:44:07.919,4.583,push,river_ca,images/beat_380.png,It never was the capital again. Nobody ever counted the dead.
+381,00:44:07.919,00:44:16.669,8.75,push,wall_tang,images/beat_381.png,"You do wonder what would've happened, if somebody had just put your name on that wall. Turn the page. Last one."
+382,00:44:16.669,00:44:26.252,9.583,fade,wall_qing,images/beat_382.png,"Life number five. The year is 1837 and you are in Guangzhou, in the south of China, standing in front of a wall."
+383,00:44:26.252,00:44:32.919,6.667,push,harbour_qing,images/beat_383.png,"Yes, that Guangzhou. It's nearly a thousand years later. There's a different dynasty on the throne."
+384,00:44:32.919,00:44:39.169,6.25,pull,harbour_qing,images/beat_384.png,There are British ships in the harbour. And China still runs on the same exam.
+385,00:44:39.169,00:44:45.002,5.833,push,village,images/beat_385.png,"You're 23. You teach children in a farming village, a day's walk from here."
+386,00:44:45.002,00:44:51.252,6.25,push,village,images/beat_386.png,"You're the clever one. Your brothers bend their backs in the mud, all day long,"
+387,00:44:51.252,00:44:58.335,7.083,pan,village,images/beat_387.png,so that you can sit in the shade with a book. The neighbours chip in with rice.
+388,00:44:58.335,00:45:05.418,7.083,push,village,images/beat_388.png,"Your father sits outside in the evening and talks about you. When you're an official, he says."
+389,00:45:05.418,00:45:11.251,5.833,pull,village,images/beat_389.png,Not if. And everybody's perfectly nice about it. No pressure. You've already failed twice.
+390,00:45:11.251,00:45:20.001,8.75,push,examgate,images/beat_390.png,"And you need to picture what it takes, just to fail. Thousands of men wait outside a gate in the dark."
+391,00:45:20.001,00:45:27.084,7.083,push,examgate,images/beat_391.png,The guards search you for cheat notes. They look in your shoes. They break open your bread.
+392,00:45:27.084,00:45:34.584,7.5,pan,cell,images/beat_392.png,"Then they lock you in, and you write until your hand cramps. If your ink drips, you fail."
+393,00:45:34.584,00:45:40.417,5.833,push,cell,images/beat_393.png,"If you use a forbidden word, you fail. If your handwriting's ugly, you fail."
+394,00:45:40.417,00:45:45.834,5.417,pull,street_gz,images/beat_394.png,"Last year, when you came, there was a foreigner in the street outside,"
+395,00:45:45.834,00:45:51.667,5.833,push,street_gz,images/beat_395.png,"in a strange robe, with a Chinese man next to him who was translating."
+396,00:45:51.667,00:45:59.167,7.5,push,street_gz,images/beat_396.png,"They were handing out books, and they pushed some into your hands. Good Words to Admonish the Age."
+397,00:45:59.167,00:46:05.417,6.25,pan,street_gz,images/beat_397.png,"You flicked through it. It was about a flood, and a god, and his son."
+398,00:46:05.417,00:46:11.250,5.833,push,village,images/beat_398.png,"You took it home, and you put it on a shelf. Remember that book."
+399,00:46:11.250,00:46:17.083,5.833,pull,wall_qing,images/beat_399.png,"But now it's 1837, and the list is up. You look for your name."
+400,00:46:17.083,00:46:26.250,9.167,push,wall_qing,images/beat_400.png,"You run your eyes down it, slowly, and then you do it again, from the bottom up, as though that might help."
+401,00:46:26.250,00:46:32.083,5.833,push,wall_qing,images/beat_401.png,"You know how this goes by now. And this time, something inside you breaks."
+402,00:46:32.083,00:46:37.083,5.0,pan,road_qing,images/beat_402.png,You can't stand. They have to hire men to carry you home.
+403,00:46:37.083,00:46:43.750,6.667,push,bedroom,images/beat_403.png,"They put you to bed, and your parents come in, and you say that you're sorry."
+404,00:46:43.750,00:46:51.250,7.5,pull,bedroom,images/beat_404.png,"You tell them that you've been a bad son, and you'll never be able to pay them back."
+405,00:46:51.250,00:46:59.167,7.917,push,bedroom,images/beat_405.png,"Then you close your eyes, and your family starts to talk quietly in the next room about the funeral."
+406,00:46:59.167,00:47:02.500,3.333,push,heaven,images/beat_406.png,You don't die. You go somewhere. There's music.
+407,00:47:02.500,00:47:10.000,7.5,pan,heaven,images/beat_407.png,"There's a bright light, and a carriage, and men in robes who carry you up through the sky."
+408,00:47:10.000,00:47:17.917,7.917,push,heaven,images/beat_408.png,"And they bring you into a great hall. On a throne sits an old man in a black robe,"
+409,00:47:17.917,00:47:22.917,5.0,pull,heaven,images/beat_409.png,with a golden beard that comes down to his waist. He's crying.
+410,00:47:22.917,00:47:28.750,5.833,push,heaven,images/beat_410.png,"He says that he made everyone in the world, and that they've forgotten him,"
+411,00:47:28.750,00:47:35.000,6.25,push,heaven,images/beat_411.png,and they take his gifts and give them to demons. He gives you a sword.
+412,00:47:35.000,00:47:41.250,6.25,pan,heaven,images/beat_412.png,He tells you to go and kill the demons. But spare your brothers and sisters.
+413,00:47:41.250,00:47:49.583,8.333,push,heaven,images/beat_413.png,"And there's somebody else. A middle-aged man, who teaches you how to use the sword. You call him Elder Brother."
+414,00:47:49.583,00:47:57.916,8.333,pull,heaven,images/beat_414.png,"And then, in the middle of heaven, they bring in Confucius. Yes. That Confucius. The man who wrote the exam."
+415,00:47:57.916,00:48:02.916,5.0,push,heaven,images/beat_415.png,"The old man shouts at him, for teaching everyone the wrong things."
+416,00:48:02.916,00:48:07.916,5.0,push,heaven,images/beat_416.png,Confucius argues. Then he goes quiet. Then he tries to run away.
+417,00:48:07.916,00:48:16.249,8.333,pan,heaven,images/beat_417.png,"And they catch him, and tie him up, and they whip him, while he begs on his knees for mercy."
+418,00:48:16.249,00:48:22.082,5.833,push,village,images/beat_418.png,"At least, that's how you tell it later. The story gets better every time."
+419,00:48:22.082,00:48:27.499,5.417,pull,void,images/beat_419.png,I'm not a doctor. But I think I know what that dream's about.
+420,00:48:27.499,00:48:35.832,8.333,push,bedroom,images/beat_420.png,"In your bedroom, you're delirious. It goes on for days. Your family are sure that they're going to lose you."
+421,00:48:35.832,00:48:42.915,7.083,push,bedroom,images/beat_421.png,And then you wake up. And you're fine. You're better than fine. You're calm. You walk differently.
+422,00:48:42.915,00:48:52.082,9.167,pan,village,images/beat_422.png,"People say that you even look taller. Nobody understands any of it, you least of all. So you go back to teaching."
+423,00:48:52.082,00:48:57.915,5.833,push,harbour_qing,images/beat_423.png,"Six years go by. China fights a war with Britain about opium, and loses."
+424,00:48:57.915,00:49:06.248,8.333,pull,wall_qing,images/beat_424.png,"And in 1843, when you're 29 years old, you walk to Guangzhou one last time. You look for your name."
+425,00:49:06.248,00:49:13.748,7.5,push,wall_qing,images/beat_425.png,"It isn't there. It's the fourth time, and it's the last. That summer, a cousin comes to visit."
+426,00:49:13.748,00:49:21.248,7.5,push,village,images/beat_426.png,"He's looking at your shelf, and he finds a little book that you haven't opened for seven years."
+427,00:49:21.248,00:49:29.165,7.917,pan,village,images/beat_427.png,"He borrows it. He brings it back, and he says, this is very odd. You ought to read this."
+428,00:49:29.165,00:49:38.748,9.583,push,village,images/beat_428.png,"So you do. You sit down, and you read it, properly, from the beginning. And all the hair on your arms stands up."
+429,00:49:38.748,00:49:44.998,6.25,pull,village,images/beat_429.png,"There's an old man in heaven, who made everyone, and who's been forgotten. That's God."
+430,00:49:44.998,00:49:48.748,3.75,push,village,images/beat_430.png,"There's a son, who fights the demons. That's Jesus."
+431,00:49:48.748,00:49:54.581,5.833,push,village,images/beat_431.png,And if Jesus is the Elder Brother. Then you must be the younger one.
+432,00:49:54.581,00:50:00.831,6.25,pan,village,images/beat_432.png,You've failed the exam four times. You're not even qualified to be a junior clerk.
+433,00:50:00.831,00:50:07.081,6.25,push,village,images/beat_433.png,And it turns out that the reason is that you're the second son of God.
+434,00:50:07.081,00:50:15.414,8.333,pull,village,images/beat_434.png,It might be the best excuse in history. You and your cousin baptise each other with a bowl of water.
+435,00:50:15.414,00:50:23.747,8.333,shake,village,images/beat_435.png,"You go to your schoolroom, and you take down the tablet of Confucius from the wall, and you smash it."
+436,00:50:23.747,00:50:30.830,7.083,push,village,images/beat_436.png,"And you lose your job. And in almost any other time, that's the end of the story."
+437,00:50:30.830,00:50:37.080,6.25,pan,village,images/beat_437.png,"A strange man in a small village, with a sword that he's had made specially."
+438,00:50:37.080,00:50:44.163,7.083,push,mission,images/beat_438.png,"In 1847, you even go to Guangzhou to study with a real missionary, an American from Tennessee."
+439,00:50:44.163,00:50:52.080,7.917,pull,mission,images/beat_439.png,You ask him to baptise you properly. He listens to your story about heaven. And he turns you down.
+440,00:50:52.080,00:50:56.663,4.583,push,mission,images/beat_440.png,You must be the only man alive who can fail Christianity.
+441,00:50:56.663,00:51:03.330,6.667,push,mountain,images/beat_441.png,"But you have a friend, a cousin called Feng Yunshan, another teacher who's failed his exams."
+442,00:51:03.330,00:51:10.830,7.5,pan,mountain,images/beat_442.png,"And while you're writing hymns, he's gone up into the mountains, to the poorest place he can find."
+443,00:51:10.830,00:51:20.830,10.0,push,mountain,images/beat_443.png,"And he's been talking to people about you. To the charcoal burners, and the miners, and the farmers who've been driven off their land."
+444,00:51:20.830,00:51:29.163,8.333,pull,mountain,images/beat_444.png,"Many of them are Hakka, like you, a people whose neighbours still treat them as outsiders after hundreds of years."
+445,00:51:29.163,00:51:35.830,6.667,push,mountain,images/beat_445.png,"When you go up there to find him, there are thousands of people waiting for you."
+446,00:51:35.830,00:51:43.747,7.917,push,mountain,images/beat_446.png,"They've got nothing. There's been famine, and bandits, and plague. The officials only turn up when they want money."
+447,00:51:43.747,00:51:51.664,7.917,pan,mountain,images/beat_447.png,And here's a man who tells them that they're all brothers and sisters. That the land belongs to everybody.
+448,00:51:51.664,00:52:00.414,8.75,push,mountain,images/beat_448.png,"That the demons are real, and you can point to them on a map. They're sitting on the throne in Beijing."
+449,00:52:00.414,00:52:05.414,5.0,pull,kingdom,images/beat_449.png,"In January 1851, on your birthday, you put on a yellow robe."
+450,00:52:05.414,00:52:13.331,7.917,push,kingdom,images/beat_450.png,"You declare that there's a new kingdom, and it's called the Heavenly Kingdom of Great Peace. Taiping, in Chinese."
+451,00:52:13.331,00:52:17.914,4.583,push,kingdom,images/beat_451.png,"Remember that name. Great Peace. Your soldiers cut off their pigtails,"
+452,00:52:17.914,00:52:25.831,7.917,pan,kingdom,images/beat_452.png,"the ones that the Emperor makes every man wear, on pain of death, and they let their hair grow."
+453,00:52:25.831,00:52:32.914,7.083,push,kingdom,images/beat_453.png,"They sing hymns before they fight. They're not allowed to steal, or smoke, or drink, or gamble."
+454,00:52:32.914,00:52:39.997,7.083,pull,kingdom,images/beat_454.png,"And they're not afraid of dying at all, because you've told them exactly where they'll be going."
+455,00:52:39.997,00:52:47.080,7.083,push,battle_qing,images/beat_455.png,The Emperor's army has never seen anything like it. They call them the long hairs. They run.
+456,00:52:47.080,00:52:53.330,6.25,push,yangtze,images/beat_456.png,"You come down from the mountains and onto the Yangtze River, with thousands of boats."
+457,00:52:53.330,00:52:57.080,3.75,pan,yangtze,images/beat_457.png,"By now, there are hundreds of thousands of you."
+458,00:52:57.080,00:53:04.163,7.083,push,yangtze,images/beat_458.png,"Feng, the friend who started it all, is killed on the way. You go on without him."
+459,00:53:04.163,00:53:12.913,8.75,pull,nanjing,images/beat_459.png,"And in March 1853, you take Nanjing. One of the greatest cities in China, with walls that go on for miles."
+460,00:53:12.913,00:53:20.413,7.5,push,nanjing,images/beat_460.png,"In a corner of that city, there's another city, where the Manchus live. The Emperor's people. The demons."
+461,00:53:20.413,00:53:27.496,7.083,shake,nanjing,images/beat_461.png,Your soldiers break in. They kill the men. And then they kill the women. And the children.
+462,00:53:27.496,00:53:34.163,6.667,pan,nanjing,images/beat_462.png,"Tens of thousands of people, in a few days, and they throw them in the river."
+463,00:53:34.163,00:53:42.080,7.917,push,nanjing,images/beat_463.png,"And then they carry you in through the gate, in a golden chair, on the shoulders of sixteen men."
+464,00:53:42.080,00:53:47.080,5.0,pull,nanjing,images/beat_464.png,"The schoolteacher. In your yellow robe, with a crown on your head."
+465,00:53:47.080,00:53:52.913,5.833,push,heavenrules,images/beat_465.png,Welcome to heaven. There are a few rules. No opium. No tobacco. No wine.
+466,00:53:52.913,00:53:59.580,6.667,push,heavenrules,images/beat_466.png,"No foot-binding, which is a kindness to half the people in the city. Women can work."
+467,00:53:59.580,00:54:06.247,6.667,pan,heavenrules,images/beat_467.png,"Women can fight. All the money goes into one big treasury, and everybody gets a share."
+468,00:54:06.247,00:54:13.747,7.5,push,heavenrules,images/beat_468.png,"It sounds rather wonderful, for about a page. But men and women have to live in separate camps."
+469,00:54:13.747,00:54:18.747,5.0,pull,heavenrules,images/beat_469.png,Even if they're married. Even if they've been married for forty years.
+470,00:54:18.747,00:54:27.080,8.333,push,heavenrules,images/beat_470.png,"For nearly two years, if a husband's caught in bed with his own wife, they can both lose their heads."
+471,00:54:27.080,00:54:35.830,8.75,push,palace_tp,images/beat_471.png,"You're the exception. You've got a palace with a wall ten metres high, and eighty-eight wives, according to your own son."
+472,00:54:35.830,00:54:41.247,5.417,pan,palace_tp,images/beat_472.png,You write them poems. Hundreds of poems. They're not love poems. They're instructions.
+473,00:54:41.247,00:54:48.330,7.083,push,examhall_tp,images/beat_473.png,And then you do something that you must have dreamed about for years. You hold an exam.
+474,00:54:48.330,00:54:55.413,7.083,pull,examhall_tp,images/beat_474.png,"There's a hall. There's a list. There are thousands of candidates, with their brushes and their ink."
+475,00:54:55.413,00:55:01.246,5.833,push,examhall_tp,images/beat_475.png,"But it's not about Confucius any more. It's about God, and Jesus, and you."
+476,00:55:01.246,00:55:06.663,5.417,push,examhall_tp,images/beat_476.png,They write their essays about how you're the true lord of the world.
+477,00:55:06.663,00:55:15.413,8.75,pan,examhall_tp,images/beat_477.png,"There's even one for women, they say, possibly for the first time in Chinese history. And you're a very generous examiner."
+478,00:55:15.413,00:55:22.080,6.667,push,examhall_tp,images/beat_478.png,"In some years, practically everybody passes. It's the only exam in China that you can't fail."
+479,00:55:22.080,00:55:29.580,7.5,pull,court_tp,images/beat_479.png,But there's a problem with telling people that God speaks to them. God may not stop at you.
+480,00:55:29.580,00:55:35.830,6.25,push,court_tp,images/beat_480.png,One of your generals is a man called Yang Xiuqing. He used to burn charcoal.
+481,00:55:35.830,00:55:41.663,5.833,push,court_tp,images/beat_481.png,"He can hardly read. And every so often, he falls down on the ground,"
+482,00:55:41.663,00:55:48.746,7.083,pan,court_tp,images/beat_482.png,"and his eyes roll back, and the voice of God the Father comes out of his mouth."
+483,00:55:48.746,00:55:54.579,5.833,push,court_tp,images/beat_483.png,Everyone accepts it. You accept it. It was very useful in the early days.
+484,00:55:54.579,00:56:03.329,8.75,pull,court_tp,images/beat_484.png,"Then, one night, not long after you take the city, God comes to see you, inside Yang. And he's not pleased."
+485,00:56:03.329,00:56:11.246,7.917,push,court_tp,images/beat_485.png,He says that you've been unkind to your women. And he orders that you're to be beaten. Forty strokes.
+486,00:56:11.246,00:56:17.079,5.833,push,court_tp,images/beat_486.png,"You're the king of heaven. And you've got to lie down on the floor,"
+487,00:56:17.079,00:56:23.746,6.667,pan,court_tp,images/beat_487.png,"in front of your own court, while a charcoal burner decides whether to have you whipped."
+488,00:56:23.746,00:56:29.163,5.417,push,court_tp,images/beat_488.png,"He lets you off, at the last moment. God's in a forgiving mood."
+489,00:56:29.163,00:56:36.663,7.5,pull,court_tp,images/beat_489.png,You lie there with your face on the floor. And I wonder if you thought about that wall.
+490,00:56:36.663,00:56:45.413,8.75,push,palace_tp,images/beat_490.png,"You wait for three years. In 1856, Yang decides that God would like him to have the same title as you."
+491,00:56:45.413,00:56:50.413,5.0,push,palace_tp,images/beat_491.png,"And you write some letters. Early one September morning, before it's light,"
+492,00:56:50.413,00:56:58.746,8.333,pan,purge,images/beat_492.png,another one of your kings comes in through the gate with three thousand men. They kill Yang in his palace.
+493,00:56:58.746,00:57:06.663,7.917,push,purge,images/beat_493.png,"They kill his family. Then they announce that the killers have gone too far, and they'll be publicly punished,"
+494,00:57:06.663,00:57:15.413,8.75,pull,purge,images/beat_494.png,and all of Yang's loyal soldiers are invited to come and watch. They have to leave their weapons at the door.
+495,00:57:15.413,00:57:24.580,9.167,push,purge,images/beat_495.png,"It's a trap. They lock them in, and they kill them all. It goes on for weeks. Thousands and thousands of people."
+496,00:57:24.580,00:57:31.663,7.083,push,purge,images/beat_496.png,Your own people. The ones who sang the hymns. Then you have the killer killed as well.
+497,00:57:31.663,00:57:39.996,8.333,pan,purge,images/beat_497.png,"And your best general, the only one that everybody trusts, takes his army, and walks away, and never comes back."
+498,00:57:39.996,00:57:46.663,6.667,push,palace_tp,images/beat_498.png,"And after that, you hardly ever come out of your palace. Outside, there's no Great Peace."
+499,00:57:46.663,00:57:52.080,5.417,pull,ruin,images/beat_499.png,It's hard to describe what fourteen years of this does to a country.
+500,00:57:52.080,00:57:58.330,6.25,push,ruin,images/beat_500.png,"The best farmland in China is fought over, and lost, and won, and lost again."
+501,00:57:58.330,00:58:07.080,8.75,push,ruin,images/beat_501.png,"When your army comes, people with shaved heads are killed. When the Emperor's army comes, people with long hair are killed."
+502,00:58:07.080,00:58:14.997,7.917,pan,ruin,images/beat_502.png,"So whatever you look like, sooner or later, you'll look wrong. Rice boats stop. Then the fields go wild."
+503,00:58:14.997,00:58:22.497,7.5,push,ruin,images/beat_503.png,"Then the plague comes. There are valleys where you can walk all day, through one village after another,"
+504,00:58:22.497,00:58:29.164,6.667,pull,ruin,images/beat_504.png,and never see smoke from a single chimney. Most of them don't die by the sword.
+505,00:58:29.164,00:58:36.247,7.083,push,ruin,images/beat_505.png,"They die of hunger, and fever, on the side of a road, holding on to somebody's hand."
+506,00:58:36.247,00:58:42.914,6.667,push,ruin,images/beat_506.png,"In a war between an emperor they'll never meet, and a god they'd never heard of."
+507,00:58:42.914,00:58:50.414,7.5,pan,siege_nj,images/beat_507.png,"By 1864, the Emperor's army has wrapped itself around Nanjing. They've dug a trench right the way round."
+508,00:58:50.414,00:58:58.747,8.333,push,siege_nj,images/beat_508.png,Nothing goes in. Your generals beg you to break out. You tell them that you've got no need of soldiers.
+509,00:58:58.747,00:59:03.330,4.583,pull,siege_nj,images/beat_509.png,You've got more angels than there is water in the sea.
+510,00:59:03.330,00:59:10.413,7.083,push,siege_nj,images/beat_510.png,"They tell you that the people are starving. And you say, let them eat manna. Sweet dew."
+511,00:59:10.413,00:59:18.746,8.333,push,siege_nj,images/beat_511.png,"The bread that God sent down from heaven, for the Israelites, in the desert. They don't know what you mean."
+512,00:59:18.746,00:59:27.079,8.333,pan,garden,images/beat_512.png,"So you go out into the palace garden, and you kneel down, and you pull up a handful of weeds."
+513,00:59:27.079,00:59:33.746,6.667,push,garden,images/beat_513.png,"You roll them into a ball. And you eat it. On June 1st, 1864, you're dead."
+514,00:59:33.746,00:59:39.996,6.25,pull,garden,images/beat_514.png,You've been ill for weeks. Perhaps it was the weeds. Perhaps it was the fever.
+515,00:59:39.996,00:59:47.079,7.083,push,garden,images/beat_515.png,"Some people say that it was poison. You're 50 years old. They wrap you in yellow silk,"
+516,00:59:47.079,00:59:54.162,7.083,push,garden,images/beat_516.png,"with no coffin, because in heaven, nobody needs a coffin, and they bury you in the garden."
+517,00:59:54.162,01:00:02.912,8.75,shake,siege_nj,images/beat_517.png,"Seven weeks later, there's a tunnel under the city wall, packed with gunpowder. And the wall goes up into the sky."
+518,01:00:02.912,01:00:08.329,5.417,push,hills,images/beat_518.png,Your son is fourteen. He's the king of heaven for about seven weeks.
+519,01:00:08.329,01:00:14.996,6.667,pull,hills,images/beat_519.png,They catch him in the hills. He tells them that he never wanted any of this.
+520,01:00:14.996,01:00:21.663,6.667,push,hills,images/beat_520.png,He says that all he wants to do is study. He'd like to take the exam.
+521,01:00:21.663,01:00:28.330,6.667,push,garden,images/beat_521.png,"They execute him. They dig you up out of the garden, still in your yellow silk."
+522,01:00:28.330,01:00:34.580,6.25,pan,cannonhill,images/beat_522.png,"They burn you. And the story goes that they load your ashes into a cannon,"
+523,01:00:34.580,01:00:40.413,5.833,push,cannonhill,images/beat_523.png,"and fire them at the sky, so you'll never have a place to rest."
+524,01:00:40.413,01:00:45.413,5.0,pull,ruin,images/beat_524.png,Your name is Hong Xiuquan. At least twenty million people are dead.
+525,01:00:45.413,01:00:53.330,7.917,push,void,images/beat_525.png,There are historians who think it's far more than that. And that's five. But I promised you one more.
+526,01:00:53.330,01:01:02.913,9.583,fade,wall_hn,images/beat_526.png,"Life number six. The year is 1832 and you are standing in front of a wall in Hunan, in the middle of China."
+527,01:01:02.913,01:01:08.330,5.417,pan,wall_hn,images/beat_527.png,You're about 21. Your family are farmers. And you haven't come here alone.
+528,01:01:08.330,01:01:14.580,6.25,push,wall_hn,images/beat_528.png,"Your father's sat the same exam. He's 43, and he's already failed it sixteen times."
+529,01:01:14.580,01:01:19.163,4.583,pull,study_hn,images/beat_529.png,And here's the thing. You're not the clever one. You're slow.
+530,01:01:19.163,01:01:25.413,6.25,push,study_hn,images/beat_530.png,You have to read a page over and over before it stays in your head.
+531,01:01:25.413,01:01:31.663,6.25,push,wall_hn,images/beat_531.png,"The first time you sat it, you looked for your name, and it wasn't there."
+532,01:01:31.663,01:01:37.080,5.417,pan,wall_hn,images/beat_532.png,"The second time, it wasn't there. This is the sixth time, they say."
+533,01:01:37.080,01:01:44.997,7.917,push,wall_hn,images/beat_533.png,"And it's the worst, because the examiner has picked out your essay, and put it up on the wall,"
+534,01:01:44.997,01:01:50.414,5.417,pull,wall_hn,images/beat_534.png,for everyone to see. As an example of how not to write one.
+535,01:01:50.414,01:01:55.414,5.0,push,wall_hn,images/beat_535.png,And your father's name is on the list. He's finally done it.
+536,01:01:55.414,01:02:02.497,7.083,push,wall_hn,images/beat_536.png,"So he's standing next to you, on the best day of his life, trying not to smile."
+537,01:02:02.497,01:02:10.414,7.917,pan,void,images/beat_537.png,So this is it. This is the moment. You know this moment by now. You've lived it five times.
+538,01:02:10.414,01:02:16.664,6.25,push,wall_hn,images/beat_538.png,You're standing in front of a wall. Everybody's looking at you. Your face is burning.
+539,01:02:16.664,01:02:24.164,7.5,pull,fork,images/beat_539.png,"And there's a road that leads off to the left, where it's their fault, and they'll be sorry."
+540,01:02:24.164,01:02:30.414,6.25,push,fork,images/beat_540.png,You've been down that road. You know exactly where it goes. And you go home.
+541,01:02:30.414,01:02:37.081,6.667,push,study_hn,images/beat_541.png,"You go home, and you put the essay down on the table. And you read it."
+542,01:02:37.081,01:02:43.748,6.667,pan,study_hn,images/beat_542.png,"And you think, well. They've got a point. And you work out what's wrong with it."
+543,01:02:43.748,01:02:49.998,6.25,push,beijing,images/beat_543.png,"Next year, you pass. You go to Beijing for the big one, and you fail."
+544,01:02:49.998,01:02:59.581,9.583,pull,beijing,images/beat_544.png,"You try again the year after, and you fail. You're so poor by then that you have to borrow money to get home."
+545,01:02:59.581,01:03:06.248,6.667,push,bookshop,images/beat_545.png,"And on the way, in Nanjing, you see a set of history books in a shop,"
+546,01:03:06.248,01:03:13.748,7.5,push,bookshop,images/beat_546.png,"and you want them so much that you spend all the money, and you pawn your winter clothes."
+547,01:03:13.748,01:03:21.248,7.5,pan,study_hn,images/beat_547.png,"Your father looks at the books. He looks at you, shivering. And he says, I'll pay it back."
+548,01:03:21.248,01:03:26.665,5.417,push,study_hn,images/beat_548.png,But you'd better read them. You read them every day for a year.
+549,01:03:26.665,01:03:34.165,7.5,pull,void,images/beat_549.png,"And in 1838, one year after Hong Xiuquan goes home in a chair and wakes up in heaven,"
+550,01:03:34.165,01:03:39.165,5.0,push,beijing,images/beat_550.png,you look for your name on the wall in Beijing. Zeng Guofan.
+551,01:03:39.165,01:03:43.332,4.167,push,beijing,images/beat_551.png,It's there. And I'd love to stop at this point.
+552,01:03:43.332,01:03:49.999,6.667,pan,void,images/beat_552.png,"It would be such a nice ending. But this is history, and it doesn't do those."
+553,01:03:49.999,01:03:56.666,6.667,push,battle_qing,images/beat_553.png,"Because when the long hairs come down out of the mountains, the Emperor's army runs away."
+554,01:03:56.666,01:04:01.249,4.583,pull,camp,images/beat_554.png,And somebody has to raise a new one. And it's you.
+555,01:04:01.249,01:04:07.082,5.833,push,camp,images/beat_555.png,The slow boy from Hunan. You've never been in a battle in your life.
+556,01:04:07.082,01:04:14.999,7.917,push,river_hn,images/beat_556.png,"You lose the first one that you command, so badly that you jump into the river to drown yourself,"
+557,01:04:14.999,01:04:23.749,8.75,pan,river_hn,images/beat_557.png,"and your secretary has to jump in after you and pull you out. You lose another, and you do it again."
+558,01:04:23.749,01:04:29.999,6.25,push,camp,images/beat_558.png,And then you do what you always do. You work out what's wrong with it.
+559,01:04:29.999,01:04:36.666,6.667,pull,siege_nj,images/beat_559.png,It takes you more than ten years. It's your army that digs the trench round Nanjing.
+560,01:04:36.666,01:04:40.416,3.75,push,siege_nj,images/beat_560.png,It's your little brother who blows up the wall.
+561,01:04:40.416,01:04:48.749,8.333,push,garden,images/beat_561.png,"It's you who has Hong Xiuquan dug up out of the garden, and you stand there and look at him."
+562,01:04:48.749,01:04:58.332,9.583,pan,garden,images/beat_562.png,"A dead man in yellow silk. A few years younger than you. Another farmer's boy, who knew all the same books by heart,"
+563,01:04:58.332,01:05:05.832,7.5,push,void,images/beat_563.png,"and sat the same sort of exam, and looked for his name on the same sort of wall."
+564,01:05:05.832,01:05:11.665,5.833,pull,garden,images/beat_564.png,And I wish that I could tell you that you were the good one.
+565,01:05:11.665,01:05:20.832,9.167,push,nanjing_fire,images/beat_565.png,"But when your soldiers went into that city, they did what soldiers did. They robbed it, and they burned it for days."
+566,01:05:20.832,01:05:26.249,5.417,push,nanjing_fire,images/beat_566.png,"You reported a hundred thousand dead yourself, as though it were good news."
+567,01:05:26.249,01:05:32.499,6.25,pan,nanjing_fire,images/beat_567.png,"Soldiers, and people who'd never held a spear. They called your brother Zeng the Butcher."
+568,01:05:32.499,01:05:39.582,7.083,push,void,images/beat_568.png,"So, no. Passing an exam doesn't make you good. And failing one doesn't make you a monster."
+569,01:05:39.582,01:05:45.832,6.25,pull,void,images/beat_569.png,It was never really the exam that killed all those people. Famine did. Hatred did.
+570,01:05:45.832,01:05:51.249,5.417,push,void,images/beat_570.png,"Empires that didn't listen did, and generals with their plans in a drawer."
+571,01:05:51.249,01:06:00.832,9.583,push,void,images/beat_571.png,"And men who were hurt, once, in front of everybody, and who decided that the whole world should have to feel it, too."
+572,01:06:00.832,01:06:08.332,7.5,pan,wall_all,images/beat_572.png,"But for every one of those five, there were millions of others. Think about them for a second."
+573,01:06:08.332,01:06:14.582,6.25,push,wall_all,images/beat_573.png,"They're the biggest crowd in this whole story, and they haven't got a single name."
+574,01:06:14.582,01:06:19.999,5.417,pull,wall_all,images/beat_574.png,"All those men at the wall, year after year, for thirteen hundred years,"
+575,01:06:19.999,01:06:27.916,7.917,push,tavern_cn,images/beat_575.png,"who looked for themselves on the list, and weren't there. And who swore a bit. And got drunk, perhaps."
+576,01:06:27.916,01:06:35.416,7.5,push,homes,images/beat_576.png,"And walked home, and became teachers, and doctors, and storytellers, and somebody's funny uncle. And had their dinner."
+577,01:06:35.416,01:06:41.666,6.25,pan,wall_all,images/beat_577.png,"Nobody makes videos about them. In 1905, China abolished the imperial exam. Just like that."
+578,01:06:41.666,01:06:49.999,8.333,push,study_hn,images/beat_578.png,"One announcement, and it was gone. And all over the country, there were men who'd been studying for thirty years,"
+579,01:06:49.999,01:06:55.416,5.417,pull,study_hn,images/beat_579.png,who put down their brushes and had no idea what to do next.
+580,01:06:55.416,01:07:03.333,7.917,push,homes,images/beat_580.png,"I expect that most of them went home as well. So if you've just failed something, take a breath."
+581,01:07:03.333,01:07:10.000,6.667,push,void,images/beat_581.png,It's horrible. It really is. And you're in very good company. And some extremely bad company.
+582,01:07:10.000,01:07:17.083,7.083,pan,homes,images/beat_582.png,Go home. Have your dinner. Have a look at what went wrong. And try again next year.
+583,01:07:17.083,01:07:26.250,9.167,push,bedroom_now,images/beat_583.png,"And if an old man with a golden beard comes to you in the night, and offers you a sword. Say no."

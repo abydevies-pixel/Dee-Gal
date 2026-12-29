@@ -1,0 +1,583 @@
+1|examhall|W|ominous, deadpan|{YOU} sitting alone at a tiny desk in an endless hall of empty desks, a blank exam paper in front of him|[calm, ominous] Slow and flat. Small pause before "people will die."
+2|gallery|M|dry|{YOU} walking past an empty easel under a dust sheet, not even glancing at it|[dry] Knowing, brisk. Flat on "doesn't need him."
+3|void|W|chilling|one small candle on the left, and on the right a sea of candles running to the horizon|[quiet, building] Leave space between the two numbers.
+4|void|W|epic|five silhouettes in a row: a man in a frock coat, a thin schoolboy, a teacher with books, a horseman with a sword, a robed man with a crown|[rhythmic] Even list, tiny lift on "son of God."
+5|examhall|W|storybook|a split view of a wooden Michigan hall on the left and a Paris lecture theatre on the right|[calm] Travelling pace.
+6|cell|HA|claustrophobic|{YOU} wedged in a narrow brick cell, both elbows touching the walls|[tight, wry] Squeeze the word "narrow."
+7|wall|C|tense|a long paper list of names pasted on a wall, a gap where one name should be|[quiet] Slow down through "it isn't there."
+8|void|W|mysterious|a fork in a road, five sets of footprints going left and one set going right|[measured] Weight on "next."
+9|wall|M|weary|{YOU} standing before six identical lists, slumping a little more at each one|[wry] Slight sigh on "over and over."
+10|examhall|C|inviting|a pencil being sharpened, a single curl of wood falling on a blank exam paper|[dry, inviting] Crisp on "You may begin."
+11|michigan|W|establishing|a calendar page reading 1859 beside a hall of students bent over desks|[steady] Chapter opening, clean and clear.
+12|michigan|C|comic|{YOUG18} staring in horror at an algebra question, sweat on his brow|[deadpan] Slight drop at the end.
+13|michigan|C|warm|a neat stack of old dollar notes next to a portrait of a kindly grandfather|[informative] Light awe on "fortune."
+14|michigan|LA|self-important|{YOUG18} striking a statesman's pose in his best coat, a cracked mirror behind him|[wry] Puff it up, then let it sag.
+15|michigan|C|deadpan|an exam paper stamped with a large red F|[flat] Full stop before "You fail." No emotion.
+16|michigan|M|deadpan|a tired examiner pointing {YOUG18} politely toward a door and a pile of schoolbooks|[reasonable] Patient, like a kind teacher.
+17|void|LA|delusional|{YOUG18} standing on a marble pedestal of his own imagination, golden light on him alone|[mock-grand] Swell on "destined for greatness."
+18|street_us|M|deadpan|{YOUG} walking confidently away from the university with his nose in the air|[deadpan] Quick tag on "You've just noticed." Then plain for the name.
+19|street_us|W|comic|{YOUG} sitting on a bench under a clock as seasons change around him|[dry] Unhurried.
+20|commune|W|comic|a large friendly community at a long dinner table, all pointing {YOUG} toward the door|[amused] Land "Charles Get Out" lightly.
+21|street_us|M|comic|{YOUG} at a lectern split in half, a yawning jury on one side and an empty church on the other|[brisk] Parallel rhythm, tiny drop on "worse."
+22|boarding|M|comic|{YOUG} climbing out of a boarding house window with one suitcase, an unpaid bill on the bed|[dry list] Build, then flat on "one suit."
+23|street_us|W|energetic|an election parade with banners and lanterns, a portrait of {GARFIELD} held above the crowd|[brighter] New energy.
+24|street_us|M|comic|{YOUG} pressing leaflets on passers-by who hurry past|[wry] Bustling.
+25|street_us|C|deadpan comic|a trampled leaflet in a puddle, {YOUG} beaming behind it under victory fireworks|[deadpan] Long beat before "Obviously, that was you."
+26|whitehouse|W|explanatory|the White House in 1881 with a sign showing no exam desk and no interview desk|[informative] Clean and clear.
+27|whitehouse|M|satirical|a president at a desk tossing job certificates like sweets to eager supporters|[dry] Explaining with a raised eyebrow.
+28|whitehouse|W|satirical|a mountain of rubber stamps, postbags and ambassador sashes on a table|[list rhythm] Slight emphasis on "spoils system."
+29|whitehouse|W|comic|a long queue of hungry men in hats winding out of the White House door, {YOUG} joining the end|[deadpan] Pause before "And now you're in it."
+30|whitehouse|C|delusional|{YOUG} moving a pin on a map from Vienna to Paris with a satisfied smile|[mock-serious] As if choosing a holiday.
+31|whitehouse|M|comic|{YOUG} at a waiting room desk helping himself to official writing paper|[dry] Throw away the French line.
+32|whitehouse|C|comic|a tall pile of handwritten notes addressed to "Dear Garfield" on a silver tray|[wry] Fond, slightly mad.
+33|street_us|C|pathetic|worn shoes with holes splashing through a puddle, bare ankles showing|[softer] A little pity.
+34|boarding|M|pathetic|{YOUG} peering hopefully into an empty letterbox|[gentle irony] Hopeful, then nothing.
+35|office|M|tense comic|{BLAINE} at a grand desk, his jaw clenched, as {YOUG} leans round the door again|[building] Tighten through "had enough."
+36|office|C|explosive|{BLAINE} roaring and pointing at the exit, papers flying, {YOUG} leaning back|[sharp] Controlled anger, not shouting.
+37|boarding|W|quiet|{YOUG} lying fully dressed on a narrow bed, staring at the ceiling|[quiet] Very slow.
+38|boarding|C|eerie|{YOUG} with wide eyes in the dark, a single beam of moonlight on his forehead|[hushed] Let "God" hang.
+39|gunshop|M|chilling|{YOUG} calmly laying coins on a gun shop counter|[cold, flat] No drama at all.
+40|gunshop|C|darkly comic|two revolvers side by side on velvet, one with a plain wooden handle and one with ivory|[matter-of-fact] As if choosing curtains.
+41|gunshop|M|darkly comic|{YOUG} imagining the ivory-handled revolver in a museum case with a little brass label|[dry] Wry on "museum."
+42|river_us|W|deadpan|{YOUG} by a river, holding the revolver awkwardly, a startled duck flying off|[flat] Short sentences.
+43|church_us|W|sinister|{YOUG} sitting two pews behind {GARFIELD} in a quiet church|[low, uneasy] Slow stalk.
+44|street_us|W|sinister|{GARFIELD} strolling alone under gas lamps, {YOUG} a long shadow behind him|[low] Chill on "It's easy."
+45|station_us|M|tense|{YOUG} behind a pillar in a railway station, one arm inside his coat|[held breath] Tense, close.
+46|station_us|M|tender|{GARFIELD} gently supporting {MRSG} on his arm|[soft] All the warmth here.
+47|station_us|M|quiet|{YOUG} lowering his eyes and turning away toward the exit|[quiet] Pause, then flat on "last decent thing."
+48|station_us|C|ominous comic|a shoeshine boy polishing the battered shoes of {YOUG}, a calendar page reading July 2|[brisk, flat] Procedural.
+49|station_us|M|darkly comic|{YOUG} politely arranging a ride with a baffled cab driver, a jail sketched in a thought bubble|[deadpan] Practical, almost proud.
+50|station_us|W|tense|a station clock at twenty past nine as {GARFIELD} walks through the doors in sunlight|[slowing] Let the clock tick.
+51|station_us|M|warm|{GARFIELD} laughing with two teenage sons carrying suitcases|[warm] Bright, so the next beat hurts.
+52|station_us|W|shocking|{YOUG} as a dark shape behind {GARFIELD}, two white flashes, travellers ducking|[clipped] Fast, plain, no relish.
+53|station_us|M|surreal|a policeman holding {YOUG}, who stands perfectly calm while the crowd panics|[urgent, then flat] Drop to stillness on "calm."
+54|station_us|C|unsettling|{YOUG} speaking pleasantly to a bewildered policeman taking notes|[mild] Almost cheerful.
+55|sickroom|M|turning point|{GARFIELD} on a mattress, pale but awake, one hand raised to reassure people|[surprise] Pause before "Garfield doesn't die."
+56|sickroom|C|explanatory|a simple anatomical diagram of a torso, a small dot sitting well clear of the spine|[intrigued] Lean in.
+57|sickroom|C|explanatory|the same diagram with the small dot tucked safely asleep under a tiny blanket|[light] Reassuring.
+58|street_us|M|wry|three old soldiers on a porch comparing small lumps with pride|[wry] Clear stress on "nothing."
+59|station_us|M|uneasy|{BLISS} kneeling over {GARFIELD} on the station floor, sleeves dirty from travel|[wince] Slow discomfort, no detail.
+60|sickroom|C|darkly comic|a row of unwashed metal instruments on a grubby cloth, flies circling|[dry disgust] Flat list.
+61|sickroom|M|contrast|a tidy European surgeon scrubbing up at a basin|[informative] Clean and bright.
+62|sickroom|M|satirical|two American doctors laughing at a tiny cartoon germ standing right between them|[mocking] Light sneer on "silly fashion."
+63|void|C|comic callback|{BUDAPEST} pressed against the inside of a television screen, screaming and holding a wash basin|[playful] A wink to regular viewers.
+64|sickroom|M|curious|{BELL} arriving at the sickroom with a tangle of wires and a wooden box|[intrigued] Brighten on the name.
+65|workshop|M|optimistic|{BELL} in his workshop, his machine humming happily over a sack of grain|[hopeful] Lift.
+66|sickroom|C|frustrated comic|the machine buzzing wildly over a mattress drawn in cutaway, full of metal springs|[puzzled] Drop on "springs."
+67|sickroom|M|tense comic|{BLISS} blocking {BELL} from walking round to the far side of the bed|[tight] Quiet frustration.
+68|sickroom|HA|grim|{GARFIELD} seen from above in a huge bed, a small arrow marking the side nobody has checked|[flat] Hard stop after the first sentence.
+69|sickroom|M|sombre|a very thin {GARFIELD} smiling weakly at a nurse|[sombre] Gentle on "polite to everyone."
+70|cell_us|M|disturbing|{YOUG} grinning in a jail cell, holding up a newspaper with a black border|[flat, cold] Let his joy feel wrong.
+71|court_us|W|circus-like|a packed courtroom with ladies using opera glasses, {YOUG} shouting at the bench|[showman] Energetic.
+72|court_us|M|comic|{YOUG} pointing accusingly at his exhausted brother-in-law, who has his head in his arms|[wry] Sympathy for the lawyer.
+73|court_us|M|comic|{YOUG} signing autographs through the rail of the dock|[incredulous] Deadpan.
+74|court_us|C|attention|{YOUG} suddenly still, one arm raised, the whole courtroom turning toward him|[quieter] Draw them in.
+75|court_us|C|deadpan|{YOUG} shrugging in the dock|[flat, reasonable] Give it room. It's the line.
+76|court_us|M|deadpan|a jury already putting their coats on beside a clock|[dry] Quick.
+77|gallows_us|W|sombre absurd|{YOUG} on a prison yard platform, unfolding a sheet of paper|[quiet] Measured.
+78|gallows_us|C|absurd|{YOUG} reciting with his eyes closed and his chin lifted|[strange, light] A hint of sing-song on the title.
+79|gallows_us|C|deadpan|a sheet of paper drifting down onto wooden boards|[flat] Pause after "either."
+80|congress|W|serious|Congress in uproar, a portrait of {GARFIELD} draped in black behind them|[serious] Firm.
+81|congress|C|decisive|a pen signing a large document dated 1883|[plain] Short.
+82|whitehouse|W|satirical|the old queue outside the White House scattering as a gate closes|[clear] Set up the punchline.
+83|examhall|W|ironic|rows of clerks in an exam hall, one empty desk with a small black ribbon, a page turning|[deadpan] Land "exam." Then a clean chapter close.
+84|road|W|weary|a milestone and a calendar page reading 1912, {YOUP} limping along a mountain track|[steady] New chapter, dustier tone.
+85|road|W|epic|a tiny figure crossing a huge range of mountains, a dotted line behind him|[impressed] Widen it out.
+86|belgrade|M|character intro|{YOUP} at the edge of a city, looking back at distant hills|[plain] Gentle on the name.
+87|bosnia|W|political|a giant imperial double-headed eagle casting its shadow over small mountain villages|[tight] Real anger under control.
+88|bosnia|M|energetic|{YOUP} marching with students in Sarajevo as a headmaster points him out of the school gate|[brisk] Pride, then a thud.
+89|belgrade|W|hopeful|{YOUP} with empty pockets turned out, gazing up at the streets of Belgrade|[hopeful] Open up.
+90|belgrade|C|tender|{YOUP} writing a line of verse on a scrap of paper|[soft] Simple on "poet."
+91|belgrade|M|tender|{YOUP} asleep sitting up, a book open across his chest|[gentle] Short phrases.
+92|school|W|tense|{YOUP} sitting in a grand classroom, all the other students twice his width|[quiet] Neutral.
+93|school|C|deadpan|a list on a school noticeboard, {YOUP} looking up at it|[flat] Stop hard after "You fail."
+94|school|C|wry|an exam page full of equations, with a tiny heroic knight doodled in the margin|[wry] Sad smile.
+95|belgrade|W|energetic|a recruiting table under flags, boys queuing with rifles|[picking up] Resolve.
+96|recruit|M|imposing|{TANK} at a table, boots up, cartridge belts across the wall behind him|[building] Respect for the name.
+97|recruit|LA|humiliating|{TANK} leaning over to inspect {YOUP} like damaged goods|[dry] Cutting.
+98|recruit|OTS|humiliating|{TANK} flicking one arm dismissively, {YOUP} shrinking|[cold] Slow the two phrases down.
+99|attic|W|bleak|{YOUP} alone on a bed in a freezing room, breath in the air|[low] Bare.
+100|cafe|M|painful|soldiers with medals laughing at a cafe table, {YOUP} silent at the end of it|[tight] Envy, held in.
+101|cafe|C|reflective|an old man speaking to an unseen interviewer, a faded photo of {YOUP} on his table|[reflective] Older, wiser.
+102|cafe|C|ominous|{YOUP} staring into the dark window, his reflection much larger than he is|[darkening] Weight on "enormous."
+103|cafe|C|turning point|a newspaper lying on a cafe table, one small article circled|[quiet] Hush.
+104|cafe|M|ominous|a friend sliding a newspaper cutting to {YOUP}, a small portrait of {ARCH} on it|[measured] Clear on the date and place.
+105|park|W|conspiratorial|three thin young men on a park bench, heads together|[hushed] Conspiratorial.
+106|park|M|bleak|the three friends coughing into handkerchiefs|[sad] Plain.
+107|park|C|darkly comic|three empty pockets turned inside out in a row|[wry] Counting on fingers.
+108|cellar|W|sinister|officers around a candlelit table with a black cloth, faces half in shadow|[low] Conspiracy, not melodrama.
+109|cellar|M|ironic|{TANK} handing a wrapped parcel to {YOUP}, no longer laughing|[dry, cold] Bite on "not too small."
+110|cellar|TD|ominous|a table seen from above with four pistols, six small bombs and folded paper packets|[inventory] Even, clinical.
+111|park|W|darkly comic|{YOUP} aiming at a tree trunk in a quiet park, birds leaving|[flat] Matter-of-fact.
+112|border|W|adventurous|three figures wading through reeds at night toward a farmhouse lantern|[hushed, moving] Keep it travelling.
+113|sarajevo|W|bright, ominous|a sunlit city on a river, a calendar page reading June 28, 1914|[light] Too calm.
+114|sarajevo|M|surreal|{YOUP} passing something wrapped in a napkin across a cake shop table of pastries|[deadpan] Enjoy the cake shop, barely.
+115|sarajevo|W|darkly comic|a newspaper with a route map held up in the crowd as a line of open cars appears|[dry] Then quicken.
+116|sarajevo|M|tense|a frozen boy in the crowd as {ARCH} rolls past in an open car|[tight] Stop dead on "freezes."
+117|sarajevo|M|character intro|{CABR} stepping forward out of the crowd|[quick] Urgent.
+118|sarajevo|W|action|{CABR} throwing a small round object, the chauffeur of an open car wide-eyed|[fast] Run it on.
+119|sarajevo|W|explosive|a puff of smoke bursting under the second car, hats flying|[fast, then drop] Punch "explodes."
+120|sarajevo|M|desperate|{CABR} leaping over a river wall|[urgent] Slight irony on "to be sure."
+121|sarajevo|C|darkly comic|a dusty old paper packet with a faded date on it|[wry] Dry aside.
+122|sarajevo|W|darkly comic|{CABR} standing in ankle-deep water, looking sick, policemen on the bank|[deadpan] Pause after "deep."
+123|sarajevo|POV|frustrating|an open car blurring past the crowd at full speed|[rushed] Then flat.
+124|sarajevo|M|deflated|{YOUP} alone as the crowd drifts off, shoulders down|[deflated] Weary, then a small turn.
+125|townhall|M|comic|a sweating mayor reading from a paper with his arms spread wide|[amused] Nervous pomp.
+126|townhall|M|furious|{ARCH} glaring at the shrinking mayor|[clipped] Icy on the quote.
+127|townhall|M|human|{ARCH} calmer, speaking to an officer, {SOPH} beside him|[softening] Give him this.
+128|townhall|TD|ironic|officers drawing a straight line along the river on a map, all nodding|[light] Mild irony on "splendid."
+129|sarajevo|M|ironic|a chauffeur polishing his goggles alone, no one speaking to him|[flat] Long pause after "driver."
+130|sarajevo|C|comic|a sandwich on a plate with a large question mark over it, outside a delicatessen|[dry, brisk] Myth-busting.
+131|sarajevo|W|lonely|{YOUP} small on a street corner, people passing on every side|[quiet] Very human.
+132|sarajevo|W|tense|an open car turning off the river road into a narrow street|[slow, tight] Each sentence closer.
+133|sarajevo|M|panic|{GOV} half standing in the car and shouting, the chauffeur stamping on the brake|[sharp] Sudden.
+134|sarajevo|W|frozen|the car stopped beside the pavement, {YOUP} an arm's length away|[almost whispered] Time stops.
+135|sarajevo|M|vivid|{ARCH} seated in the open car, green plumes bright in the sun|[hushed] Noticing details.
+136|sarajevo|C|tender|{SOPH} in white beside her husband, holding a bouquet|[soft] Tender.
+137|sarajevo|W|shocking|{YOUP} raising an arm, two white flashes, the crowd recoiling|[flat] No emphasis. Let the words do it.
+138|sarajevo|M|eerie|{ARCH} and {SOPH} sitting perfectly upright, everything around them still|[hushed] Suspended.
+139|sarajevo|C|tragic|{ARCH} with his eyes unfocused, one arm reaching sideways|[slow] Restrained.
+140|sarajevo|M|tragic|{SOPH} sinking against him, her bouquet on the floor of the car|[breaking] Quiet, not theatrical.
+141|sarajevo|C|sombre|scattered white flowers on the floor of the car|[low] Distance on the last line.
+142|sarajevo|C|tragic|{ARCH} bent over {SOPH}, holding her close|[very soft] Barely above a whisper.
+143|sarajevo|C|tragic|a framed family photograph of three children|[soft] Simple facts.
+144|sarajevo|W|sombre|an empty open car outside a grand residence, flags lowering|[fading] Each "nothing" quieter.
+145|sarajevo|M|chaotic|a bystander seizing the arm of {YOUP} in the crowd|[urgent] Broken rhythm.
+146|sarajevo|W|chaotic|{YOUP} vanishing beneath a furious crowd, sticks and fists raised|[rough] Fast, then stop.
+147|beach|W|ironic|holidaymakers on a beach, a folded newspaper lying ignored in the sand|[light] False calm.
+148|cabinet|M|sinister|ministers in Vienna leaning over a map of Serbia|[low] Cold calculation.
+149|cabinet|M|sinister|a spiked helmet on a desk in Berlin next to a telegram with a large tick|[flat] Quick.
+150|cabinet|W|escalating|dominoes painted with flags beginning to fall across a map of Europe|[building] Steady acceleration.
+151|cabinet|W|escalating|the last flag dominoes crashing down one after another|[fast] Drive to "about a week."
+152|cabinet|C|cold|desk drawers sliding open, full of railway timetables and war plans|[cold list] Mechanical.
+153|void|C|symbolic|the thin arm of {YOUP} holding up a small lit match in the dark|[quiet] Fall away on "match."
+154|court_bih|W|solemn|{YOUP} in a military courtroom, peering over taller men|[measured] Sober.
+155|court_bih|M|unsettling|{YOUP} speaking with total conviction to the judges|[even] His certainty, not yours.
+156|court_bih|C|quiet|{YOUP} with his eyes shut tight|[soft] Pause at the end.
+157|court_bih|M|moving|{CABR} on his feet, his head bowed|[tender] Simple.
+158|corridor|M|raw|{YOUP} turning on a lawyer in a corridor|[raw] First crack in him.
+159|corridor|C|raw|{YOUP} with wet eyes and a set jaw|[raw, then flat] Reset on "You ought to hang."
+160|court_bih|C|tense|a law book open beside a birth certificate|[precise] Careful with the numbers.
+161|court_bih|C|tense|a magnifying glass over a handwritten date on an old certificate|[wry] Slight disbelief.
+162|fortress|W|bleak|a vast brick fortress under a heavy sky|[heavy] Slow.
+163|fortress|M|bleak|{YOUPR} chained in a stone cell, ice in a water jug|[bleak] Three short facts.
+164|fortress|M|quiet|a psychiatrist on a stool, writing, trench smoke rising behind him like a memory|[quiet] Let each image land.
+165|fortress|C|haunted|{YOUPR} staring at the wall, a map of ruined Europe faintly shadowed on it|[hollow] Disbelief.
+166|fortress|C|clinical|a notebook page and a pencil, one short line written on it|[clinical] Flat and sad.
+167|fortress|M|sombre|{YOUPR} in a prison hospital bed, one sleeve of the blanket lying flat|[low] No relish.
+168|fortress|W|sombre|a narrow empty hospital bed by a barred window at dawn|[quiet] Slow on the date.
+169|graveyard|W|secretive|soldiers with a lantern lowering a plain coffin at night|[hushed] Secretive.
+170|graveyard|C|tender|a young soldier sketching a tiny map by lantern light|[tender] Small act of care.
+171|graveyard|W|devastating|endless rows of white crosses under a pale sky|[grave] Long pause before the number.
+172|void|C|elegiac|a scrap of handwritten verse blowing away, a page turning|[soft] Leave silence after "poet."
+173|paris|W|establishing|a calendar page reading 1952 over the rooftops of Paris, a failed exam slip drifting past|[steady] Cooler, quieter chapter tone.
+174|paris|M|character intro|{YOUS} on a bench by the Seine, an unopened radio textbook beside him|[plain] Unhurried.
+175|cambodia|M|warm|a proud family by a river showing a scholarship letter to the whole village|[warm] A smile.
+176|paris|C|uneasy|{YOUS} smiling politely straight at the viewer|[even] Say the name clearly.
+177|paris|M|uneasy|{YOUS} holding a door open for a neighbour with shopping|[quiet warning] Emphasis on "remember."
+178|paris|C|uneasy|a close view of the gentle smile of {YOUS}, half his face in shade|[soft] Too soft.
+179|cambodia|M|gentle|a younger brother talking fondly, a fly resting safely on his arm|[tender] Let the irony sit.
+180|paris|W|wry|an empty seat in a lecture theatre, a professor drawing radio circuits|[wry] Brisk.
+181|flat|W|conspiratorial|students closing shutters in a small smoky flat|[hushed] Atmospheric.
+182|flat|M|intense|students arguing around a table of pamphlets, a toppled paper crown among them|[building] Young heat.
+183|flat|W|uneasy|{YOUS} in the darkest corner of the room, smiling, a stack of red books nearby|[low] Slow on "smile."
+184|flat|C|astonished|an old man dropping a newspaper and covering his mouth|[incredulous] Real surprise.
+185|paris|C|wry|a dusty radio with a red pamphlet lying on top of it|[dry] Clear logic.
+186|ship|W|melancholy|a passenger ship leaving a grey French harbour, {YOUS} at the rail|[low] Cold air.
+187|cambodia|M|awkward|{YOUS} arriving at a dock with one suitcase, a hopeful family looking for a diploma|[gentle] Embarrassment.
+188|cambodia|C|ominous|an open suitcase holding one shirt and one red book|[quiet] Weight on "see."
+189|classroom|M|ironic|{YOUS} writing his first line on a blackboard|[dry] Beat before the answer.
+190|classroom|W|warm|{YOUS} teaching a sunlit class with a globe and a map|[warm] Sincere.
+191|classroom|M|warm|{YOUS} speaking quietly, pupils leaning forward to hear|[soft] Match his quietness.
+192|classroom|M|warm|pupils writing eagerly, one resting her chin and listening|[tender] Uncomfortably lovely.
+193|classroom|C|reflective|a pupil in the front row, the same face as an older writer at a typewriter beside him|[reflective] Nostalgic.
+194|classroom|C|uneasy|a chalk line of French verse on a blackboard|[quiet] Leave it hanging.
+195|classroom|M|sinister calm|{YOUS} packing books into a bag beneath a school bell|[even] Routine.
+196|alley_kh|W|sinister|{YOUS} slipping down a dark back street toward a lit doorway|[lower] Turn cold.
+197|classroom|M|eerie|an empty teacher's desk, a different man picking up the chalk|[quick, then eerie] Stop on "vanish."
+198|jungle|W|harsh|a hidden camp under dense trees, {YOUPP} shivering in a hammock|[rough] Spare.
+199|border_kh|W|ominous|war smoke creeping over a green border on a map|[grim] Bigger picture.
+200|border_kh|W|devastating|a wide countryside pocked with craters, planes tiny overhead|[grave] No side-taking, just weight.
+201|jungle|W|tragic|a line of ragged teenagers walking out of smoke into a forest|[grave] Pity.
+202|jungle|M|chilling|{YOUPP} seated on a log, teenagers in a circle listening to him|[soft] Chill on "good with the young."
+203|phnompenh|W|tense|a city skyline ringed by distant smoke|[tense] Tighten.
+204|jungle|M|mysterious|a line of commanders, the face of the central one lost in shadow|[low] Mystery.
+205|phnompenh|W|eerie|a calendar page reading April 17, 1975, very young soldiers in black entering a boulevard|[slow] Quiet on "children."
+206|phnompenh|C|vivid|sandals cut from tyres walking past cheering bystanders|[lifting] False joy.
+207|phnompenh|W|joyful|white shirts waving from every balcony|[relief] Let them be happy.
+208|phnompenh|M|chilling|a stern teenage soldier with a loudspeaker outside a front door|[flat] Kill the joy at once.
+209|phnompenh|M|ominous|a family on a doorstep looking up at an empty sky|[brisk, false] The lie should sound reasonable.
+210|phnompenh|C|poignant|a house key left in an open door|[quiet] Small detail, big weight.
+211|exodus|W|devastating|an endless column of people on a hot road leaving the city|[heavy] Slow walking pace.
+212|exodus|M|devastating|a family pushing a hospital bed along a crowded road|[strained] Simple.
+213|exodus|C|devastating|an abandoned drip pole at the side of a dusty road|[low] Pause before the last sentence.
+214|empty_pp|W|desolate|empty boulevards with dust and silent buildings|[hollow] Long tail.
+215|empty_pp|W|eerie|{YOUPP} walking alone down the middle of an empty avenue|[hushed] Nearly whispered.
+216|empty_pp|C|haunting|a single child's shoe on the paving stones|[hushed] Silence around "Silence."
+217|empty_pp|M|chilling|{YOUPP} before a blank blackboard, the whole country wiped off it|[calm] Terrible reasonableness.
+218|empty_pp|W|cold|banknotes blowing along a street past a ruined bank|[list] Each "no" like a stamp.
+219|fields|W|oppressive|rows of people in black bent over in rice fields to the horizon|[heavy] Relentless.
+220|fields|M|chilling|an old rice farmer lowering his eyes as a boy with a clipboard shouts|[low] Final clause very flat.
+221|fields|C|menacing|a doctor's bag, a law book and a schoolbook half buried in mud|[grave] One word at a time.
+222|fields|C|haunting|a pair of broken glasses lying in the mud|[quiet] Slow on the glasses.
+223|hut|M|tense|{NGOR} standing before two young soldiers, his face carefully blank|[plain] Introduce him with respect.
+224|hut|C|harrowing|{NGOR} with his eyes closed, repeating a sentence|[strained] Repeat the line smaller.
+225|hut|M|tender, afraid|{NGOR} kneeling beside {NGORW} on a mat in a dark hut|[soft] Dread.
+226|hut|C|heartbreaking|{NGOR} looking at his own two arms|[soft] Slow.
+227|hut|M|tense|a soldier's lantern passing outside the thin wall of the hut|[tight whisper] Trapped.
+228|hut|W|heartbreaking|{NGOR} holding {NGORW} in the lamplight|[barely voiced] Leave a long silence.
+229|oscars|M|bittersweet|{NGOR} on a stage in a bow tie holding a golden statuette|[wonder] Lift, but keep the ache.
+230|oscars|C|tender|an open locket with a small portrait of {NGORW}|[tender] Slow finish.
+231|fields|W|sombre|a landscape dotted with thousands of small dark huts|[wide, grave] Open the scale.
+232|s21|W|ominous|a three-storey school around a courtyard with palm trees|[flat] Start neutral.
+233|s21|LA|menacing|balconies covered in barbed wire against a white sky|[cold] No emphasis.
+234|s21|W|menacing|an empty classroom with one iron bed frame and a faded blackboard|[cold] Say the code name plainly.
+235|s21|M|chilling|{DUCH} at a desk sharpening a pencil beside neat stacks of files|[flat] Beat before "mathematics."
+236|s21|M|clinical|an old camera on a tripod facing an empty chair|[clinical] Like a form being read.
+237|s21|C|harrowing|a blank sheet of paper on a bare table, a lamp shining down on it|[grim] Restrained list.
+238|s21|C|chilling|a typed page with red corrections in the margins like homework|[cold] The homework line stays flat.
+239|s21|C|harrowing|a painted board of rules on a wall, light falling across it|[very quiet] Do not perform it.
+240|s21|W|devastating|a long line of people seen from behind walking through a school gate|[grave] Slow, human.
+241|s21|M|paranoid|young soldiers in black looking nervously at one another|[low] Paranoia spreading.
+242|s21|M|fragile|{PAINTER} sitting before an easel under a bare bulb|[quiet] A thin thread of hope.
+243|s21|OTS|grotesque|{PAINTER} painting a large smiling portrait of {YOUPP}|[flat] Horror in the logic.
+244|museum|W|reverent|a quiet museum classroom, visitors standing with lowered heads|[reverent] Present tense, soft.
+245|museum|W|reverent|a long wall of small framed portraits fading into soft light|[reverent] Hold after "no joke here." Full stop.
+246|canteen|W|mysterious|a blank government letterhead above rows of silent workers|[low] Real question.
+247|canteen|M|ominous|two soldiers nailing up a large framed portrait in a village canteen|[building] Slowly.
+248|canteen|M|weary|{SUONG} sitting down with a small bowl|[worn] Tired bones.
+249|canteen|C|shattering|{SUONG} looking up, his spoon stopped in mid-air|[hushed] Pause before "little brother."
+250|canteen|C|chilling|the framed portrait of {YOUPP} smiling the same gentle smile|[whisper, then plain] Say "Pol Pot" without drama.
+251|fields|W|devastating|five empty bowls in a row, one turned over|[grave] Clear and slow.
+252|fields|W|devastating|abandoned black clothes on a line above an empty field|[grave] No rush.
+253|fields|W|devastating|a night field under stars, thousands of small lights rising from it|[very quiet] Let the number stand.
+254|phnompenh|W|tense|tanks on a road, a helicopter lifting off over the city|[brisk] Quick turn.
+255|s21|W|dread|two soldiers with cloths over their faces standing at a school gate|[low] Stop early. Say no more.
+256|jungle|M|grim|{YOUPP} walking back into the trees|[flat] Disbelief at the end.
+257|jungle|M|bitter|{YOUPO} outside a jungle house with a wife and a small girl|[even] Anger underneath.
+258|un|M|satirical, bitter|a small nameplate reading Cambodia on a United Nations desk, a man in a suit behind it|[bitter] Dry.
+259|jungle|M|uneasy|{YOUPO} fanning himself opposite a reporter with a tape recorder|[polite] His politeness again.
+260|jungle|C|chilling|a tape recorder with its reels turning|[flat] Report it, no comment.
+261|jungle|C|chilling|{YOUPO} spreading his arms and smiling|[soft] Long pause before "clear."
+262|jungle|W|unresolved|a plain wooden bed in a jungle hut, a fan lying on the floor|[flat] Unsatisfied.
+263|jungle|W|bleak|smoke rising from a rubbish heap beyond some trees|[cold] Then gentle for the school.
+264|museum|W|reverent|sunlight moving across a school courtyard with palm trees, a page turning|[reverent] Longest chapter pause.
+265|void|W|transitional|a clock running backwards through layers of history|[reset] Warmer storytelling voice.
+266|changan_night|W|atmospheric|hundreds of men with lanterns before a dark palace wall|[hushed] Night air.
+267|changan_night|M|tense|{YOUH} standing a head taller than the nervous scholars around him|[hushed] Expectation.
+268|changan|W|epic|the vast grid of Chang'an at dawn with enormous avenues|[awe] Spread your arms.
+269|examcorridor|W|imposing|rows of scholars on mats writing by candle|[serious] Raise the stakes.
+270|examcorridor|C|dreamy|a silk robe, an official seal and a winged hat floating like a dream|[dreamy] Then neutral.
+271|examcorridor|W|deadpan|a huge crowd of scholars, only thirty of them lit by a sunbeam|[dry] Repeat "In theory" slower.
+272|changan_night|M|comic|scholars in robes edging away from {YOUH}, holding their noses|[wry] Rough and proud.
+273|saltroad|M|wry|{YOUH} with sacks of salt, some with an official seal and most without|[sly] Wink on "legal."
+274|saltroad|W|adventurous|{YOUH} riding beside a covered cart on a moonlit back road|[low, sly] Ride along with it.
+275|saltroad|M|rugged|{YOUH} pouring wine for a room of scarred, grinning outlaws|[proud] Swagger.
+276|wall_tang|M|tender|{YOUH} tucking a poetry scroll into his belt beside his sword as the sun rises|[softer] Real longing.
+277|wall_tang|C|crushing|a narrow empty gap between two names on a list|[slow] Flat on "isn't there."
+278|wall_tang|M|repetitive|{YOUH} before the same wall in a different season|[same rhythm] Echo the earlier line exactly.
+279|wall_tang|C|dawning|{YOUH} with narrowed eyes, reading the names again|[slower] Suspicion.
+280|wall_tang|C|dawning|a list where many names share the same golden family crest|[low] Working it out.
+281|court_tang|M|satirical|examiners greeting a rich young man like an old friend over his exam paper|[bitter] Dry.
+282|court_tang|M|pitiful|poor scholars holding poems outside a great man's gate|[pity] Cold morning.
+283|changan|W|festive|winners in bright robes riding through the city|[bright] Hollow cheer.
+284|lake|W|festive|a lakeside banquet under peony trees|[bright] Everything he can't have.
+285|saltroad|W|lonely|{YOUH} walking a long empty road with his horse|[weary] Drop it all away.
+286|gate_tang|M|legend|{YOUH} writing on the city gate with a brush|[storyteller] Lean in.
+287|lake|C|lush|a heavy pink peony in full bloom, a rich lady admiring it|[light] A little scorn.
+288|gate_tang|C|striking|one golden chrysanthemum standing in frost among dead flowers|[quiet] Admiration.
+289|gate_tang|C|menacing|the golden chrysanthemum opening as other petals fall|[poetic, dark] Slow and rhythmic.
+290|changan|W|prophetic|a faint golden shimmer spreading over the rooftops like armour|[poetic, dark] Build to "golden armour."
+291|gate_tang|C|menacing|the shadow of a chrysanthemum on a wall, shaped like a sword|[flat] Beat between the two lines. Then lighter.
+292|polo|M|comic|{XIZB} on a throne far too big for him, swinging a polo mallet|[amused] Indulgent.
+293|polo|W|comic|{XIZ} galloping after a polo ball, fighting cockerels and geese on the sidelines|[playful] Speed up the list.
+294|polo|M|comic|{XIZ} boasting to {JESTER}|[boastful] Give the boy a voice.
+295|polo|M|comic|{JESTER} bowing very low with a sly smile|[silky] Perfect manners.
+296|famine|W|turning point|{XIZ} laughing in a small bright window above a cracked, dry plain|[light, then dark] Turn on "Because."
+297|famine|W|harsh|a cloud of locusts over bare fields|[grim] Dry throat.
+298|famine|M|bitter|an official writing a cheerful report as a tax collector takes a last sack|[bitter] Dry fury.
+299|famine|W|tragic|a family taking down the beams of their own house|[quiet] Stop after "children."
+300|rebels|M|rousing|{YOUH} raising a sword before brothers and cousins on horseback|[rousing] Drums.
+301|rebels|W|rousing|a stream of outlaws riding out of a courtyard|[rousing] Gallop.
+302|rebels|M|suspicious|{WANG} receiving a sealed letter from a smiling palace envoy|[flat] Brakes on.
+303|rebels|C|comic|{WANG} admiring a tiny official badge|[light mockery] He's so easily pleased.
+304|rebels|C|humiliating|{YOUH} turning the letter over to look for his own name|[slow] Echo the wall.
+305|rebels|M|explosive|{YOUH} swinging at {WANG}, stars and dizzy lines around the head of {WANG}|[sharp] Snap.
+306|rebels|W|ominous|two armies parting on a plain, one banner falling in the distance|[brisk] Move on.
+307|march|W|epic|a dotted line crossing the whole of China from north to south|[impressed] Big and wide.
+308|march|W|epic|a vast, hungry crowd marching behind {YOUH}|[heavy] Mass and dust.
+309|march|W|epic|men cutting a road through a steep misty mountainside|[driving] Keep walking.
+310|march|M|comic|government generals dawdling a safe distance behind|[dry] Wry on "a week."
+311|march|M|satirical|a general calmly sipping tea and waving the rebels on|[knowing] Sly.
+312|town|W|tense|a dark street with torches, one modest house with a scroll in the window|[legend] Lower the voice.
+313|town|M|poignant|{YOUH} leading soldiers on tiptoe past the house with their torches out|[hushed] Tender on "can't help it."
+314|guangzhou|W|vivid|a glittering southern harbour full of foreign ships|[wonder] Bright colours.
+315|guangzhou|M|vivid|sailors unloading chests of silk, tea and porcelain|[wonder] Rich list.
+316|guangzhou|W|vivid|a busy foreign quarter with a mosque tower and traders in many styles of robe|[warm] Make the city lovable.
+317|siege|M|tense|{YOUH} writing a letter in a tent, city walls in the distance|[measured] A real offer.
+318|siege|C|wistful|a robe drawn in charcoal on the edge of the letter|[soft] Sincere.
+319|court_tang|M|satirical|ministers squabbling over a letter and a map of the port|[scoffing] Their sneer, not yours.
+320|court_tang|C|insulting|a very small certificate on a very large silk cushion|[dry] Tiny drop on "sort of."
+321|siege|C|terrifying|{YOUH} reading the letter, very still|[quiet] Long pause before the last sentence.
+322|baghdad|M|sombre|{ABUZAYD} writing by lamplight|[grave] Change of register.
+323|baghdad|W|sombre|sailors telling a story in a Gulf harbour, their faces grim|[grave] Distant.
+324|guangzhou_after|W|devastating|an empty harbour street, smoke, market stalls overturned|[low] Plain verbs, no colour.
+325|guangzhou_after|C|devastating|spilled spices in many colours beside an abandoned pair of slippers|[low] Name them slowly.
+326|baghdad|C|sombre|a pen hovering over a number on a page|[quiet] Attribute it clearly to him.
+327|guangzhou_after|W|devastating|dozens of ships at anchor with nobody aboard|[quiet] Firm on "small."
+328|mulberry|W|desolate|a hillside of felled mulberry trees, silkworms on a bare twig|[sad] Unusual detail, let it breathe.
+329|baghdad|M|melancholy|merchants in an Arabian market looking at empty silk shelves|[wistful] The world is connected.
+330|fever|W|harsh|soldiers shivering under blankets in steaming heat|[dry] Karma, lightly.
+331|fever|M|weary|officers pleading with {YOUH} and pointing north|[weary] Homesick.
+332|march|M|ominous|{YOUH} turning his horse toward the north|[quiet] Resolve on the last line.
+333|pass|W|tense|a fortress in a mountain pass under snow, a huge army approaching|[driving] War drums.
+334|changan|M|satirical|a rich father handing coins to a ragged man wearing an oversized helmet|[scornful] Dry.
+335|pass|M|pitiful|frightened beggars holding spears the wrong way up|[pity] Quiet.
+336|palace_tang|W|farcical|{XIZ} hurrying out of a back gate at night with a few bundled figures|[quick, hushed] Tiptoe.
+337|palace_tang|W|comic|puzzled ministers bowing to an empty throne|[deadpan] Let the silence be funny.
+338|entry|W|triumphant|great city gates opening for {YOUHE} in a golden carriage|[slow, grand] Procession.
+339|entry|W|triumphant|soldiers with red ribbons and shining gold armour filling the avenue|[grand] Glitter.
+340|entry|HA|prophetic|the whole avenue seen from above as a river of gold|[slow] The poem comes true.
+341|entry|M|uneasy|a general on horseback calling to wary townspeople|[public voice] Slightly too friendly.
+342|entry|C|uneasy|townspeople peeping through a shutter|[warm] A promise.
+343|entry|M|uneasy|the general with one arm on his heart|[warm] Soothing.
+344|entry|M|moving|a soldier pressing silver on a hungry old woman|[tender] Believe it for a moment.
+345|entry|C|quiet|{YOUHE} watching from his carriage, almost smiling|[quiet] Then name him plainly.
+346|palace_tang|W|ironic|{YOUHE} sitting on the great throne in an echoing hall|[dry] Relish the logic.
+347|sack|W|chaotic|night markets burning, silhouettes carrying chests|[darkening] Break the calm.
+348|sack|W|dreadful|palace corridors with fallen screens and a dropped rattle|[low] Quick and quiet.
+349|sack|M|dreadful|officials in robes being led out from behind a false wall|[low] Fear.
+350|sack|C|vengeful|an old exam list lying on the ground under a boot|[cold] Slow.
+351|gate_tang|M|tense|a crowd reading a poem on an office gate, a furious general behind them|[wry, then sharp] Snap into rage.
+352|sack|W|dreadful|soldiers knocking on doors along a street of small lit windows|[legend, grave] "The old histories say" matters.
+353|sack|C|dreadful|brushes and ink stones thrown in a heap|[grave] Slow the number.
+354|sack|M|tragic irony|{YOUHE} alone holding a broken writing brush|[bitter] Long pause between the two sentences.
+355|hideout|M|character intro|{WEI} crouched in a loft with a small bundle of books|[warmer] A new person.
+356|hideout|C|wry|an exam admission slip in the sleeve of {WEI}|[wry] Ordinary.
+357|hideout|M|tense|{WEI} peering through a crack in the boards at firelight|[tense] Short breaths.
+358|hideout|M|resolute|{WEI} writing on a very long scroll that runs across the floor|[resolute] Admiration.
+359|poem|M|haunting|a woman in a grey shawl walking out of the ink of a scroll|[haunted] Another voice.
+360|poem|W|haunting|a treasure house of silk turning to ash|[haunted] Poetic, slow.
+361|poem|W|haunting|a grand empty avenue under a red moon, official hats lying on the ground|[haunted] Slowest line here.
+362|study_wei|M|darkly comic|{WEI} being applauded, then noticing scowling nobles in the crowd|[light] Comic relief.
+363|study_wei|M|comic|{WEI} stuffing scrolls into a stove|[amused] Flustered.
+364|study_wei|M|wry|{WEI} at dinner with a finger to his lips, his family nodding|[hushed, funny] Then widen on "a thousand years."
+365|cave|W|wonder|a man with a lamp opening a sealed desert cave filled with scrolls|[wonder] Hush, then delight.
+366|study_wei|C|warm|an elderly {WEI} finding his name on a list|[warm] Small, earned smile.
+367|palace_tang|M|ironic|{YOUHE} buried in paperwork he can't read his way through|[dry] Out of his depth.
+368|siege_ca|W|tense|armies closing on the city from all sides like a noose|[tightening] Squeeze.
+369|siege_ca|C|harrowing|an empty rice measure beside a towering price tally|[very low] Do not linger.
+370|valley|W|bleak|{YOUHOLD} riding into a lonely eastern valley at dusk|[tired] Full circle.
+371|valley|M|bleak|a handful of exhausted men around a dying fire|[quiet] Uncertain history.
+372|valley|M|sinister|a nephew standing behind {YOUHOLD} in the dusk, his eyes on a reward poster|[low] Dread.
+373|valley|W|darkly ironic|a rider with a covered box meeting armed soldiers on a road|[grim irony] Dry.
+374|chengdu|W|tense|a group of women kneeling before the throne of {XIZ}|[formal] Cold hall.
+375|chengdu|M|defiant|{CONCUBINE} lifting her head to look straight at {XIZ}|[rising] Her courage.
+376|chengdu|C|defiant|{CONCUBINE} speaking calmly while the court stares at the floor|[clear, steady] Best line in the chapter.
+377|chengdu|W|bitter|an empty hall with one hair comb on the floor|[flat] Let it be unfair.
+378|collapse|W|epic|an old throne tipping over as a map of China cracks into pieces|[grave] History turning.
+379|river_ca|W|elegiac|great timber beams floating down a river in the mist|[elegiac] Slow drift.
+380|river_ca|W|desolate|sheep grazing among the foundations of a vanished city|[quiet] Pause at the end.
+381|wall_tang|C|wistful|a blank space on an old list with a chrysanthemum petal resting in it, a page turning|[wistful] Then lift for the finale.
+382|wall_qing|W|establishing|a calendar page reading 1837 above a crowd at a long wall in Guangzhou|[steady] The big one begins.
+383|harbour_qing|W|wry|the same harbour a thousand years later, new flags, same river|[wry] Recognition.
+384|harbour_qing|W|ominous|tall British ships beside a street of men carrying exam baskets|[dry] Slight weight on "same exam."
+385|village|M|warm|{YOUX} teaching small children in a mud-brick schoolroom|[warm] Humble.
+386|village|W|warm, uneasy|brothers bent double in a rice field while {YOUX} reads under a tree|[gentle] Guilt creeping in.
+387|village|M|warm|neighbours leaving small bags of rice at a doorstep|[gentle] Kindness as weight.
+388|village|M|warm|{FATHERX} boasting to neighbours at sunset|[proud] Loving.
+389|village|C|pressure|{YOUX} smiling tightly with everyone's eyes on him|[deadpan] Throw away "No pressure."
+390|examgate|W|tense|thousands of men with lanterns and baskets outside a huge gate|[immersive] Bring us there.
+391|examgate|M|darkly comic|guards breaking open a bun and shaking out a shoe|[brisk] Three quick actions.
+392|cell|HA|claustrophobic|{YOUX} hunched in a brick cell, a drop of ink about to fall|[tight] Hold on the drip.
+393|cell|C|harsh|three exam papers in a row, each stamped with a cross|[hammering] Same rhythm each time.
+394|street_gz|W|curious|a foreign missionary in the street outside the exam hall|[lighter] A strange detail.
+395|street_gz|M|curious|the missionary and his interpreter surrounded by puzzled scholars|[lighter] Curious.
+396|street_gz|C|fateful|a small stack of pamphlets being pushed toward {YOUX}|[light, then marked] Clear on the title.
+397|street_gz|M|indifferent|{YOUX} flicking through the pamphlet with half-closed eyes|[bored] He doesn't care yet.
+398|village|C|fateful|a thin book on a dusty shelf|[quiet] Plant it. Slow on "Remember that book."
+399|wall_qing|M|tense|{YOUX} pushing toward the list|[tense] Heartbeat.
+400|wall_qing|C|desperate|{YOUX} with his nose almost touching the paper, reading from the bottom up|[small, desperate] Heartbreaking logic.
+401|wall_qing|C|breaking|{YOUX} with an empty stare, thin cracks spreading in the wall behind him|[flat, then breaking] Stop on "breaks."
+402|road_qing|W|pitiful|two porters carrying {YOUX} home in a chair|[low] Shame.
+403|bedroom|M|sorrowful|{YOUX} in bed, his parents leaning over him|[soft] Small voice.
+404|bedroom|C|sorrowful|{YOUX} with tears on his cheeks|[soft] Very simple.
+405|bedroom|W|hushed|family silhouettes whispering behind a paper screen|[whisper] Fade out.
+406|heaven|W|dreamlike|{YOUX} rising from his bed toward golden clouds|[wonder] Music in the voice.
+407|heaven|W|dreamlike|a glowing carriage and robed figures climbing through the sky|[wonder] Float.
+408|heaven|W|awe|{GOD} on an immense throne in a hall of light|[awe] Grand.
+409|heaven|C|moving|{GOD} with a tear running into his golden beard|[awe, tender] Surprise on "crying."
+410|heaven|M|moving|{GOD} gesturing sadly at a tiny world below|[sad] Fatherly.
+411|heaven|M|epic|{GOD} handing a shining sword to {YOUX}|[grave] Weight on "sword."
+412|heaven|M|epic|{YOUX} holding the sword, small dark demons on a cloud ahead|[commanding] Then gentle.
+413|heaven|M|mythic|{ELDER} teaching {YOUX} a sword stance|[warm] Brotherly.
+414|heaven|W|absurd|two guards marching {CONF} into heaven with a stack of exam papers|[building disbelief] Comic timing on "Yes."
+415|heaven|M|comic|{GOD} scolding {CONF}, exam papers flying|[amused] Enjoy it.
+416|heaven|M|comic|{CONF} tiptoeing toward the edge of a cloud|[brisk, comic] Three beats.
+417|heaven|W|absurd|{CONF} on his knees apologising before the throne|[wry] Cartoonish, not cruel.
+418|village|C|wry|{YOUX} telling the story to children, a bigger version in his thought bubble|[wry] Knowing.
+419|void|C|deadpan|a doctor's couch with a crumpled exam paper lying on it|[deadpan] Dry and dead level.
+420|bedroom|M|anxious|the family keeping watch by the bed as candles burn down|[quiet] Worry.
+421|bedroom|M|eerie calm|{YOUX} sitting up in morning light, perfectly serene|[calm] Slightly too calm.
+422|village|M|eerie comic|{YOUX} walking very upright past staring villagers|[wry] Puzzled neighbours.
+423|harbour_qing|W|historical|British steamships firing at a Chinese fort, chests of opium on a dock|[brisk] Summary pace.
+424|wall_qing|W|tense|{YOUX}, slightly older, walking toward the same wall|[slowing] We know this place.
+425|wall_qing|C|final|a list, and the back of {YOUX} walking away from it|[flat] No surprise left. Then a new thread.
+426|village|M|fateful|{COUSIN} pulling a dusty book from a shelf|[light] Casual fate.
+427|village|M|wry|{COUSIN} returning the book with a raised eyebrow|[amused] Neighbourly.
+428|village|C|electrifying|{YOUX} reading by lamplight, his hair standing on end|[building] Goosebumps.
+429|village|C|revelation|an open page glowing, a golden beard forming in the light|[hushed] First piece.
+430|village|C|revelation|the page glowing, a figure with a sword forming in the light|[hushed] Second piece.
+431|village|C|revelation|{YOUX} slowly pointing at himself|[whispered] Third piece. Long pause.
+432|village|C|deadpan|four failed exam slips pinned in a row|[dry] Back to earth.
+433|village|LA|absurd|{YOUX} with a homemade halo made of lamplight|[deadpan] Completely straight.
+434|village|M|comic|{YOUX} and {COUSIN} tipping a bowl of water over each other|[wry] Light.
+435|village|M|defiant|{YOUX} lifting a wooden tablet over his head in the schoolroom|[sharp] Crack on "smash."
+436|village|M|deflated|a schoolroom door closing on {YOUX}|[flat] Quick fall.
+437|village|M|comic|{YOUX} practising with a sword in a yard, chickens unimpressed|[wry] Small and odd.
+438|mission|M|curious|{ROBERTS} at a desk with a Bible as {YOUX} bows|[informative] Polite.
+439|mission|M|comic|{ROBERTS} listening with a slowly falling face|[dry] Pause before the refusal.
+440|mission|C|deadpan|{YOUX} outside another closed door|[deadpan] The punchline.
+441|mountain|M|warm|{FENG} waving from a mountain path with a walking staff|[warm] Friendship.
+442|mountain|W|resolute|{FENG} climbing alone into misty mountains|[admiring] Uphill.
+443|mountain|M|earnest|{FENG} speaking to charcoal burners and miners around a fire|[earnest] People with names.
+444|mountain|W|earnest|poor hill families outside a village whose gate is shut to them|[grave] Fairly told.
+445|mountain|W|awe|{YOUX} coming over a ridge to find thousands of people waiting|[awe] Stop walking.
+446|mountain|M|harsh|hollow-cheeked families, an official counting coins behind them|[hard] Injustice.
+447|mountain|M|stirring|{YOUX} speaking from a rock, faces lifting|[stirring] It should sound good.
+448|mountain|C|ominous|{YOUX} pressing a finger to Beijing on a map|[darkening] The turn.
+449|kingdom|M|triumphant|{YOUXK} being helped into a yellow robe, a calendar page reading 1851|[solemn] Ceremony.
+450|kingdom|W|triumphant|a sea of banners around a hilltop altar|[grand] Full title, full breath.
+451|kingdom|C|ominous|a cut braid falling onto a banner|[quiet irony] Slow on "Great Peace."
+452|kingdom|M|defiant|men shaking loose long hair and laughing|[defiant] Freedom and danger.
+453|kingdom|W|disciplined|soldiers singing hymns in neat rows at dawn|[steady] Orderly.
+454|kingdom|C|chilling|a soldier smiling upward with his eyes closed|[soft] Chilling calm.
+455|battle_qing|W|comic action|imperial soldiers running from a wave of long-haired men|[quick] Snap on "They run."
+456|yangtze|W|epic|thousands of boats covering a wide river|[epic] Sweep.
+457|yangtze|HA|epic|a mass of people and boats seen from above|[epic] Short.
+458|yangtze|M|sorrowful|an empty place beside {YOUXK} on the deck, a walking staff leaning there|[sad] Quiet loss.
+459|nanjing|W|epic|a colossal city wall beside the river, a calendar page reading 1853|[grand] Then narrower.
+460|nanjing|W|ominous|a walled inner city with its lights going out|[low] Dread.
+461|nanjing|W|devastating|a broken inner gate and an empty courtyard with toys on the ground|[very low] One sentence at a time.
+462|nanjing|W|devastating|a wide dark river at dusk with paper lanterns drifting on it|[very low] Silence after.
+463|nanjing|W|unsettling|{YOUXK} carried through a gate in a golden chair by sixteen men|[grand, hollow] Too bright.
+464|nanjing|C|unsettling|{YOUXK} under a heavy crown, his face blank|[quiet] Remember the wall.
+465|heavenrules|M|satirical|a herald unrolling a very long list of rules, pipes and wine jars on a bonfire|[mock-cheerful] Holiday brochure tone.
+466|heavenrules|M|hopeful|women throwing long bindings on a fire and picking up tools|[sincere] Credit where due.
+467|heavenrules|M|hopeful|women soldiers on a wall, a shared treasury below them|[sincere] Lifting.
+468|heavenrules|W|satirical|a tall fence going up through the middle of a city|[wry] Turn on "But."
+469|heavenrules|M|poignant|an elderly couple touching a fence from opposite sides|[tender] Simple.
+470|heavenrules|M|dark|a husband caught climbing a wall with a bunch of flowers|[dark, dry] Flat on the penalty.
+471|palace_tp|W|satirical|{YOUXK} in an enormous yellow palace with dozens of wives in rows|[dry] Eyebrow up.
+472|palace_tp|C|satirical|{YOUXK} writing instructions on a scroll that rolls out of the door|[deadpan] Pause before "instructions."
+473|examhall_tp|M|triumphant irony|{YOUXK} cutting a ribbon in front of an exam hall|[slow build] Land "exam" with relish.
+474|examhall_tp|W|ironic|rows of candidates with brushes under yellow banners|[measured] Familiar images.
+475|examhall_tp|C|ironic|an exam paper with a small portrait of {YOUXK} at the top|[dry] Three-step list.
+476|examhall_tp|M|satirical|candidates writing frantically with flattering smiles|[dry] Straight.
+477|examhall_tp|M|hopeful|a young woman writing confidently at an exam desk|[bright] Real interest.
+478|examhall_tp|C|deadpan|{YOUXK} stamping every paper with a pass|[deadpan] This line matters. Slow.
+479|court_tp|W|ominous comic|a beam of heavenly light missing {YOUXK} and moving along the row of kings|[wry] A warning.
+480|court_tp|M|character intro|{YANG} standing among richly robed kings, charcoal still on his cheek|[plain] Introduce him.
+481|court_tp|M|absurd|{YANG} dropping to the floor in the middle of a meeting|[deadpan] Build.
+482|court_tp|C|eerie|{YANG} with rolled-back eyes, glowing breath coming from his mouth|[booming, brief] Hint of the voice.
+483|court_tp|M|satirical|everyone kneeling quickly, {YOUXK} kneeling a little late|[wry] Politics.
+484|court_tp|W|tense|{YANG} entering the throne room at night with torches|[low] Trouble.
+485|court_tp|M|tense|{YANG} pointing down at {YOUXK}|[booming, cold] Count the strokes slowly.
+486|court_tp|M|humiliating|{YOUXK} taking off his crown and getting down on the floor|[quiet] Humiliation.
+487|court_tp|HA|humiliating|{YOUXK} flat on the floor in a ring of silent courtiers|[quiet] Hold the breath.
+488|court_tp|M|dry|{YANG} raising one arm in mercy|[dry] Release.
+489|court_tp|C|reflective|{YOUXK} with his cheek on the tiles, the exam wall reflected in them|[intimate] The quietest thought.
+490|palace_tp|M|cold|{YOUXK} waiting behind a curtain, watching {YANG} measure himself for a robe|[cold patience] Slow.
+491|palace_tp|C|sinister|three sealed letters beside a candle|[flat] Chill.
+492|purge|W|sinister|{WEIC} riding through a gate before dawn with silent troops|[hushed, fast] Boots on stone.
+493|purge|W|dark|a palace with its lights going out one by one, a proclamation nailed to the door|[low] Businesslike.
+494|purge|M|dread|soldiers stacking their weapons outside a hall|[low] We can see it coming.
+495|purge|W|dread|heavy doors closing on a crowded hall|[flat, grave] Stop after each sentence.
+496|purge|C|tragic|a trampled hymn sheet on stone steps|[sad] Quiet.
+497|purge|W|desolate|{SHI} riding away from the city with a long column behind him|[regretful] Dwindling.
+498|palace_tp|W|desolate|{YOUXK} alone in a vast shadowy hall|[hollow] Irony on "Great Peace."
+499|ruin|W|devastating|a wide green valley fading to grey|[grave] Gather yourself.
+500|ruin|W|devastating|the same field trampled by army after army|[weary] Back and forth.
+501|ruin|M|dread|a shaved man and a long-haired man, each hiding from a different banner|[tense] Balanced halves.
+502|ruin|M|dread|a man staring at his own hair in a water bucket|[bleak] Trap closing.
+503|ruin|W|desolate|a silent village street overgrown with grass|[desolate] Walk through it.
+504|ruin|W|desolate|a row of cold chimneys at sunset|[desolate] Quiet.
+505|ruin|M|devastating|two people sitting at a roadside, leaning on each other|[very tender] Human scale.
+506|ruin|W|devastating|a tiny pair of travellers between two enormous shadows, one crowned and one winged|[quiet] Balanced and sad.
+507|siege_nj|W|tense|a trench circling a huge city|[tight] Noose.
+508|siege_nj|M|tense|generals on their knees pleading with {YOUXK}|[urgent, then serene] He's untouched.
+509|siege_nj|C|delusional|{YOUXK} smiling at a painted ceiling full of angels|[serene] Lovely and mad.
+510|siege_nj|M|grim|thin townspeople holding out empty bowls|[grim, then airy] Contrast.
+511|siege_nj|C|puzzled|puzzled faces looking up at an empty sky|[airy] Then flat.
+512|garden|M|eerie|{YOUXK} kneeling in an overgrown palace garden in full robes|[slow] Step by step.
+513|garden|C|eerie|a small ball of weeds beside a yellow sleeve, a calendar page reading June 1|[flat] Pause before the date.
+514|garden|C|ambiguous|weeds, a medicine bowl and a cold lamp on a table|[even] Fair to every theory.
+515|garden|M|solemn|attendants folding yellow silk|[even] Quiet.
+516|garden|W|solemn|a small patch of fresh earth in a palace garden at night|[quiet] Simple.
+517|siege_nj|W|explosive|a section of city wall lifting into the air in a cloud of dust|[tense, then loud] Boom on "sky."
+518|hills|M|pitiful|{SON} in a crown too big for him|[gentle] A child.
+519|hills|M|pitiful|{SON} hiding in a ditch in the hills|[gentle] Small voice.
+520|hills|C|heartbreaking|{SON} holding out a schoolbook|[very soft] The cruel echo.
+521|garden|W|bleak|an empty road, then lanterns in the palace garden|[flat] Don't soften the first sentence.
+522|cannonhill|M|legend|soldiers loading a cannon on a hill|[storyteller] "The story goes."
+523|cannonhill|W|legend|a puff of grey smoke spreading over the city at dawn|[fading] Drift away.
+524|ruin|W|devastating|a grey plain covered with countless small lanterns|[grave] Name, pause, number.
+525|void|W|transitional|five extinguished candles and a sixth, still unlit|[quiet, then lift] Promise kept.
+526|wall_hn|W|establishing|a calendar page reading 1832 above a small crowd at a wall in Hunan|[warm, steady] Last chapter, gentler.
+527|wall_hn|M|humble|{YOUZ} in patched robes standing beside {FATHERZ}|[warm] Plain.
+528|wall_hn|M|comic|{FATHERZ} with sixteen crumpled exam slips sticking out of his sleeve|[amused] Fond.
+529|study_hn|M|comic|{YOUZ} staring at a page with a tiny cloud over his head|[dry] Kind, not cruel.
+530|study_hn|M|comic|{YOUZ} reading by lamplight, a cat asleep from boredom|[patient] Plodding.
+531|wall_hn|C|weary|an old list with no familiar name|[flat] Echo.
+532|wall_hn|C|weary|six lists overlapping, each a different year|[flat] Echo again.
+533|wall_hn|M|humiliating|an examiner pinning an essay on the wall|[wincing] Slow.
+534|wall_hn|W|humiliating|a sniggering crowd around the essay, {YOUZ} behind them|[wincing] Ouch.
+535|wall_hn|C|joyful|{FATHERZ} beaming and pointing at his own name on the list|[delighted] Sudden sunshine.
+536|wall_hn|M|bittersweet|{FATHERZ} fighting a grin next to a crushed {YOUZ}|[tender comic] Lovely and awful.
+537|void|W|pivotal|{YOUZ} at a wall, the shadows of five other figures standing beside him|[slow, intense] The whole film meets here.
+538|wall_hn|C|pivotal|{YOUZ} red-faced as everyone stares|[tight] Close to the skin.
+539|fork|W|pivotal|a dark road curving to the left under a red sky|[low, tempting] Seductive.
+540|fork|W|quiet|{YOUZ} turning right along a plain country lane|[very quiet] Huge pause before "you go home."
+541|study_hn|M|quiet|{YOUZ} at a table with the crumpled essay smoothed flat|[quiet] Domestic.
+542|study_hn|C|humble comic|{YOUZ} tilting his head and wincing at his own essay|[wry] Smile on "They've got a point."
+543|beijing|W|brisk|{YOUZ} arriving at a huge examination hall in Beijing|[brisk] Up and down.
+544|beijing|M|comic|{YOUZ} with an empty purse and a second failed slip|[brisk] Bouncing back.
+545|bookshop|M|longing|{YOUZ} gazing through a bookshop window at a tall set of history books|[longing] Love at first sight.
+546|bookshop|M|comic|{YOUZ} staggering out under a mountain of books in thin summer robes in the snow|[amused] Warm.
+547|study_hn|M|tender|{FATHERZ} looking from the books to a shivering {YOUZ}|[tender] Leave room for his silence.
+548|study_hn|W|patient|{YOUZ} reading as the seasons change in the window|[gruff, then patient] Steady.
+549|void|W|parallel|a split view of {YOUX} rising in golden clouds and {YOUZ} walking to Beijing|[thoughtful] Two roads.
+550|beijing|C|suspenseful|a crowded list, a beam of light moving down the names|[holding breath] Say the name slowly.
+551|beijing|C|joyful|{YOUZ} quietly smiling in front of the wall|[soft joy] Long pause, then a sigh.
+552|void|C|wry|a storybook's "The End" page being turned over|[wry] Reluctant.
+553|battle_qing|W|chaotic|long-haired soldiers pouring down from the hills, imperial banners fleeing|[faster] Back to war.
+554|camp|M|ominous comic|an imperial letter handed to {YOUZG}, who looks behind him|[dry] "Me?"
+555|camp|M|comic|{YOUZG} in ill-fitting armour studying a map upside down|[dry] Gentle.
+556|river_hn|M|dark|{YOUZG} standing on the edge of a boat after a lost battle|[low] Take it seriously.
+557|river_hn|M|dark comic|a soaked secretary hauling a soaked {YOUZG} onto the deck|[relief] Slight absurdity, still human.
+558|camp|M|resolute|{YOUZG} at a table marking corrections on a battle map|[steady] His refrain.
+559|siege_nj|W|relentless|years passing as a trench creeps round a city|[steady] Patient and grim.
+560|siege_nj|M|tense|{ZGQ} beside a tunnel entrance holding a torch|[flat] Quick.
+561|garden|M|solemn|{YOUZG} standing with a lantern in the ruined palace garden|[hushed] Slow approach.
+562|garden|C|solemn|a long shape wrapped in yellow silk, the shadow of {YOUZG} across it|[hushed] Recognition.
+563|void|W|parallel|two young men standing at the same wall, back to back|[quiet] Mirror images.
+564|garden|C|regretful|{YOUZG} with his eyes lowered|[heavy] Honest.
+565|nanjing_fire|W|devastating|a great city on fire at night seen from a river|[grave] No excuses.
+566|nanjing_fire|C|damning|a neat official report on a desk, orange light in the window|[cold] Bureaucratic calm.
+567|nanjing_fire|W|damning|{ZGQ} riding through a smoking gate as people look away|[grave] Finish flat.
+568|void|M|thoughtful|a passed exam and a failed exam weighed evenly on a scale|[direct] The thesis. Clear and slow.
+569|void|W|thoughtful|an exam paper surrounded by much larger shadows of famine and fire|[grave] Even list.
+570|void|M|thoughtful|sleeping emperors on thrones beside drawers full of plans|[grave] Controlled.
+571|void|W|thoughtful|five small figures at a wall, casting gigantic shadows|[slow, sad] Understand them, don't excuse them.
+572|wall_all|W|hopeful|an enormous crowd filling the space before a long wall|[warmer] Turn toward the light.
+573|wall_all|W|hopeful|the same crowd, every face a little different|[warm] Affection.
+574|wall_all|W|timeless|the wall stretching through changing seasons and dynasties|[rolling] Long, gentle line.
+575|tavern_cn|M|comic|a row of failed scholars drinking and grumbling together|[amused] Friendly.
+576|homes|M|warm|a teacher, a doctor, a storyteller and a funny uncle around one dinner table|[warm] Savour "had their dinner."
+577|wall_all|C|wry|an official notice dated 1905 pasted over an old exam list|[wry, then crisp] Quick.
+578|study_hn|M|poignant|an ageing scholar looking up from a wall of books|[poignant] Quiet shock.
+579|study_hn|C|poignant|a brush being laid down beside a dry ink stone|[soft] Slow.
+580|homes|W|kind|a lane at dusk with men walking home, lamps lit in the windows|[kind] Speak to one person.
+581|void|M|kind comic|{YOU} on a bench between a cheerful scholar and an edgy {YOUG}|[kind, then dry] Warm, then wink.
+582|homes|M|warm|{YOU} at a small kitchen table with a hot dinner and a failed exam beside it|[gentle] Four simple steps.
+583|bedroom_now|M|deadpan comic|{GOD} at the foot of a bed at night offering a sword, {YOU} shaking his head under the blanket|[hushed, deadpan] Long pause. Flat, final "Say no."
