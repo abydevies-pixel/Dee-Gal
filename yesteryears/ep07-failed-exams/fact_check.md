@@ -4,15 +4,15 @@ Covers `script.txt` only. The older drafts (`script_v2_full_lives.txt`, `script_
 
 **Method:** web searches, read as summaries. No full article or book was opened, because full pages are blocked in this environment. "Supported" means a search result backed it, not that the original was read.
 
-Estimated runtime: about 70 minutes at 144 words a minute.
+Estimated runtime: about 68 minutes at 144 words a minute.
 
 - 00:00 Intro
 - 01:09 Charles Guiteau
-- 09:59 Gavrilo Princip
-- 20:54 Pol Pot
-- 31:45 Huang Chao
-- 45:31 Hong Xiuquan
-- 62:57 The sixth life
+- 09:37 Gavrilo Princip
+- 20:07 Pol Pot
+- 30:36 Huang Chao
+- 44:22 Hong Xiuquan
+- 61:00 The sixth life
 
 ## Corrected or cut after checking
 - Zeng Guofan: his father PASSED on the same occasion as Zeng's famous sixth failure. Script had him still failing.
@@ -32,12 +32,17 @@ Estimated runtime: about 70 minutes at 144 words a minute.
 - **Hong:** 1837 collapse; golden beard; pamphlet; Confucius punished (a later embellishment); Roberts refused baptism; Bible exams; separated couples; threatened 40 strokes; the 1856 fake punishment used as a trap; "angels more than water"; sweet dew; son's wish to study for the first exam degree; body in yellow silk viewed by Zeng.
 - **Zeng:** six failures and the publicly posted essay; the histories bought with borrowed money and pawned clothes, and his father's reply; jumping in the river after defeat; the sack of Nanjing; brother called "Zeng the Butcher".
 
-## STILL OPEN: find a source or cut
-- Guiteau: the speech reworked from Grant to Garfield; visiting Mrs Garfield with his card.
-- Princip: selling his coat; the "no books" remark in prison; the governor being the intended second target; Serbia losing about one in six people.
-- Pol Pot: "eyes of the pineapple"; asking who could read when schools reopened in 1979; his "didn't understand Marx" remark.
-- Hong: the old woman at the river and the replaced organs; the forty days; throwing his books down and vowing to set his own exams. Check Theodore Hamberg, *The Visions of Hung-Siu-tshuen* (1854, free on HathiTrust), and Jonathan Spence, *God's Chinese Son*.
-- Hong: "twenty thousand" killed in 1856 (one article headline only); correcting the Bible; ashes from a cannon (repeated widely, script says "the story goes").
+## Cut because no source was found
+- Guiteau: the Grant speech swap; the card for Mrs Garfield.
+- Princip: selling his coat; no books in prison; the governor as intended target; Serbia's losses.
+- Pol Pot: the pineapple saying; the 1979 reading teachers; not understanding Marx.
+- Hong: the old woman and the organs; the forty days; the thrown books and vow; twenty thousand killed in 1856; correcting the Bible.
+
+The vision details may be real. Check Theodore Hamberg (1854, HathiTrust) or Jonathan Spence, *God's Chinese Son*, before restoring them from git history.
+
+Hong's ashes and the cannon stay in: search results support it, and the script says "the story goes".
+
+Smaller scene details were not all checked one by one. Anything not listed under "Supported" should be treated as unchecked.
 
 ## Disputed, and worded that way
 - Guangzhou death toll, and whether the massacre happened there at all: one scholar argues it was confused with Yangzhou, and Chinese records don't mention it. The script presents it as an Arab writer's account.
