@@ -1,0 +1,1002 @@
+1|factory_gate|W|warm, everyday|It's a Friday afternoon in 1950. The narrator is 25 years old.
+2|factory_gate|M|warm, everyday|The narrator live in a small town in Ohio,
+3|factory_gate|C|warm, everyday|And the whistle at the factory where the narrator
+4|factory_gate|M|warm, everyday|Work has just blown at five o'clock sharp.
+5|pay_window|W|satisfied|The narrator line up with the other men at a small window,
+6|pay_window|M|satisfied|And a woman in glasses hands him a brown paper envelope.
+7|pay_window|C|satisfied|Inside is his pay for the week. Cash. About sixty dollars.
+8|town_street|W|content|The narrator fold the envelope, put it in his jacket pocket,
+9|town_street|M|content|And walk home.
+10|town_street|W|curious|Now, sixty dollars might not sound like much.
+11|town_street|C|curious|But in 1950, it goes a very long way.
+12|town_street|C|curious|To understand just how far, let's follow that envelope.
+13|corner_store|W|cheerful|First stop, the corner store.
+14|corner_store|W|cheerful, thrifty|The narrator buy a bottle of Coca-Cola for a nickel. Five cents.
+15|corner_store|M|cheerful, thrifty|A candy bar costs the same. A newspaper costs a few pennies.
+16|corner_store|C|cheerful, thrifty|The narrator buy two candy bars for the kids, a paper for himself,
+17|corner_store|M|cheerful, thrifty|And a packet of gum for his wife.
+18|corner_store|M|cheerful, thrifty|The narrator hand over a single dollar bill,
+19|corner_store|C|cheerful, thrifty|And the store owner gives him back most of it.
+20|gas_station|W|cheerful|Second stop, the gas station.
+21|gas_station|W|nostalgic, amused|A man in a clean uniform and a little cap
+22|gas_station|M|nostalgic, amused|Comes running out before the narrator has even stopped the car.
+23|gas_station|C|nostalgic, amused|He fills his tank. He checks his oil. He washes his windshield.
+24|gas_station|M|nostalgic, amused|He checks the air in his tyres. The narrator never leave his seat.
+25|gas_station|C|nostalgic, amused|A gallon of gas costs about twenty-seven cents.
+26|gas_station|C|nostalgic, amused|The narrator fill the whole tank for less than five dollars,
+27|gas_station|M|nostalgic, amused|The narrator looking straight at the camera and speaking warmly to the viewer as he says "and he says, thank you for your business, sir."
+28|grocery|W|cozy|On Saturday morning, his wife and the narrator go grocery shopping.
+29|grocery|W|thrifty, cozy|She has a list written on the back of an envelope.
+30|grocery|C|thrifty, cozy|A loaf of bread, fourteen cents. A dozen eggs, about sixty cents.
+31|grocery|C|thrifty, cozy|A pound of hamburger, around fifty cents.
+32|grocery|C|thrifty, cozy|A gallon of milk, about eighty cents,
+33|grocery|M|thrifty, cozy|Though most weeks the milkman brings it
+34|grocery|C|thrifty, cozy|Straight to his door in glass bottles. A whole chicken. Potatoes. Coffee.
+35|grocery|M|thrifty, cozy|Flour. Sugar. Cans of soup. A box of cereal for the kids.
+36|grocery|W|satisfied|The narrator load the car with enough food to
+37|grocery|M|satisfied|Feed a family of four for a week.
+38|grocery|C|satisfied|The bill comes to about fifteen dollars.
+39|movies|W|romantic-nostalgic, light|On Saturday night, the narrator take his wife to the movies.
+40|movies|C|romantic-nostalgic, light|The tickets cost less than fifty cents each. Popcorn is a dime.
+41|kitchen|W|satisfied|And there's still money left in the envelope.
+42|kitchen|W|proud|The narrator looking straight at the camera and speaking warmly to the viewer as he says "Here's the part that would shock you the most,"
+43|kitchen|C|proud|The narrator looking straight at the camera and speaking warmly to the viewer as he says "if you're listening in 2026."
+44|kitchen|C|proud|The narrator looking straight at the camera and speaking warmly to the viewer as he says "I am the only one in my house who works for money."
+45|kitchen|M|proud|The narrator looking straight at the camera and speaking warmly to the viewer as he says "Just me. One job. One paycheck."
+46|home_ext|W|abundant|And that one paycheck pays for everything. The house payment. The car.
+47|home_ext|M|abundant|The food. The electricity. The doctor when the kids get sick.
+48|home_ext|C|abundant|Clothes for school. Birthday presents.
+49|home_ext|M|abundant|A week at a lake cabin every summer.
+50|kitchen|W|homely|His wife stays home with the children.
+51|kitchen|C|homely|That's her choice, and it's the choice most women make in 1950,
+52|kitchen|C|homely|Because most families can afford it.
+53|kitchen|M|homely|Nobody on his street works two jobs.
+54|kitchen|M|homely|Nobody takes a night shift just to cover the rent.
+55|kitchen|W|organised|At home, his wife keeps the family's
+56|kitchen|M|organised|Money in envelopes in the kitchen drawer.
+57|kitchen|C|organised|One envelope for the house payment. One for food. One for bills.
+58|kitchen|M|organised|One for savings.
+59|kitchen|M|organised|Every Friday, the narrator hand her his pay, and she divides it up,
+60|kitchen|C|organised|Envelope by envelope.
+61|kitchen|W|quietly proud|At the end of the month,
+62|kitchen|M|quietly proud|There's almost always something left in the savings envelope.
+63|bank|W|prudent|When there's enough,
+64|bank|M|prudent|She walks to the bank and puts it into a savings account.
+65|bank|C|prudent|Or she buys a savings bond for the kids. Twenty-five dollars now,
+66|bank|M|prudent|And the government promises to pay us back more in ten years.
+67|town_street|W|old-fashioned|There are almost no credit cards.
+68|town_street|C|old-fashioned|The very first one, the Diners Club card, only appears in 1950,
+69|town_street|C|old-fashioned|And it's for rich businessmen eating in fancy restaurants.
+70|town_street|M|old-fashioned|Normal families don't borrow money to buy things.
+71|town_street|M|old-fashioned|If the narrator and his wife want something big, the narrator and his wife save up for it.
+72|town_street|C|old-fashioned|Or the narrator and his wife use layaway.
+73|town_street|M|old-fashioned|The narrator and his wife pay the store a little bit every week,
+74|town_street|M|old-fashioned|And when it's fully paid for, the narrator and his wife take it home.
+75|living|W|cozy|When the narrator and his wife want a new coat,
+76|living|M|cozy|Or a new toy for his son, the narrator and his wife open the Sears catalogue.
+77|living|C|cozy|It's as thick as a telephone book. It has everything. Clothes. Tools.
+78|living|M|cozy|Furniture. Toys. Bicycles. The narrator and his wife fill in the order form, mail it,
+79|living|M|cozy|And a few weeks later, a package arrives at their door.
+80|christmas|W|magical|At Christmas in 1951,
+81|christmas|M|magical|The narrator open the savings envelope and count it at
+82|christmas|C|magical|The kitchen table after the kids are asleep. There's enough.
+83|christmas|M|magical|On Christmas morning, Tommy finds a red bicycle under the tree
+84|christmas|M|magical|With a big bow on the handlebars.
+85|christmas|C|magical|Susie gets a doll with a real porcelain face
+86|christmas|M|magical|And a little stroller to push it in.
+87|christmas|M|magical|His wife gets a new winter coat she's
+88|christmas|C|magical|Been admiring in a shop window for months.
+89|christmas|M|magical|And nobody had to borrow a single cent.
+90|town_street_winter|W|joyful|Tommy rides the bike up and down the frozen street in
+91|town_street_winter|M|joyful|His pyjamas until his mother drags him inside for breakfast.
+92|corner_store|W|steady|Prices barely change from year to year.
+93|corner_store|C|steady|A candy bar costs a nickel in 1950,
+94|corner_store|C|steady|And it still costs a nickel years later.
+95|corner_store|M|steady|The narrator can plan his life, because the narrator know what things will cost.
+96|car_lot|W|impressed|And a brand new car? About fifteen hundred dollars.
+97|car_lot|M|impressed|About half of what the narrator earn in a year.
+98|modern2026|W|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "I hear that now, in 2026, a new car often"
+99|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "costs close to a full year's pay, or more."
+100|modern2026|C|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "That a week of groceries for a"
+101|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "family can cost a whole day's wages."
+102|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "And that in most families, both parents work full time,"
+103|modern2026|C|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "and many still struggle to save anything at all."
+104|home_ext|W|humble|In 1950, the narrator don't think the narrator is rich. The narrator is not.
+105|home_ext|M|humble|The narrator live in a small house. The narrator drive a normal car.
+106|home_ext|C|humble|The narrator eat meatloaf on Tuesdays.
+107|bedroom_night|W|peaceful|But the narrator never lie awake at night
+108|bedroom_night|M|peaceful|Wondering how the narrator will pay the bills.
+109|home_ext|W|content|The narrator is normal. And in 1950, normal is enough.
+110|train_1946|W|reflective, moving|Let's go back a few years,
+111|train_1946|C|reflective, moving|To the week the narrator came home from the war. The narrator was 21.
+112|train_1946|C|reflective, moving|The narrator had spent three years in France and Germany,
+113|train_1946|M|reflective, moving|And the narrator had seen things the narrator will never talk about,
+114|train_1946|M|reflective, moving|Not even to his own children.
+115|train_1946|W|uncertain|In 1946, millions of young men are
+116|train_1946|M|uncertain|Returning home at the same time. Everyone wonders the same thing.
+117|train_1946|C|uncertain|Will there be enough jobs?
+118|factory_gate|W|reassured|There are more than enough.
+119|factory_line|W|booming|America is booming. Factories that built tanks and planes during
+120|factory_line|M|booming|The war are now building cars, refrigerators, washing machines, and televisions.
+121|factory_line|C|booming|And everybody wants them.
+122|factory_line|M|booming|After years of war and rationing, people have saved money,
+123|factory_line|M|booming|And they're ready to spend it.
+124|factory_office|W|simple, brisk|Two weeks after the narrator get home,
+125|factory_office|M|simple, brisk|His uncle takes him to the car
+126|factory_office|C|simple, brisk|Parts factory on the edge of town. The narrator walk into the office.
+127|factory_office|M|simple, brisk|A man in a short-sleeved shirt shakes his hand,
+128|factory_office|M|simple, brisk|Asks if the narrator served, asks if the narrator can start Monday.
+129|factory_office|W|amused|That's it. That's the whole interview.
+130|factory_office|W|matter-of-fact|No resume. No application form online. No five rounds of interviews.
+131|factory_office|M|matter-of-fact|A firm handshake, a clean shirt, and a willingness to work.
+132|factory_office|C|matter-of-fact|That's all it takes.
+133|factory_line|W|plain|The narrator didn't go to college. Most people didn't.
+134|factory_line|C|plain|In 1950, only about one in three Americans has even finished high
+135|factory_line|C|plain|School, and fewer than one in ten has a college degree.
+136|factory_line|M|plain|The narrator don't need one.
+137|factory_line|M|plain|The factory will teach him everything the narrator need to know.
+138|college|W|informative|Now, the narrator could have gone to college.
+139|college|M|informative|Because the narrator served in the war,
+140|college|C|informative|The government offers to pay for it.
+141|college|M|informative|It's part of a new law called the G.the narrator. Bill.
+142|college|M|informative|It pays for tuition, books,
+143|college|C|informative|And even gives him money to live on while the narrator study.
+144|college|M|informative|Millions of veterans take the offer.
+145|college|M|informative|His friend from the army becomes an engineer.
+146|college|C|informative|His cousin becomes a teacher.
+147|factory_gate|W|decisive|But the narrator have a girl the narrator want to marry,
+148|factory_gate|M|decisive|And the narrator want to start earning. So the narrator take the factory job.
+149|factory_line|W|introduction|On his first day,
+150|factory_line|M|introduction|The narrator is put on the assembly line next to a man named Frank.
+151|factory_line|W|affectionate|Frank is about fifty.
+152|factory_line|M|affectionate|He has a grey crew cut, forearms like tree trunks,
+153|factory_line|C|affectionate|And a laugh you can hear over the machines.
+154|factory_line|M|affectionate|He's worked at the factory for twenty-two years.
+155|factory_line|M|affectionate|He never finished high school. And yet, Frank owns a house.
+156|factory_line|C|affectionate|Two cars. A little fishing boat. He's putting his daughter through college.
+157|factory_break|W|curious|On his lunch break, sitting on an upturned crate,
+158|factory_break|M|curious|The narrator ask him how he did it.
+159|factory_break|W|amused|Frank just shrugs and takes a bite of his sandwich.
+160|factory_break|W|wise|You show up, kid, he says. You just keep showing up.
+161|factory_line|W|proud|That's how it works in the 1950s.
+162|factory_line|M|proud|The narrator looking straight at the camera and speaking warmly to the viewer as he says "You get a job, you work hard,"
+163|factory_line|C|proud|The narrator looking straight at the camera and speaking warmly to the viewer as he says "and the company takes care of you."
+164|factory_line|W|steady|Once the narrator is hired, the narrator is expected to stay.
+165|factory_line|M|steady|Many men work for the same company for twenty, thirty,
+166|factory_line|C|steady|Even forty years.
+167|factory_line|M|steady|Some families have three generations working at the same factory.
+168|factory_line|M|steady|Grandfather, father, and son, all punching the same clock.
+169|factory_line|W|grateful|And the company rewards that loyalty. It pays for his health insurance.
+170|factory_line|M|grateful|When the narrator get sick, the narrator still get paid.
+171|factory_line|C|grateful|Every summer, the narrator get a paid vacation. And when the narrator finally retire,
+172|factory_line|M|grateful|The company will send him a pension check every
+173|factory_line|M|grateful|Single month for the rest of his life.
+174|factory_line|C|grateful|The narrator never have to worry about saving for retirement on his own.
+175|factory_line|M|grateful|It's taken care of.
+176|union_hall|W|proud|About one in three workers in America belongs to a union,
+177|union_hall|M|proud|And his factory is a union shop. Every few years,
+178|union_hall|C|proud|The union sits down with the company and negotiates a new contract.
+179|union_hall|M|proud|Every time, his pay goes up. His benefits get better.
+180|union_hall|M|proud|His hours stay the same.
+181|factory_gate|W|relaxed|The narrator work forty hours a week. Monday to Friday.
+182|factory_gate|M|relaxed|Eight hours a day.
+183|factory_gate|C|relaxed|When the whistle blows at five, the narrator go home.
+184|factory_gate|M|relaxed|Nobody calls him in the evening. Nobody sends him messages at midnight.
+185|factory_gate|M|relaxed|There are no emails, no work phones,
+186|factory_gate|C|relaxed|No checking in from the beach.
+187|factory_gate|M|relaxed|When the narrator leave the factory, work stays at the factory.
+188|factory_line|W|cheerful|If the factory needs extra help, the narrator can work overtime on Saturday,
+189|factory_line|M|cheerful|And the narrator get paid time and a half.
+190|factory_line|C|cheerful|Most months, the narrator say yes. That's the money for the lake cabin.
+191|town_street|W|secure|Unemployment in the 1950s is low. In some years,
+192|town_street|M|secure|Only about three out of every hundred workers can't find a job.
+193|town_street|C|secure|If a man gets laid off,
+194|town_street|M|secure|He can usually find another job within weeks. Sometimes days.
+195|office_downtown|W|bustling|And it's not just factories. Offices are growing fast, too.
+196|office_downtown|M|bustling|Companies need clerks, typists, salesmen, managers. Department stores need clerks.
+197|office_downtown|C|bustling|Banks need tellers. New towns need teachers, mailmen, policemen, nurses.
+198|office_downtown|M|bustling|His sister gets a job as a
+199|office_downtown|M|bustling|Secretary at an insurance company downtown,
+200|office_downtown|C|bustling|Typing letters on a big black typewriter.
+201|soda_fountain|W|youthful|Teenagers work, too. His nephew pumps gas every summer.
+202|soda_fountain|M|youthful|His neighbour's daughter works behind the counter at the soda fountain,
+203|soda_fountain|C|youthful|Making milkshakes and banana splits.
+204|soda_fountain|M|youthful|They save their money for cars and college.
+205|company_picnic|W|joyful|Every year, the company holds a summer picnic for
+206|company_picnic|M|joyful|All the workers and their families.
+207|company_picnic|C|joyful|There are hot dogs and potato salad, a three-legged race,
+208|company_picnic|M|joyful|A pie-eating contest.
+209|company_picnic|M|joyful|The boss himself stands behind the grill, flipping burgers in an apron.
+210|company_picnic|C|joyful|He knows his name. He knows his wife's name.
+211|company_picnic|M|joyful|He asks how his kids are doing.
+212|modern2026|W|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "I hear that now, in 2026, people change jobs every few years,"
+213|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "and some change careers several times."
+214|modern2026|C|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "That a college degree often comes with"
+215|modern2026|C|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "tens of thousands of dollars in debt."
+216|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "That pensions are rare, many jobs don't include health insurance,"
+217|modern2026|C|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "and work follows people home on their phones."
+218|home_ext|W|calm|In 1950, the narrator don't update his resume.
+219|home_ext|M|calm|The narrator don't scroll job websites late at night.
+220|home_ext|C|calm|The narrator don't worry that a machine or a computer will replace him.
+221|factory_gate|W|simple|The narrator just show up.
+222|factory_gate|W|steady|Work is steady. Work is simple. Work is safe.
+223|inlaws|W|reflective|When the narrator first get married, in 1947, the narrator don't have a house.
+224|inlaws|M|reflective|Almost nobody his age does.
+225|town_street|W|informative|During the war, hardly any new homes were built.
+226|town_street|M|informative|Now, millions of soldiers are coming home, getting married, and starting families,
+227|town_street|C|informative|All at the same time. There's nowhere for them to live.
+228|inlaws|W|cramped|So, like millions of other young couples,
+229|inlaws|M|cramped|The narrator and his wife move in with his wife's parents.
+230|inlaws|W|comic|The narrator sleep in her old bedroom,
+231|inlaws|M|comic|With her childhood dolls still lined up on the shelf.
+232|inlaws|C|comic|Her father snores so loudly the narrator can hear it through the wall.
+233|inlaws|M|comic|Her mother checks what time the narrator and his wife come home.
+234|inlaws|M|comic|Every morning, the narrator wait in line for the one bathroom.
+235|inlaws|W|yearning|The narrator love them. But the narrator and his wife need their own place.
+236|kitchen_inlaws|W|hopeful|Then, in 1949, his wife shows him an advertisement in the newspaper.
+237|newspaper|W|exciting|Brand new homes. Just outside of town. No money down for veterans.
+238|car_road|W|anticipation|That Sunday, the narrator and his wife drive out to take a look.
+239|construction|W|amazed|A year ago, the land was a potato farm.
+240|construction|M|amazed|Now, as far as the narrator can see,
+241|construction|C|amazed|There are rows and rows of small new houses. Some are finished.
+242|construction|M|amazed|Some are just wooden frames.
+243|construction|M|amazed|Trucks are driving in and out, carrying lumber, bricks and pipes.
+244|construction|C|amazed|There are men everywhere, hammering, painting, laying sidewalks.
+245|construction|W|industrious|The builders have turned house-building into an assembly line,
+246|construction|M|industrious|Just like his factory. One team pours the concrete.
+247|construction|C|industrious|The next team builds the walls. The next team does the roof.
+248|construction|M|industrious|Then the plumbers, the electricians, the painters.
+249|construction|M|industrious|In the most famous of these new towns,
+250|construction|C|industrious|A place called Levittown in New York,
+251|construction|M|industrious|The builders are finishing a new house every sixteen minutes.
+252|construction|W|wonder|This new kind of neighbourhood has a name. A suburb.
+253|model_home|W|hopeful|A salesman in a straw hat shows him around the model home.
+254|model_home|W|delighted|It's small. Two bedrooms. One bathroom.
+255|model_home|M|delighted|A living room with a big window.
+256|model_home|C|delighted|A kitchen with a brand new refrigerator and a stove already installed.
+257|model_home|M|delighted|A little attic the narrator and his wife could turn into a third bedroom one day.
+258|model_home|M|delighted|A lawn in the front,
+259|model_home|C|delighted|And a yard in the back big enough for a swing set.
+260|model_home|W|overjoyed|To his wife and him, it looks like a palace.
+261|model_home|W|suspense|Then the salesman tells him the price.
+262|model_home|C|suspense|About seven thousand, five hundred dollars.
+263|model_home|W|calculating|The narrator do the maths in his head.
+264|model_home|C|calculating|The narrator earn about three thousand dollars a year.
+265|model_home|C|calculating|That means the whole house costs about two
+266|model_home|M|calculating|And a half years of his pay.
+267|model_home|W|triumphant|Not ten years. Not twenty. Two and a half.
+268|bank|W|grateful|And because the narrator served in the war, the G.the narrator.
+269|bank|M|grateful|Bill helps him again. The government guarantees his home loan,
+270|bank|C|grateful|So the bank will lend him the money with almost nothing down.
+271|bank|C|grateful|His monthly payment will be about sixty dollars.
+272|bank|M|grateful|That's less than a lot of people pay
+273|bank|C|grateful|To rent a cramped apartment in the city.
+274|bank|W|emotional|The narrator sign the papers that afternoon.
+275|bank|M|emotional|His wife's hand is shaking so much
+276|bank|C|emotional|She can barely write her name.
+277|home_ext|W|joyful|Three months later, the narrator get the keys.
+278|truck|W|humble|The narrator drive out on a sunny Saturday with everything the narrator and his wife
+279|truck|M|humble|Own packed into the back of a borrowed truck. A bed.
+280|truck|C|humble|A kitchen table. Four chairs.
+281|truck|M|humble|A box of dishes that were a wedding present. A radio.
+282|truck|M|humble|His wife's sewing machine.
+283|truck|W|amused|That's it. That's everything.
+284|kitchen_empty|W|tender|The house is so empty their voices echo.
+285|kitchen_empty|M|tender|That first night, the narrator and his wife don't even have a sofa.
+286|kitchen_empty|C|tender|So his wife and the narrator sit on
+287|kitchen_empty|M|tender|The kitchen floor with the windows open, eating sandwiches off a plate,
+288|kitchen_empty|M|tender|Listening to the crickets in the brand new lawn.
+289|kitchen_empty|W|tender|She leans her head on his shoulder and says, this is ours.
+290|home_ext|W|proud, moved|His parents never owned a home. They rented their whole lives.
+291|home_ext|M|proud, moved|His grandparents lived in a crowded apartment above a shop.
+292|home_ext|C|proud, moved|And here the narrator am, 24 years old,
+293|home_ext|M|proud, moved|A factory worker with no college degree, and the narrator own a house.
+294|suburb_street|W|community|Within weeks, the street fills up. Every house gets a new family.
+295|suburb_street|M|community|And they're all just like him. Young veterans. Young wives.
+296|suburb_street|C|community|Babies on the way. Everybody is starting from scratch, together.
+297|suburb_street|W|cooperative|On weekends, the whole street works on their houses.
+298|suburb_street|M|cooperative|The narrator plant a tree in the front yard. The narrator build a fence.
+299|suburb_street|C|cooperative|The narrator help his neighbour paint his garage,
+300|suburb_street|M|cooperative|And he helps him lay a path to his front door.
+301|suburb_street|M|cooperative|Nobody hires anyone. The narrator and his wife all just help each other.
+302|home_ext|W|industrious|Over the next few years,
+303|home_ext|M|industrious|The narrator turn the attic into a bedroom for the kids.
+304|home_ext|C|industrious|The narrator build a little patio out back with his own hands.
+305|home_ext|M|industrious|The narrator plant roses along the fence for his wife.
+306|kitchen|W|nostalgic|And slowly, the house fills up. Furniture. Toys. Pictures on the walls.
+307|kitchen|M|nostalgic|Pencil marks on the kitchen doorframe,
+308|kitchen|C|nostalgic|Showing how tall the kids are getting.
+309|suburb_street|W|informative|By 1960, about six out of every
+310|suburb_street|M|informative|Ten American families own their home. More than ever before in history.
+311|kitchen|W|hopeful|And there's one more thing.
+312|kitchen|C|hopeful|A home loan in the 1950s usually lasts twenty or twenty-five years.
+313|kitchen|C|hopeful|So if the narrator keep paying,
+314|kitchen|M|hopeful|By the time the narrator is in his late forties,
+315|kitchen|M|hopeful|The house will be completely paid off. No more payments. Ever.
+316|kitchen|C|hopeful|The narrator will own it outright, before his kids have even finished college.
+317|kitchen|W|tender, proud|His wife has already decided what she'll do on that day.
+318|kitchen|M|tender, proud|She's going to frame the last payment
+319|kitchen|C|tender, proud|Slip and hang it in the kitchen,
+320|kitchen|M|tender, proud|Right next to the pencil marks on the doorframe.
+321|modern2026|W|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "I hear that now, in 2026, in many parts of America,"
+322|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "a house costs five, six,"
+323|modern2026|C|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "even seven years of an average family's income."
+324|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "That many young people can't buy their first home until their thirties,"
+325|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "if they can buy one at all,"
+326|modern2026|C|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "and that rent takes a huge part of every paycheck."
+327|suburb_street|W|proud|In 1950, a young man with a high school diploma and a
+328|suburb_street|C|proud|Factory job can buy a house before his 26th birthday.
+329|home_ext|W|proud|His parents never owned a home. The narrator own one at 24.
+330|townhall|W|romantic-nostalgic|The narrator meet his wife at a dance, in the summer of 1946.
+331|townhall|W|lively|It's at the town hall, on a warm Saturday night.
+332|townhall|M|lively|There's a band playing swing music. Paper lanterns hang from the ceiling.
+333|townhall|C|lively|Half the young men in the room
+334|townhall|M|lively|Are still wearing their army uniforms,
+335|townhall|M|lively|Because they don't own any other nice clothes.
+336|townhall|W|charmed|She's standing by the punch bowl with her friends, laughing at something.
+337|townhall|M|charmed|She has a blue dress and a ribbon in her hair.
+338|townhall|C|charmed|The narrator watch her for twenty minutes before the narrator finally
+339|townhall|M|charmed|Find the courage to ask her to dance.
+340|townhall|W|comic|The narrator is a terrible dancer. The narrator step on her feet three times.
+341|townhall|M|comic|She laughs and tells him to keep trying.
+342|townhall|W|hopeful|The narrator ask if the narrator can see her again. She says yes.
+343|living|W|wry|In the 1950s, dating has rules.
+344|inlaws_porch|W|comic, nervous|The narrator call her on the telephone in
+345|inlaws_porch|M|comic, nervous|The hallway of her parents' house, knowing her whole family is listening.
+346|inlaws_porch|C|comic, nervous|On his first date, the narrator pick her up at the front door,
+347|inlaws_porch|M|comic, nervous|And the narrator shake her father's hand.
+348|inlaws_porch|M|comic, nervous|He looks him up and down, asks where the narrator work,
+349|inlaws_porch|C|comic, nervous|And tells him to have her home by ten o'clock.
+350|soda_fountain|W|sweet|The narrator take her to a soda fountain,
+351|soda_fountain|M|sweet|And the narrator and his wife share a chocolate milkshake with two straws.
+352|soda_fountain|C|sweet|The next week, the narrator take her to the drive-in movie theatre.
+353|soda_fountain|M|sweet|The week after, the narrator and his wife go roller skating,
+354|soda_fountain|M|sweet|And she holds his arm so she doesn't fall.
+355|inlaws_porch|W|tender|Six months later, the narrator ask her father for permission to marry her.
+356|inlaws_porch|M|tender|Then the narrator get down on one knee on her front porch,
+357|inlaws_porch|C|tender|With a small ring the narrator saved for months to buy.
+358|inlaws_porch|W|joyful|She says yes before the narrator has even finished the question.
+359|church|W|celebratory|The narrator and his wife get married in 1947, in the church where she was baptised.
+360|church|M|celebratory|The whole town comes. Her mother cries. His mother cries.
+361|church|C|celebratory|His father gives a speech that's much too long.
+362|church|M|celebratory|There's cake and punch in the church basement,
+363|church|M|celebratory|And a band plays the same song the narrator and his wife first danced to.
+364|niagara|W|joyful|For their honeymoon, the narrator and his wife take a train to Niagara Falls,
+365|niagara|M|joyful|Like almost every young couple in America.
+366|niagara|C|joyful|The narrator and his wife stand at the railing in raincoats, getting soaked by the spray,
+367|niagara|M|joyful|Laughing like children.
+368|niagara|W|simple|The narrator is 22. She's 20.
+369|town_street|W|informative|In 1950, that's completely normal. The average man marries at around 23.
+370|town_street|C|informative|The average woman, around 20. Nobody thinks it's too young.
+371|town_street|C|informative|The narrator and his wife don't wait until the narrator and his wife have everything figured out.
+372|town_street|M|informative|The narrator and his wife figure it out together.
+373|church|W|sincere|And most marriages last. In the 1950s, divorce is rare,
+374|church|M|sincere|And many people think of marriage as a promise for life.
+375|church|C|sincere|When couples have problems, they don't give up easily. Their families help.
+376|church|M|sincere|Their church helps. Their neighbours help.
+377|kitchen|W|proud|His son is born in 1948. His daughter in 1950.
+378|kitchen|C|proud|And a second son in 1953.
+379|suburb_street|W|boom|The narrator is not special.
+380|suburb_street|M|boom|Every couple on his street has two, three, four kids.
+381|suburb_street|C|boom|Between 1946 and 1964, around seventy-six million babies are born in America.
+382|suburb_street|M|boom|More than ever before. The newspapers call it the Baby Boom.
+383|kitchen|W|affectionate|In his house, everyone has a role.
+384|kitchen|M|affectionate|His wife runs the home like a general.
+385|kitchen|C|affectionate|She cooks, she cleans, she manages the money,
+386|kitchen|M|affectionate|She knows where everything is and when every school play is happening.
+387|kitchen|M|affectionate|The narrator go to work, the narrator mow the lawn, the narrator fix whatever breaks,
+388|kitchen|C|affectionate|And the narrator carve the turkey at Thanksgiving.
+389|kitchen|W|reflective|Not every couple wants it that way.
+390|kitchen|M|reflective|But most of the women on his street
+391|kitchen|C|reflective|Wouldn't trade places with their own mothers,
+392|kitchen|M|reflective|Who scrubbed laundry by hand and worried about money every single day.
+393|dining|W|warm, comic|Every evening at six o'clock, the family sits down to dinner together.
+394|dining|M|warm, comic|Meatloaf. Pot roast. Fried chicken. Tuna casserole on Fridays. No television.
+395|dining|C|warm, comic|No phones. Just the five of us, talking about their day.
+396|dining|M|warm, comic|The kids tell him about school. The narrator tell them about Frank,
+397|dining|M|warm, comic|Who fell asleep on his lunch break and
+398|dining|C|warm, comic|Got his tie glued to the bench.
+399|porch|W|tender|After dinner, his wife and the narrator sit on the front porch
+400|porch|M|tender|While the kids chase fireflies in the yard.
+401|porch|C|tender|The narrator and his wife talk about the future. The kids' college. A bigger car.
+402|porch|M|tender|A trip to the ocean one day.
+403|townhall|W|nostalgic|On his tenth wedding anniversary, in 1957,
+404|townhall|M|nostalgic|The narrator take her back to the same
+405|townhall|C|nostalgic|Town hall where the narrator and his wife first met. It's a Saturday night dance again.
+406|townhall|M|nostalgic|The band even plays the same song.
+407|townhall|W|comic|The narrator is still a terrible dancer. The narrator still step on her feet.
+408|townhall|W|tender|She still laughs and tells him to keep trying.
+409|kitchen|W|honest, affectionate|Life isn't perfect. The narrator and his wife argue about money sometimes.
+410|kitchen|M|honest, affectionate|The narrator and his wife argue about her mother, quite a lot.
+411|kitchen|C|honest, affectionate|But at the end of every day, the narrator and his wife're on the same side.
+412|porch|W|content|It feels like a team.
+413|world_map|W|grave|In the summer of 1950,
+414|world_map|M|grave|A war breaks out on the other side of the world,
+415|world_map|C|grave|In a country called Korea.
+416|train_station|W|tearful|America sends soldiers to help.
+417|train_station|C|tearful|One of them is his younger cousin, Billy. He's only 19.
+418|train_station|C|tearful|His whole family goes to the train station to see him off,
+419|train_station|M|tearful|And the narrator remember his own mother crying
+420|train_station|M|tearful|On a platform four years earlier.
+421|kitchen|W|anxious, relieved|For three years, the narrator read the newspaper every morning,
+422|kitchen|C|anxious, relieved|Afraid to see his name. In 1953, the fighting stops.
+423|kitchen|C|anxious, relieved|Billy comes home. He's thinner and quieter than before, but he's home.
+424|classroom|W|tense|The war in Korea is a reminder that
+425|classroom|M|tense|The world is still a dangerous place.
+426|classroom|C|tense|America and the Soviet Union are locked in a long,
+427|classroom|M|tense|Tense standoff called the Cold War. Both sides have nuclear bombs.
+428|classroom|M|tense|At school, his kids practise hiding under
+429|classroom|C|tense|Their desks in case of an attack.
+430|town_street|W|curious|The narrator looking straight at the camera and speaking warmly to the viewer as he says "But at home, something else is happening."
+431|town_street|C|curious|The narrator looking straight at the camera and speaking warmly to the viewer as he says "Something that might seem strange to you, in 2026."
+432|town_street|W|sincere|People trust their leaders.
+433|tv_news|W|hopeful|In 1952, America chooses a new president. His name is Dwight D.
+434|tv_news|M|hopeful|Eisenhower, but everyone calls him Ike.
+435|tv_news|W|admiring|The narrator know who Ike is. Everyone does. During the war,
+436|tv_news|M|admiring|He was the general in charge of the D-Day invasion,
+437|tv_news|C|admiring|When thousands of Allied soldiers stormed the beaches of France.
+438|tv_news|M|admiring|To the men who fought in Europe, men like him,
+439|tv_news|M|admiring|Ike is a hero.
+440|rally|W|warm|He's calm. He's steady. He has a big, warm smile.
+441|rally|M|warm|He talks like a normal person.
+442|rally|C|warm|All over the country, people wear buttons that say, the narrator Like Ike.
+443|town_street|W|proud|The narrator vote for him. So does most of his street.
+444|living|W|exciting|And for the first time, the narrator watch the political conventions on television.
+445|living|M|exciting|The whole family gathers around the new set in the
+446|living|C|exciting|Living room to watch men in suits give speeches,
+447|living|M|exciting|And crowds wave signs and balloons.
+448|tv_news|W|triumphant|Ike wins easily. Four years later, he wins again.
+449|town_street|W|informative|In the late 1950s,
+450|town_street|M|informative|When people are asked if they trust the government in
+451|town_street|C|informative|Washington to do what is right most of the time,
+452|town_street|M|informative|About three out of every four Americans say yes.
+453|modern2026|W|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "I hear that now, in 2026,"
+454|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "that number is closer to one in five."
+455|highway|W|building|And Ike does something that will change his life,
+456|highway|M|building|And the whole country, forever.
+457|highway|W|informative|During the war, he saw the German autobahns, wide,
+458|highway|M|informative|Fast roads that could move an army
+459|highway|C|informative|Across the country in a day.
+460|highway|M|informative|He wants America to have something even better.
+461|highway|W|grand|In 1956, he signs a law to build the Interstate Highway System.
+462|highway|M|grand|More than forty thousand miles of smooth, fast, divided highways,
+463|highway|C|grand|Stretching from coast to coast, connecting every major city in America.
+464|highway|W|awe|It's one of the biggest building projects in human history.
+465|highway|M|awe|And suddenly, the whole country opens up.
+466|car_road|W|freedom|The narrator can drive to the ocean for a vacation.
+467|car_road|M|freedom|The narrator can visit his wife's sister three
+468|car_road|C|freedom|States away in a single day.
+469|car_road|M|freedom|Trucks can carry goods from one side of the
+470|car_road|M|freedom|Country to the other in a few days. New towns, new businesses,
+471|car_road|C|freedom|And new jobs spring up along every new road.
+472|tv_news|W|wry|Of course, politics still has arguments.
+473|tv_news|M|wry|Democrats and Republicans still disagree about taxes, about unions, about foreign policy.
+474|tv_news|C|wry|There are scandals and shouting matches in Congress.
+475|tv_news|W|trusting|But most people believe their leaders, on both sides,
+476|tv_news|M|trusting|Want what's best for the country.
+477|tv_news|C|trusting|Many big laws are passed with votes from both parties.
+478|polling|W|civic|On election day,
+479|polling|M|civic|The narrator walk to the elementary school with his neighbours to vote.
+480|polling|C|civic|The narrator stand in line, the narrator chat about baseball and the weather.
+481|polling|M|civic|The narrator cast his vote in a little booth with a curtain,
+482|polling|M|civic|And the narrator walk home.
+483|backyard_bbq|W|friendly|Some of his neighbours voted the other way.
+484|backyard_bbq|M|friendly|The narrator still invite them over for a barbecue on Saturday.
+485|backyard_bbq|C|friendly|Nobody stops speaking to anybody over an election.
+486|living|W|calm|The news comes on television once in the evening, for fifteen minutes.
+487|living|M|calm|A calm man in a suit reads the day's headlines.
+488|living|C|calm|Then the show is over,
+489|living|M|calm|And the family goes back to their evening.
+490|living|W|calm|The narrator looking straight at the camera and speaking warmly to the viewer as he says "Nobody carries the news around in their pocket."
+491|living|M|calm|The narrator looking straight at the camera and speaking warmly to the viewer as he says "There's no endless stream of arguments, outrage, and breaking alerts."
+492|living|C|calm|The narrator looking straight at the camera and speaking warmly to the viewer as he says "There's the morning newspaper, the evening news, and the radio."
+493|bedroom_night|W|peaceful|When the narrator go to bed at night,
+494|bedroom_night|M|peaceful|The narrator don't lie awake worrying about the news.
+495|backyard_night|W|suspense|In October 1957, something happens that shocks the whole country.
+496|backyard_night|W|awe, unease|The Soviet Union launches the first satellite into space.
+497|backyard_night|M|awe, unease|A small metal ball called Sputnik. It circles the earth, beeping.
+498|backyard_night|C|awe, unease|The narrator can even hear its signal on certain radios.
+499|town_street|W|frightened|Americans are frightened. If the Soviets can put a satellite in space,
+500|town_street|M|frightened|What else can they do?
+501|classroom|W|determined|But America doesn't panic. It gets to work.
+502|classroom|M|determined|The government pours money into science and education.
+503|classroom|C|determined|It creates a new space agency called NASA.
+504|classroom|M|determined|Schools across the country add more science and maths classes.
+505|classroom|M|determined|His son's school suddenly has a new chemistry lab.
+506|kitchen|W|delighted|His son comes home one day and announces
+507|kitchen|M|delighted|That he wants to be a rocket scientist.
+508|kitchen|W|moved|For the first time, the narrator believe he actually could be.
+509|kitchen|W|cheerful|It's a Saturday morning in 1956.
+510|kitchen|M|cheerful|His oldest son, Tommy, is eight years old.
+511|living|W|cheerful|He wakes up at seven, pulls on his jeans and sneakers,
+512|living|M|cheerful|And eats a bowl of cereal in front
+513|living|C|cheerful|Of the television while the cartoons are on.
+514|living|M|cheerful|Then he grabs his baseball glove, yells goodbye,
+515|living|M|cheerful|And runs out the back door.
+516|kitchen|W|relaxed|The narrator won't see him again until lunch. Maybe not until dinner.
+517|suburb_street|W|carefree|That's completely normal in the 1950s.
+518|vacant_lot|W|adventurous|On Saturdays, the kids of his street disappear.
+519|vacant_lot|M|adventurous|They ride their bikes all over town.
+520|vacant_lot|C|adventurous|They play baseball in the empty lot
+521|vacant_lot|M|adventurous|At the end of the road, using old sacks for bases.
+522|vacant_lot|M|adventurous|They build forts in the woods out of branches and stolen blankets.
+523|vacant_lot|C|adventurous|They catch frogs and crayfish in the creek
+524|vacant_lot|M|adventurous|And bring them home in jam jars.
+525|vacant_lot|M|adventurous|They dig holes, climb trees, scrape their knees,
+526|vacant_lot|C|adventurous|And come home covered in mud.
+527|suburb_street|W|carefree|Nobody knows exactly where they are. Nobody worries.
+528|suburb_street|W|golden hour|There's only one rule. Be home when the streetlights come on.
+529|suburb_street|W|reassuring|And somehow, they always are.
+530|living|W|simple|There are no screens in their lives,
+531|living|M|simple|Except the one television in the living room.
+532|living|C|simple|There are no video games. No phones. No tablets.
+533|living|M|simple|There are no playdates planned weeks in advance,
+534|living|M|simple|No schedules full of lessons and activities.
+535|suburb_street|W|nostalgic|There's just the street, the neighbourhood,
+536|suburb_street|M|nostalgic|And a gang of kids who've known
+537|suburb_street|C|nostalgic|Each other since they were babies.
+538|living|W|cozy|When it rains, they play board games on the living room floor.
+539|living|M|cozy|Monopoly. Scrabble. Clue. They read comic books. Superman. Batman. Archie.
+540|living|C|cozy|They listen to adventure shows on the radio.
+541|living|M|cozy|They build model aeroplanes at the kitchen table,
+542|living|M|cozy|And the whole house smells of glue.
+543|matinee|W|rowdy|Every Saturday afternoon,
+544|matinee|M|rowdy|They go to the local movie theatre for the matinee.
+545|matinee|C|rowdy|For a quarter, they get a cartoon, a newsreel, a cowboy movie,
+546|matinee|M|rowdy|And a box of popcorn.
+547|matinee|M|rowdy|They cheer for the heroes and boo at the villains,
+548|matinee|C|rowdy|So loudly the usher has to shush them.
+549|playground|W|playful|And every few years,
+550|playground|M|playful|A new craze sweeps through every playground in America.
+551|suburb_street|W|comic|In 1955, it's Davy Crockett.
+552|suburb_street|M|comic|A TV show about a frontier hero becomes so popular
+553|suburb_street|C|comic|That every boy in the country wants a coonskin cap,
+554|suburb_street|M|comic|The furry hat with a tail on the back.
+555|suburb_street|M|comic|Tommy begs him for one for weeks.
+556|suburb_street|C|comic|Shops can't make enough of them.
+557|backyard|W|comic|In 1958, it's the hula hoop.
+558|backyard|M|comic|The narrator looking straight at the camera and speaking warmly to the viewer as he says "A simple plastic ring that you spin around your waist."
+559|backyard|C|comic|Within a few months, tens of millions of them are sold.
+560|backyard|M|comic|His daughter Susie can keep hers spinning for twenty minutes.
+561|backyard|M|comic|She makes him try it. The narrator last about four seconds.
+562|backyard|C|comic|The whole family laughs until they cry.
+563|suburb_street|W|proud|Kids in the 1950s have jobs, too.
+564|suburb_street|W|industrious|They mow the neighbours' lawns for a quarter.
+565|suburb_street|M|industrious|They shovel snow in winter. They deliver newspapers.
+566|suburb_street|C|industrious|When Tommy turns ten, he gets a paper route.
+567|suburb_street|M|industrious|Every morning at six, before school,
+568|suburb_street|M|industrious|He rides his bike up and down the street,
+569|suburb_street|C|industrious|Throwing rolled-up newspapers onto every porch.
+570|suburb_street|M|industrious|Once a week, he knocks on doors to collect the money.
+571|bedroom_kids|W|tender|He's saving up for a new baseball glove.
+572|bedroom_kids|M|tender|When he finally buys it, with money he earned himself,
+573|bedroom_kids|C|tender|He sleeps with it under his pillow.
+574|living|W|calm|In the 1950s, parenting is simpler.
+575|kitchen|W|plain|Parents aren't expected to be perfect. Nobody reads stacks of parenting books.
+576|kitchen|M|plain|Nobody worries that every mistake will ruin their children forever.
+577|kitchen|C|plain|The narrator feed his kids. The narrator love them.
+578|kitchen|M|plain|The narrator looking straight at the camera and speaking warmly to the viewer as he says "I teach them to say please and thank you,"
+579|kitchen|M|plain|To look people in the eye, and to respect their elders.
+580|kitchen|C|plain|And the narrator let them figure out the rest on their own.
+581|kitchen|W|stern, wry|If Tommy gets into a fight at school,
+582|kitchen|M|stern, wry|He knows he'll be in even more trouble at home.
+583|kitchen|C|stern, wry|If Susie talks back to a teacher, the teacher calls him,
+584|kitchen|M|stern, wry|And the narrator take the teacher's side.
+585|classroom|W|busy|Schools are crowded, because of the Baby Boom.
+586|classroom|M|busy|Towns are building new schools as fast as they can.
+587|classroom|C|busy|Some classes have forty kids in them.
+588|classroom|M|busy|But the kids learn to read, write, and do their sums,
+589|classroom|M|busy|And they learn to sit still and listen.
+590|suburb_street|W|darkening|But not everything in childhood is easy.
+591|suburb_street|W|fearful|For years, there's one fear that hangs over every parent in America.
+592|suburb_street|M|fearful|A disease called polio.
+593|hospital|W|grave|Polio mostly attacks children. It can paralyse their legs, their arms,
+594|hospital|M|grave|Even the muscles they need to breathe.
+595|hospital|C|grave|Some children end up in machines called iron lungs,
+596|hospital|M|grave|Huge metal tubes that breathe for them.
+597|hospital|M|grave|Thousands of children are struck down every year.
+598|pool_closed|W|fearful|Every summer, when polio season arrives, parents panic. Swimming pools close.
+599|pool_closed|M|fearful|Summer camps are cancelled. Movie theatres empty out.
+600|pool_closed|C|fearful|Parents keep their kids inside, terrified.
+601|bedroom_kids|W|fearful, tender|The narrator lie awake some nights, listening to his children breathe.
+602|tv_news|W|hopeful|Then, on April 12th, 1955,
+603|tv_news|M|hopeful|A scientist named Jonas Salk announces that his polio vaccine works.
+604|town_street|W|jubilant|The news spreads across the country like wildfire. Church bells ring.
+605|town_street|M|jubilant|Car horns blare. People cry in the streets.
+606|town_street|C|jubilant|Shopkeepers put signs in their windows saying, Thank You, Dr. Salk.
+607|tv_news|W|admiring|When a reporter asks Salk who owns the patent on his vaccine,
+608|tv_news|M|admiring|He says there is no patent. Could you patent the sun?
+609|school_gym|W|comic, tender|His kids line up in the school gym with
+610|school_gym|M|comic, tender|Every other child in town to get their shot. Susie cries.
+611|school_gym|C|comic, tender|Tommy pretends he doesn't care. Then he cries too.
+612|pool|W|joyful|That summer, for the first time,
+613|pool|M|joyful|The narrator take them to the swimming pool,
+614|pool|C|joyful|And the narrator let them jump in without being afraid.
+615|pool|W|relieved|Within a few years, polio almost disappears from America.
+616|modern2026|W|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "I hear that now, in 2026,"
+617|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "many children spend hours every day on screens,"
+618|modern2026|C|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "and rarely play outside without an adult watching them."
+619|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "That parents feel enormous pressure to schedule"
+620|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "every minute and get everything right."
+621|suburb_street|W|nostalgic|In the 1950s, childhood is simple. Bikes. Baseball. Mud. Comic books.
+622|suburb_street|M|nostalgic|And being home when the streetlights come on.
+623|main_street|W|comic|In 1951, his wife's brother, Walt, does something everybody thinks is crazy.
+624|main_street|W|bold|He quits his job at the bank. He takes out a loan.
+625|main_street|M|bold|And he opens a hardware store on Main Street.
+626|hardware|W|proud|The narrator help him paint the sign himself.
+627|hardware|M|proud|Walt's Hardware, in big red letters.
+628|hardware|W|simple|In the 1950s, starting a small business is surprisingly simple.
+629|hardware|M|simple|You don't need a website. You don't need investors.
+630|hardware|C|simple|You don't need a hundred pages of paperwork.
+631|hardware|M|simple|You need a good location, some savings, a reputation for being honest,
+632|hardware|M|simple|And a small loan from the local bank.
+633|bank|W|trusting|And the local bank manager knows his family.
+634|bank|M|trusting|He went to school with Walt's father.
+635|bank|C|trusting|He reads Walt's plan, asks a few questions,
+636|bank|M|trusting|And gives him the loan with a handshake.
+637|hardware|W|admiring|Walt works twelve hours a day, six days a week.
+638|hardware|M|admiring|He knows every nail, every screw, every tool in the shop.
+639|hardware|C|admiring|When a customer comes in with a broken tap,
+640|hardware|M|admiring|Walt doesn't just sell him a new part.
+641|hardware|M|admiring|He shows him how to fix it.
+642|hardware|C|admiring|When a young couple can't afford a lawnmower,
+643|hardware|M|admiring|He lets them pay a little every week. When kids come in,
+644|hardware|M|admiring|He gives them a free piece of candy
+645|hardware|C|admiring|From a big glass jar by the till.
+646|hardware|W|cozy|On Saturday mornings,
+647|hardware|M|cozy|The men of the town stand around the counter for hours,
+648|hardware|C|cozy|Drinking coffee and talking about baseball, fishing, and nothing at all.
+649|hardware|M|cozy|Walt's Hardware becomes the heart of Main Street.
+650|main_street|W|nostalgic|Walt isn't alone.
+651|main_street|M|nostalgic|All over America, Main Streets are full of small family businesses.
+652|main_street|C|nostalgic|The bakery. The barber shop. The shoe repair man. The soda fountain.
+653|main_street|M|nostalgic|The little grocery store. The gas station. The owners live in town.
+654|main_street|M|nostalgic|They know his name. Their kids go to school with his kids.
+655|main_street|W|building|And the 1950s are also the decade when some
+656|main_street|M|building|Of the most famous businesses in history are born.
+657|motel|W|enterprising|In 1952, a man named Kemmons Wilson takes his
+658|motel|M|enterprising|Family on a road trip and is annoyed by
+659|motel|C|enterprising|How expensive and dirty the motels are. So he builds his own.
+660|motel|M|enterprising|Clean rooms. Free parking. Kids stay for free.
+661|motel|M|enterprising|He calls it Holiday Inn. Within a few years,
+662|motel|C|enterprising|There are Holiday Inns along highways all over America.
+663|living|W|comic|In 1953, a company called Swanson starts
+664|living|M|comic|Selling frozen dinners in aluminium trays.
+665|living|C|comic|Turkey, peas, and mashed potatoes, all in one.
+666|living|M|comic|You heat it in the oven and
+667|living|M|comic|Eat it in front of the television.
+668|living|C|comic|They call it the TV dinner.
+669|living|M|comic|His kids think it's the most exciting food ever invented.
+670|burger_stand|W|enterprising|In 1955, a milkshake machine salesman named Ray Kroc visits a busy
+671|burger_stand|M|enterprising|Little hamburger stand in California run by two brothers named McDonald.
+672|burger_stand|C|enterprising|He's amazed at how fast they make food.
+673|burger_stand|M|enterprising|He convinces them to let him open more
+674|burger_stand|M|enterprising|Restaurants using their name and their system.
+675|burger_stand|C|enterprising|That spring, he opens his first McDonald's in a town near Chicago.
+676|burger_stand|C|enterprising|A hamburger costs fifteen cents.
+677|disneyland|W|magical|That same summer, in July 1955,
+678|disneyland|M|magical|A cartoonist named Walt Disney opens a theme
+679|disneyland|C|magical|Park in an orange grove in California. He calls it Disneyland.
+680|disneyland|M|magical|On opening day, the rides break down, the paint is still wet,
+681|disneyland|M|magical|And the drinking fountains don't work.
+682|disneyland|C|magical|But within weeks, millions of families are lining up to get in.
+683|main_street|W|inspiring|Each of these businesses starts with one location. One idea.
+684|main_street|M|inspiring|One person willing to take a chance.
+685|shopping_centre|W|modern|Across the country,
+686|shopping_centre|M|modern|Shopping centres start appearing at the edges of new suburbs.
+687|shopping_centre|C|modern|Big stores with big car parks,
+688|shopping_centre|M|modern|Where families can buy everything in one trip.
+689|shopping_centre|M|modern|And slowly, a new idea called franchising spreads.
+690|shopping_centre|C|modern|You can buy the right to open a restaurant or
+691|shopping_centre|M|modern|A store using a famous name and a proven system.
+692|main_street|W|loyal|But in his town, Main Street still comes first.
+693|hardware|W|successful|Ten years after opening,
+694|hardware|M|successful|Walt opens a second store in the next town over.
+695|hardware|C|successful|A few years later, a third. He buys a bigger house.
+696|hardware|M|successful|He takes his family to Disneyland. He sends his kids to college.
+697|dining|W|comic, proud|At Thanksgiving dinner, he raises a glass and reminds everybody
+698|dining|M|comic, proud|That they all called him crazy.
+699|modern2026|W|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "I hear that now, in 2026,"
+700|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "starting a business often means competing with giant companies and online stores,"
+701|modern2026|C|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "that rents on main streets can be enormous,"
+702|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "and that many small shops struggle to survive."
+703|main_street|W|proud|The narrator looking straight at the camera and speaking warmly to the viewer as he says "In the 1950s, if you had an idea, worked hard,"
+704|main_street|M|proud|And treated people fairly, the door was open.
+705|living|W|informative|In 1950, only about one in ten American homes has a television.
+706|living|W|impressed|By 1960, almost nine out of ten do.
+707|living|W|exciting|In a single decade,
+708|living|M|exciting|Television goes from a luxury to something almost every family owns.
+709|living|C|exciting|And his family is no different.
+710|living|W|comic|The narrator buy his first television in 1953.
+711|living|M|comic|It's a heavy wooden cabinet, almost as big as a dishwasher,
+712|living|C|comic|With a small, round-cornered screen in the middle.
+713|living|M|comic|The picture is black and white. There are only a few channels.
+714|living|M|comic|To change the channel, the narrator get up and turn a big knob.
+715|living|C|comic|If the picture goes fuzzy,
+716|living|M|comic|The narrator climb onto the roof and twist the antenna,
+717|living|M|comic|While his wife shouts through the window, better, worse, better, stop!
+718|living|W|wonder|The day it arrives, half the street comes over to see it.
+719|living|M|wonder|Kids sit cross-legged on the floor. Adults stand at the back.
+720|living|C|wonder|Everybody watches in silence, as if it's magic.
+721|living|W|wonder|And in a way, it is.
+722|living|W|comic|On Monday nights, the whole country watches the narrator Love Lucy,
+723|living|M|comic|A comedy about a scatterbrained housewife always getting into trouble.
+724|living|C|comic|When Lucy has a baby on the show, in 1953,
+725|living|M|comic|More people tune in than watch the new president's inauguration.
+726|living|W|comic|On Sunday nights, the narrator and his wife watch The Ed Sullivan Show. In September 1956,
+727|living|M|comic|A young singer from Mississippi named Elvis Presley appears on the show.
+728|living|C|comic|He shakes his hips. The girls in the audience scream.
+729|living|M|comic|His daughter screams at the television. His wife covers her eyes.
+730|living|M|comic|The narrator pretend to be shocked, but secretly, the narrator tap his foot.
+731|kitchen|W|wonder|And it's not just television. All through the 1950s,
+732|kitchen|M|wonder|His house fills up with machines that would
+733|kitchen|C|wonder|Have seemed like miracles to his grandparents.
+734|kitchen|W|delighted|A refrigerator that keeps food cold for days,
+735|kitchen|M|delighted|So his wife doesn't have to shop every morning. A washing machine,
+736|kitchen|C|delighted|So she no longer scrubs clothes by hand on a washboard.
+737|kitchen|M|delighted|A vacuum cleaner. An electric toaster. A mixer. A record player.
+738|kitchen|M|delighted|An air conditioner for the hot summer nights.
+739|kitchen|W|wry|His mother, visiting one day,
+740|kitchen|M|wry|Watches the washing machine spin and shakes her head.
+741|kitchen|C|wry|She spent every Monday of her married life washing clothes by hand.
+742|kitchen|M|wry|She says his wife doesn't know how lucky she is.
+743|driveway|W|anticipation|And then there are the cars.
+744|driveway|W|proud|In 1955, the narrator buy a brand new car.
+745|driveway|M|proud|It's two-tone, cream and turquoise, with white-walled tyres, gleaming chrome,
+746|driveway|C|proud|And big pointed tail fins at the back, like a rocket ship.
+747|driveway|C|proud|Cars in the 1950s are big, shiny, and proud.
+748|driveway|M|proud|They have names like the Bel Air, the Thunderbird, the Fairlane.
+749|car_road|W|carefree|On Sunday afternoons, families go for drives just for fun. No destination.
+750|car_road|M|carefree|Just the open road, the windows down, and the radio playing.
+751|drivein|W|cozy|On Friday nights,
+752|drivein|M|cozy|The narrator take the whole family to the drive-in movie theatre.
+753|drivein|C|cozy|The narrator park in a huge field facing a giant outdoor screen.
+754|drivein|M|cozy|The narrator hang a little speaker on his car window.
+755|drivein|M|cozy|The kids fall asleep in the back seat in their pyjamas.
+756|drivein|C|cozy|By the late 1950s,
+757|drivein|M|cozy|There are around four thousand drive-in theatres across America.
+758|suburb_street|W|exciting|And music changes forever.
+759|beach|W|exciting|In 1954, a new gadget goes on sale. The transistor radio.
+760|beach|M|exciting|A small radio that runs on batteries and fits in your pocket.
+761|beach|C|exciting|For the first time, teenagers can carry their music with them.
+762|beach|M|exciting|To the beach. To the park. Under their bedsheets at night.
+763|diner_jukebox|W|rocking|And the music they're listening to is something brand new.
+764|diner_jukebox|M|rocking|Rock and roll. Chuck Berry. Little Richard. Buddy Holly.
+765|diner_jukebox|C|rocking|And, of course, Elvis. Parents think it's noisy and dangerous.
+766|diner_jukebox|M|rocking|Teenagers think it's the best thing that's ever happened.
+767|airport|W|awe|In 1958, the first big American passenger
+768|airport|C|awe|Jet, the Boeing 707, starts flying.
+769|airport|C|awe|The narrator looking straight at the camera and speaking warmly to the viewer as he says "Suddenly, you can fly from New York to London"
+770|airport|M|awe|In hours instead of days on a ship.
+771|living|W|dreamy|Everywhere the narrator look, people are talking about the future.
+772|living|M|dreamy|Magazines are full of drawings of the home of tomorrow.
+773|living|C|dreamy|Kitchens that cook by themselves. Robot maids. Flying cars.
+774|living|M|dreamy|Cities on the moon.
+775|living|M|dreamy|Nobody knows exactly what the future will look like.
+776|living|W|optimistic|But in the 1950s, everybody is sure of one thing.
+777|living|M|optimistic|It's going to be amazing.
+778|home_ext|W|content|Every year brings something new.
+779|home_ext|M|content|And every year, life gets a little bit easier.
+780|suburb_street|W|warm|The narrator know the name of every family on his street.
+781|suburb_street|W|affectionate|The Millers at number twelve, with four red-headed boys.
+782|suburb_street|M|affectionate|The Johnsons across the road,
+783|suburb_street|C|affectionate|Who own the only boat on the block. Old Mrs.
+784|suburb_street|M|affectionate|Kowalski on the corner, who lost her husband in the war and
+785|suburb_street|M|affectionate|Bakes bread for the whole street every Saturday. Frank from the factory,
+786|suburb_street|C|affectionate|Who lives two blocks over and comes
+787|suburb_street|M|affectionate|By every Sunday to argue about baseball.
+788|suburb_street|W|warm|In the 1950s, people don't just live near each other.
+789|suburb_street|M|warm|They live with each other.
+790|suburb_street|W|warm|His week is full of other people.
+791|church|W|serene|On Sunday morning, the narrator put on his best suit,
+792|church|M|serene|His wife puts on her hat and gloves,
+793|church|C|serene|And the whole family goes to church. The narrator is not alone.
+794|church|C|serene|In the 1950s, nearly half of all Americans go to
+795|church|M|serene|Church or synagogue in a typical week.
+796|church|C|serene|After the service, everyone stands around on the steps, talking.
+797|church|M|serene|The kids run around the churchyard.
+798|church|M|serene|The adults make plans for the week.
+799|bowling|W|comic|On Tuesday nights, the narrator go bowling with his league.
+800|bowling|M|comic|Six men from the factory,
+801|bowling|C|comic|In matching shirts with their team name stitched on the back.
+802|bowling|M|comic|The narrator is terrible. The narrator don't care. It's the highlight of his week.
+803|pta|W|busy|On Wednesday nights, his wife goes to the P.T.A.
+804|pta|M|busy|Meeting at the school, where the parents and teachers plan bake sales,
+805|pta|C|busy|School plays, and new playground equipment.
+806|pta|M|busy|On Thursday, she plays cards with the other women on the street.
+807|elks|W|convivial|The narrator join a club called the Elks,
+808|elks|M|convivial|Where men from all over town meet for dinners,
+809|elks|C|convivial|Raise money for charity, and argue about politics over cigars.
+810|elks|M|convivial|Walt joins the Rotary Club.
+811|elks|M|convivial|His kids join the Boy Scouts and the Girl Scouts.
+812|elks|C|convivial|His son learns to tie knots and start a campfire.
+813|elks|M|convivial|His daughter sells cookies door to door.
+814|town_street|W|proud|In the 1950s, Americans join clubs, groups, and organisations like never before.
+815|town_street|M|proud|Churches, unions, bowling leagues, veterans' groups, charities, choirs.
+816|town_street|C|proud|Almost everyone belongs to something.
+817|suburb_street|W|warm|And then there are the neighbours.
+818|suburb_street|W|caring|When someone on his street gets sick,
+819|suburb_street|M|caring|Casseroles start appearing on their doorstep.
+820|suburb_street|C|caring|When a new baby is born, the women organise a schedule,
+821|suburb_street|M|caring|And for two weeks, the family never has to cook. When Mr.
+822|suburb_street|M|caring|Miller breaks his leg falling off a ladder,
+823|suburb_street|C|caring|The men of the street take turns mowing his lawn all summer.
+824|suburb_street|W|neighbourly|When the narrator need a tool, the narrator walk next door and borrow it.
+825|suburb_street|M|neighbourly|When his neighbour runs out of sugar,
+826|suburb_street|C|neighbourly|She knocks on his kitchen door.
+827|suburb_street|W|trusting|Many people never lock their front doors.
+828|suburb_street|M|trusting|Some leave the keys in their cars.
+829|suburb_street|W|comic|His kids can knock on any door on the street
+830|suburb_street|M|comic|And get a glass of lemonade and a cookie.
+831|suburb_street|C|comic|And every adult on the street keeps an eye on every child.
+832|suburb_street|M|comic|If his son misbehaves three blocks away,
+833|suburb_street|M|comic|His friend's mother will tell him off. Then she'll call him.
+834|suburb_street|C|comic|Then the narrator will tell him off again when he gets home.
+835|suburb_street|W|nostalgic|The milkman knows his family by name.
+836|suburb_street|M|nostalgic|He leaves fresh milk on his step every
+837|suburb_street|C|nostalgic|Morning and sometimes a lollipop for the kids.
+838|suburb_street|M|nostalgic|The mailman stops to chat. When the kids get sick,
+839|suburb_street|M|nostalgic|The family doctor comes to his house with his little black bag,
+840|suburb_street|C|nostalgic|Sits on the edge of the bed, and takes their temperature.
+841|block_party|W|festive|Every Fourth of July, the whole street throws a block party.
+842|block_party|M|festive|Tables are dragged into the middle of the road.
+843|block_party|C|festive|Every family brings a dish. Potato salad. Deviled eggs. Apple pie.
+844|block_party|M|festive|Jell-O moulds in every colour. The dads argue over the grill.
+845|block_party|M|festive|The kids run through sprinklers. Someone brings a record player,
+846|block_party|C|festive|And the old couples dance in the street.
+847|block_party_night|W|magical|When the fireworks start,
+848|block_party_night|M|magical|The whole street lies on blankets on the grass,
+849|block_party_night|C|magical|Looking up at the sky together.
+850|porch|W|peaceful|And in the evenings, when the dishes are done,
+851|porch|M|peaceful|People sit on their front porches.
+852|porch|C|peaceful|They wave to neighbours walking their dogs.
+853|porch|M|peaceful|Sometimes a neighbour stops, leans on the fence,
+854|porch|M|peaceful|And talks for an hour about nothing at all.
+855|modern2026|W|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "I hear that now, in 2026,"
+856|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "many people barely know their neighbours' names."
+857|modern2026|C|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "That many spend their evenings alone, looking at screens."
+858|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "That loneliness has become one of the"
+859|modern2026|M|wistful, comparing eras|The narrator looking straight at the camera and speaking warmly to the viewer as he says "biggest health problems in the modern world."
+860|suburb_street|W|bittersweet|Years later, his kids will grow up and move to big cities.
+861|suburb_street|M|bittersweet|They'll live in apartment buildings with hundreds of people,
+862|suburb_street|C|bittersweet|And barely know anyone. And every time they come home for Thanksgiving,
+863|suburb_street|M|bittersweet|They'll walk down his street and see Mr.
+864|suburb_street|M|bittersweet|Miller watering his roses, and Mrs.
+865|suburb_street|C|bittersweet|Kowalski waving from her window, and they'll say the same thing.
+866|suburb_street|M|bittersweet|Nothing here ever changes.
+867|suburb_street|W|tender|They'll mean it as a joke.
+868|suburb_street|M|tender|But they'll also mean it as the nicest thing they can say.
+869|porch|W|content|In 1950, the narrator is never lonely.
+870|porch|M|content|There's always somewhere to go, something to do,
+871|porch|C|content|And someone who is happy to see him.
+872|factory_gate|W|curious|The narrator looking straight at the camera and speaking warmly to the viewer as he says "So how did it all happen?"
+873|factory_gate|M|curious|The narrator looking straight at the camera and speaking warmly to the viewer as he says "How could one factory worker afford a house, a car, a family,"
+874|factory_gate|C|curious|The narrator looking straight at the camera and speaking warmly to the viewer as he says "and a summer vacation, all on one paycheck?"
+875|world_map|W|revealing|Here's the secret behind the 1950s.
+876|ruins_europe|W|grave|When the Second World War ended in 1945,
+877|ruins_europe|M|grave|Much of the world was in ruins.
+878|ruins_europe|W|grave|In Europe, great cities had been bombed flat. London. Berlin. Warsaw. Rotterdam.
+879|ruins_europe|M|grave|Factories were rubble. Bridges were broken. Railways were torn apart.
+880|ruins_europe|C|grave|Millions of people were homeless, living in camps,
+881|ruins_europe|M|grave|With barely enough food to survive.
+882|ruins_asia|W|grave|In Asia, Japan had been devastated. Its cities were burned.
+883|ruins_asia|M|grave|Its factories were destroyed. China, the Soviet Union,
+884|ruins_asia|C|grave|And much of Eastern Europe had lost tens of millions of people.
+885|world_map|W|contrast|But America was different.
+886|factory_line|W|powerful|No bombs fell on American cities. No armies marched across American farms.
+887|factory_line|M|powerful|American factories were not just untouched.
+888|factory_line|C|powerful|They were bigger and more powerful than ever,
+889|factory_line|M|powerful|Because they had spent four years building weapons for the war.
+890|world_map|W|grave|So when the war ended, America was standing almost alone.
+891|factory_line|W|powerful|For a few years,
+892|factory_line|M|powerful|The United States becomes the factory of the entire world.
+893|factory_line|C|powerful|America has only about six percent of the world's population.
+894|factory_line|M|powerful|But in the years right after the war,
+895|factory_line|M|powerful|It produces close to half of everything the world manufactures. Cars. Steel.
+896|factory_line|C|powerful|Machines. Oil. Chemicals. Food.
+897|docks|W|bustling|If a country anywhere in the world wants to buy a tractor,
+898|docks|M|bustling|A truck, a refrigerator, or a bulldozer,
+899|docks|C|bustling|There's a good chance it's made in America.
+900|factory_line|W|proud|That's why his factory is always hiring.
+901|factory_line|M|proud|That's why his paycheck keeps going up.
+902|factory_line|C|proud|That's why his company can afford to pay
+903|factory_line|M|proud|For his health care and his pension.
+904|docks|W|generous|And America does something remarkable.
+905|docks|M|generous|Instead of just taking advantage of the world's ruins,
+906|docks|C|generous|It helps to rebuild them.
+907|docks|W|hopeful|In 1948, the government launches a plan named
+908|docks|M|hopeful|After the Secretary of State, George Marshall. The Marshall Plan.
+909|docks|C|hopeful|Over four years, America sends billions of dollars in aid to Europe.
+910|docks|M|hopeful|Money for food. Money for factories.
+911|docks|M|hopeful|Money for roads, bridges, and power plants. Even to Germany and Italy,
+912|docks|C|hopeful|Countries that had been America's enemies just a few years earlier.
+913|world_map|W|logical|The idea is simple.
+914|world_map|M|logical|If Europe is poor and desperate, it might fall into another war.
+915|world_map|C|logical|If Europe is rich and stable,
+916|world_map|M|logical|It will become America's friend and customer.
+917|world_map|W|satisfied|It works.
+918|japan_factory|W|rising|By the end of the 1950s, Western Europe is booming again.
+919|japan_factory|M|rising|West Germany's economy grows so fast people call it an economic miracle.
+920|japan_factory|C|rising|In Japan, with American help, factories are rebuilt,
+921|japan_factory|M|rising|And a small company called Sony starts making transistor radios.
+922|japan_factory|M|rising|Another company, Toyota, starts making small cars.
+923|japan_factory|W|wry, foreshadowing|Nobody in America takes them very seriously. Not yet.
+924|world_map|W|optimistic|All around the world, countries are building. New roads. New schools.
+925|world_map|M|optimistic|New hospitals. Old empires are breaking apart,
+926|world_map|C|optimistic|And new countries are being born in Africa and Asia.
+927|world_map|M|optimistic|Air travel is connecting continents. Trade is growing every year.
+928|factory_line|W|busy|Back in Ohio, his factory ships car parts to Europe,
+929|factory_line|M|busy|To South America, to Asia. The orders never stop.
+930|factory_line|C|busy|His boss says the company has more work than it can handle.
+931|factory_line|M|busy|He's been saying it for ten years.
+932|porch|W|humble|The narrator don't know much about economics.
+933|porch|M|humble|The narrator has never read a book about it.
+934|porch|C|humble|The narrator just know that every year, his pay goes up a little,
+935|porch|M|humble|His life gets a little better,
+936|porch|M|humble|And his kids will have more than the narrator did.
+937|porch|W|hopeful|And the narrator expect it to keep getting better. Forever.
+938|town_street|W|grand|The narrator is living in the middle of the greatest
+939|town_street|M|grand|Economic boom the world has ever seen.
+940|porch|W|reflective, sobering|And here's the part the narrator didn't see back then.
+941|porch|M|reflective, sobering|The part the narrator couldn't see from his little front porch.
+942|suburb_street|W|sober|The 1950s were golden. But they weren't golden for everyone.
+943|segregation|W|grave, honest|Many Black families were shut out of the new suburbs.
+944|segregation|M|grave, honest|In Levittown, the most famous suburb of all,
+945|segregation|C|grave, honest|Homes could not be sold to Black buyers.
+946|segregation|M|grave, honest|Banks often refused to lend money in Black neighbourhoods,
+947|segregation|M|grave, honest|A practice later known as redlining. And the G.the narrator.
+948|segregation|C|grave, honest|Bill, which gave so many veterans their homes and their educations,
+949|segregation|M|grave, honest|Often failed Black veterans who had served just as bravely.
+950|segregation|M|grave, honest|In many parts of the country, schools, restaurants,
+951|segregation|C|grave, honest|Buses and even drinking fountains were still separated by race.
+952|office_downtown|W|sober|Many women had very few choices. If they wanted a career,
+953|office_downtown|M|sober|They were often expected to give it up when they got married.
+954|office_downtown|C|sober|In many places,
+955|office_downtown|M|sober|A woman couldn't get a bank loan or a credit
+956|office_downtown|M|sober|Card without a husband or father to sign for her.
+957|classroom|W|uneasy|And beneath all the sunshine, there was fear.
+958|classroom|M|uneasy|Fear of the Soviet Union. Fear of nuclear war.
+959|classroom|C|uneasy|Children practised hiding under their desks.
+960|classroom|M|uneasy|Some families built bomb shelters in their back yards.
+961|classroom|M|uneasy|And a senator named Joseph McCarthy ruined
+962|classroom|C|uneasy|Thousands of lives by accusing people,
+963|classroom|M|uneasy|Often with no proof, of being secret communists.
+964|suburb_street|W|sober|For millions of Americans, the 1950s opened every door.
+965|suburb_street|W|sober|For millions of others, those doors stayed locked.
+966|suburb_street|M|sober|And it would take years of struggle, in the decades that followed,
+967|suburb_street|C|sober|To open them.
+968|home_ext|W|turning back, warm|But let's go back, one last time,
+969|home_ext|M|turning back, warm|To the little house with the green lawn.
+970|porch_sunset|W|tender|It's a summer evening in 1959. The narrator is 34 years old.
+971|porch_sunset|W|tender|The narrator is sitting on his front porch, in the chair the narrator built himself.
+972|porch_sunset|M|tender|His wife is beside him, with a glass of lemonade.
+973|porch_sunset|C|tender|The sun is going down. The sky is orange and pink.
+974|porch_sunset|W|tender|Tommy is eleven now.
+975|porch_sunset|M|tender|He's at the end of the street, playing baseball with his friends,
+976|porch_sunset|C|tender|Shouting about a foul ball. Susie is nine.
+977|porch_sunset|M|tender|She's sitting on the front step, reading a book about astronauts.
+978|porch_sunset|M|tender|The little one, Danny, is six.
+979|porch_sunset|C|tender|He's running around the yard with a jar, trying to catch fireflies.
+980|porch_sunset|W|peaceful|Next door, Mr. Miller is watering his roses. He waves.
+981|porch_sunset|M|peaceful|The narrator wave back.
+982|porch_sunset|W|peaceful|Across the road,
+983|porch_sunset|M|peaceful|The Johnsons' radio is playing Elvis through an open window.
+984|train_1946|W|reflective|The narrator think about the day the narrator stepped off that train in 1946,
+985|train_1946|M|reflective|In a uniform that didn't fit,
+986|train_1946|C|reflective|With nothing but a duffle bag and
+987|train_1946|C|reflective|A few dollars in his pocket.
+988|porch_sunset|W|grateful|Thirteen years later, the narrator have a house. A car. A steady job.
+989|porch_sunset|M|grateful|Three healthy kids. Money in the bank.
+990|porch_sunset|C|grateful|A wife who still laughs at his terrible dancing.
+991|porch_sunset|W|proud, moved|And it was all possible on one paycheck.
+992|porch_sunset|W|golden, final|The streetlights flicker on.
+993|porch_sunset|W|golden, final|One by one, the kids come running home.
+994|porch_sunset|W|inviting|The narrator looking straight at the camera and speaking warmly to the viewer as he says "So, were the 1950s really the best time to live?"
+995|porch_sunset|W|reflective|The narrator looking straight at the camera and speaking warmly to the viewer as he says "Maybe it depends on who you were."
+996|porch_sunset|M|reflective|The narrator looking straight at the camera and speaking warmly to the viewer as he says "And maybe it depends on what you're looking for."
+997|porch_sunset|W|warm, certain|But for him, and his family, in one little house,
+998|porch_sunset|M|warm, certain|In one small town, the answer was yes.
+999|porch_sunset|W|inviting|The narrator looking straight at the camera and speaking warmly to the viewer as he says "Now I want to hear from you."
+1000|porch_sunset|M|inviting|The narrator looking straight at the camera and speaking warmly to the viewer as he says "If you could come back and live in my time, would you?"
+1001|porch_sunset|C|inviting|The narrator looking straight at the camera and speaking warmly to the viewer as he says "Or would you stay right where you are, in 2026?"
+1002|porch_sunset|W|warm, final|The narrator looking straight at the camera and speaking warmly to the viewer as he says "Tell me in the comments."

@@ -1,0 +1,295 @@
+1|factory_gate|NARR|warm, everyday|W
+2|pay_window|NARR|satisfied|W
+3|town_street|NARR|content|W
+4|town_street|NARR|curious|P
+5|corner_store|NARR|cheerful|X
+6|corner_store|NARR|cheerful, thrifty|C
+7|gas_station|NARR|cheerful|X
+8|gas_station|NARR,ATTENDANT|nostalgic, amused|F
+9|grocery|NARR,WIFE|cozy|W
+10|grocery|WIFE|thrifty, cozy|C
+11|grocery|NARR,WIFE|satisfied|P
+12|movies|NARR,WIFE|romantic-nostalgic, light|F
+13|kitchen|NARR|satisfied|P
+14|kitchen|NARR|proud|N
+15|home_ext|NARR,WIFE,TOMMY,SUSIE|abundant|C
+16|kitchen|WIFE,TOMMY,SUSIE|homely|S
+17|kitchen|WIFE|organised|C
+18|kitchen|WIFE|quietly proud|W
+19|bank|WIFE|prudent|S
+20|town_street|NARR|old-fashioned|S
+21|living|NARR,WIFE,TOMMY|cozy|F
+22|christmas|NARR,WIFE,TOMMY,SUSIE|magical|T
+23|town_street_winter|TOMMY,WIFE|joyful|J
+24|corner_store|NARR|steady|S
+25|car_lot|NARR|impressed|P
+26|modern2026|NARR|wistful, comparing eras|N
+27|home_ext|NARR|humble|W
+28|bedroom_night|NARR|peaceful|T
+29|home_ext|NARR|content|R
+30|train_1946|NARR21,MOTHER|reflective, moving|R
+31|train_1946|NARR21|uncertain|S
+32|factory_gate|NARR21|reassured|P
+33|factory_line|NARR21|booming|X
+34|factory_office|NARR21,UNCLE,BOSS|simple, brisk|F
+35|factory_office|NARR21|amused|F
+36|factory_office|NARR21|matter-of-fact|C
+37|factory_line|NARR21|plain|S
+38|college|NARR21|informative|S
+39|factory_gate|NARR21|decisive|W
+40|factory_line|NARR21,FRANK|introduction|W
+41|factory_line|FRANK|affectionate|F
+42|factory_break|NARR21,FRANK|curious|W
+43|factory_break|FRANK|amused|F
+44|factory_break|FRANK|wise|T
+45|factory_line|NARR,FRANK|proud|P
+46|factory_line|NARR,FRANK|steady|S
+47|factory_line|NARR|grateful|P
+48|union_hall|NARR|proud|S
+49|factory_gate|NARR|relaxed|W
+50|factory_line|NARR|cheerful|F
+51|town_street|NARR|secure|S
+52|office_downtown|SISTER|bustling|C
+53|soda_fountain|NEPHEW,TEENGIRL|youthful|F
+54|company_picnic|NARR,WIFE,TOMMY,SUSIE,BOSS|joyful|J
+55|modern2026|NARR|wistful, comparing eras|N
+56|home_ext|NARR|calm|R
+57|factory_gate|NARR|simple|T
+58|factory_gate|NARR|steady|R
+59|inlaws|NARR,WIFE|reflective|W
+60|town_street|NARR|informative|S
+61|inlaws|NARR,WIFE,INLAWS|cramped|F
+62|inlaws|NARR,WIFE,INLAWS|comic|F
+63|inlaws|NARR,WIFE|yearning|T
+64|kitchen_inlaws|NARR,WIFE|hopeful|X
+65|newspaper|NARR|exciting|X
+66|car_road|NARR,WIFE|anticipation|W
+67|construction|NARR,WIFE|amazed|X
+68|construction|WORKERS|industrious|C
+69|construction|NARR,WIFE|wonder|W
+70|model_home|NARR,WIFE,SALESMAN|hopeful|W
+71|model_home|NARR,WIFE|delighted|C
+72|model_home|NARR,WIFE|overjoyed|T
+73|model_home|NARR,WIFE,SALESMAN|suspense|A
+74|model_home|NARR|calculating|P
+75|model_home|NARR|triumphant|P
+76|bank|NARR,WIFE|grateful|S
+77|bank|NARR,WIFE|emotional|T
+78|home_ext|NARR,WIFE|joyful|J
+79|truck|NARR,WIFE|humble|C
+80|truck|NARR,WIFE|amused|F
+81|kitchen_empty|NARR,WIFE|tender|T
+82|kitchen_empty|NARR,WIFE|tender|T
+83|home_ext|NARR|proud, moved|R
+84|suburb_street|NARR,NEIGHBOURS|community|W
+85|suburb_street|NARR,NEIGHBOURS|cooperative|F
+86|home_ext|NARR,WIFE|industrious|W
+87|kitchen|TOMMY,SUSIE,DANNY|nostalgic|T
+88|suburb_street|NARR|informative|S
+89|kitchen|NARR|hopeful|S
+90|kitchen|WIFE|tender, proud|F
+91|modern2026|NARR|wistful, comparing eras|N
+92|suburb_street|NARR|proud|P
+93|home_ext|NARR|proud|R
+94|townhall|NARR21,WIFE|romantic-nostalgic|T
+95|townhall|NARR21|lively|W
+96|townhall|NARR21,WIFE|charmed|T
+97|townhall|NARR21,WIFE|comic|F
+98|townhall|NARR21,WIFE|hopeful|J
+99|living|NARR21|wry|F
+100|inlaws_porch|NARR21,WIFE,INLAWS|comic, nervous|F
+101|soda_fountain|NARR21,WIFE|sweet|T
+102|inlaws_porch|NARR21,WIFE|tender|T
+103|inlaws_porch|NARR21,WIFE|joyful|J
+104|church|NARR21,WIFE,MOTHER,INLAWS|celebratory|J
+105|niagara|NARR21,WIFE|joyful|J
+106|niagara|NARR21,WIFE|simple|W
+107|town_street|NARR|informative|S
+108|church|NARR,WIFE|sincere|S
+109|kitchen|NARR,WIFE,TOMMY,SUSIE,DANNY|proud|P
+110|suburb_street|NEIGHBOURS|boom|X
+111|kitchen|NARR,WIFE|affectionate|F
+112|kitchen|WIFE|reflective|S
+113|dining|NARR,WIFE,TOMMY,SUSIE,DANNY|warm, comic|F
+114|porch|NARR,WIFE,TOMMY,SUSIE|tender|T
+115|townhall|NARR,WIFE|nostalgic|T
+116|townhall|NARR,WIFE|comic|F
+117|townhall|NARR,WIFE|tender|T
+118|kitchen|NARR,WIFE|honest, affectionate|F
+119|porch|NARR,WIFE|content|T
+120|world_map|NARR|grave|G
+121|train_station|NARR,BILLY,MOTHER|tearful|G
+122|kitchen|NARR|anxious, relieved|A
+123|classroom|TOMMY,SUSIE|tense|S
+124|town_street|NARR|curious|N
+125|town_street|NARR|sincere|R
+126|tv_news|IKE|hopeful|S
+127|tv_news|IKE|admiring|P
+128|rally|IKE|warm|W
+129|town_street|NARR,NEIGHBOURS|proud|P
+130|living|NARR,WIFE,TOMMY,SUSIE|exciting|X
+131|tv_news|IKE|triumphant|P
+132|town_street|NARR|informative|S
+133|modern2026|NARR|wistful, comparing eras|N
+134|highway|NARR|building|W
+135|highway|IKE|informative|S
+136|highway|NARR|grand|X
+137|highway|NARR|awe|X
+138|car_road|NARR,WIFE,TOMMY,SUSIE,DANNY|freedom|J
+139|tv_news|POLITICIANS|wry|F
+140|tv_news|POLITICIANS|trusting|S
+141|polling|NARR,NEIGHBOURS|civic|W
+142|backyard_bbq|NARR,NEIGHBOURS|friendly|F
+143|living|NARR,WIFE|calm|S
+144|living|NARR|calm|N
+145|bedroom_night|NARR|peaceful|T
+146|backyard_night|NARR|suspense|A
+147|backyard_night|NARR,TOMMY|awe, unease|A
+148|town_street|NEIGHBOURS|frightened|A
+149|classroom|TOMMY|determined|P
+150|kitchen|NARR,TOMMY|delighted|J
+151|kitchen|NARR,TOMMY|moved|T
+152|kitchen|TOMMY|cheerful|W
+153|living|TOMMY|cheerful|F
+154|kitchen|NARR|relaxed|F
+155|suburb_street|TOMMY|carefree|W
+156|vacant_lot|TOMMY,KIDS|adventurous|X
+157|suburb_street|KIDS|carefree|F
+158|suburb_street|KIDS|golden hour|T
+159|suburb_street|KIDS|reassuring|F
+160|living|KIDS|simple|S
+161|suburb_street|KIDS|nostalgic|W
+162|living|TOMMY,SUSIE|cozy|C
+163|matinee|TOMMY,SUSIE,KIDS|rowdy|F
+164|playground|KIDS|playful|X
+165|suburb_street|TOMMY|comic|F
+166|backyard|SUSIE,NARR|comic|J
+167|suburb_street|TOMMY|proud|W
+168|suburb_street|TOMMY|industrious|W
+169|bedroom_kids|TOMMY|tender|T
+170|living|NARR|calm|R
+171|kitchen|NARR,TOMMY,SUSIE|plain|S
+172|kitchen|NARR,TOMMY,SUSIE|stern, wry|F
+173|classroom|KIDS|busy|S
+174|suburb_street|NARR|darkening|G
+175|suburb_street|NARR|fearful|G
+176|hospital|KIDS|grave|G
+177|pool_closed|KIDS|fearful|A
+178|bedroom_kids|NARR|fearful, tender|T
+179|tv_news|SALK|hopeful|X
+180|town_street|NEIGHBOURS|jubilant|J
+181|tv_news|SALK|admiring|P
+182|school_gym|TOMMY,SUSIE,DANNY|comic, tender|F
+183|pool|NARR,TOMMY,SUSIE,DANNY|joyful|J
+184|pool|KIDS|relieved|R
+185|modern2026|NARR|wistful, comparing eras|N
+186|suburb_street|KIDS|nostalgic|R
+187|main_street|WALT|comic|F
+188|main_street|WALT|bold|X
+189|hardware|NARR,WALT|proud|P
+190|hardware|WALT|simple|S
+191|bank|WALT,BANKER|trusting|W
+192|hardware|WALT|admiring|W
+193|hardware|WALT,NEIGHBOURS|cozy|F
+194|main_street|NEIGHBOURS|nostalgic|C
+195|main_street|NARR|building|X
+196|motel|WILSON|enterprising|W
+197|living|TOMMY,SUSIE,DANNY|comic|F
+198|burger_stand|KROC|enterprising|X
+199|disneyland|DISNEY|magical|J
+200|main_street|WALT|inspiring|P
+201|shopping_centre|NEIGHBOURS|modern|S
+202|main_street|WALT|loyal|W
+203|hardware|WALT|successful|P
+204|dining|WALT,NARR,WIFE|comic, proud|F
+205|modern2026|NARR|wistful, comparing eras|N
+206|main_street|NARR|proud|R
+207|living|NARR|informative|S
+208|living|NARR|impressed|P
+209|living|NARR,WIFE|exciting|X
+210|living|NARR,WIFE|comic|F
+211|living|NEIGHBOURS,KIDS|wonder|T
+212|living|NARR|wonder|T
+213|living|NARR,WIFE,TOMMY,SUSIE|comic|F
+214|living|NARR,WIFE,SUSIE|comic|F
+215|kitchen|WIFE|wonder|W
+216|kitchen|WIFE|delighted|C
+217|kitchen|MOTHER,WIFE|wry|F
+218|driveway|NARR|anticipation|X
+219|driveway|NARR|proud|P
+220|car_road|NARR,WIFE,TOMMY,SUSIE,DANNY|carefree|J
+221|drivein|NARR,WIFE,TOMMY,SUSIE,DANNY|cozy|T
+222|suburb_street|TEENS|exciting|X
+223|beach|TEENS|exciting|X
+224|diner_jukebox|TEENS|rocking|J
+225|airport|NARR|awe|X
+226|living|NARR|dreamy|W
+227|living|NARR|optimistic|J
+228|home_ext|NARR|content|R
+229|suburb_street|NARR|warm|W
+230|suburb_street|MILLER,KOWALSKI,FRANK|affectionate|F
+231|suburb_street|NEIGHBOURS|warm|W
+232|suburb_street|NARR|warm|W
+233|church|NARR,WIFE,TOMMY,SUSIE,DANNY|serene|W
+234|bowling|NARR,FRANK|comic|F
+235|pta|WIFE|busy|S
+236|elks|NARR,WALT|convivial|F
+237|town_street|NEIGHBOURS|proud|C
+238|suburb_street|NEIGHBOURS|warm|W
+239|suburb_street|NEIGHBOURS,MILLER|caring|T
+240|suburb_street|NARR,NEIGHBOURS|neighbourly|F
+241|suburb_street|NARR|trusting|S
+242|suburb_street|TOMMY,SUSIE,NEIGHBOURS|comic|F
+243|suburb_street|MILKMAN,DOCTOR|nostalgic|W
+244|block_party|NEIGHBOURS,KIDS|festive|J
+245|block_party_night|NEIGHBOURS|magical|T
+246|porch|NARR,WIFE,NEIGHBOURS|peaceful|T
+247|modern2026|NARR|wistful, comparing eras|N
+248|suburb_street|TOMMY,SUSIE,MILLER,KOWALSKI|bittersweet|R
+249|suburb_street|NARR|tender|T
+250|porch|NARR|content|R
+251|factory_gate|NARR|curious|Q
+252|world_map|NARR|revealing|S
+253|ruins_europe|NONE|grave|G
+254|ruins_europe|NONE|grave|G
+255|ruins_asia|NONE|grave|G
+256|world_map|NONE|contrast|S
+257|factory_line|NONE|powerful|P
+258|world_map|NONE|grave|S
+259|factory_line|NONE|powerful|P
+260|docks|NONE|bustling|C
+261|factory_line|NARR|proud|P
+262|docks|NONE|generous|W
+263|docks|MARSHALL|hopeful|S
+264|world_map|NONE|logical|S
+265|world_map|NONE|satisfied|P
+266|japan_factory|NONE|rising|S
+267|japan_factory|NONE|wry, foreshadowing|F
+268|world_map|NONE|optimistic|W
+269|factory_line|NARR,BOSS|busy|W
+270|porch|NARR|humble|R
+271|porch|NARR|hopeful|T
+272|town_street|NARR|grand|P
+273|porch|NARR|reflective, sobering|R
+274|suburb_street|NONE|sober|G
+275|segregation|NONE|grave, honest|G
+276|office_downtown|NONE|sober|G
+277|classroom|KIDS|uneasy|A
+278|suburb_street|NONE|sober|R
+279|suburb_street|NONE|sober|R
+280|home_ext|NONE|turning back, warm|T
+281|porch_sunset|NARR34|tender|T
+282|porch_sunset|NARR34,WIFE|tender|T
+283|porch_sunset|TOMMY,SUSIE,DANNY|tender|T
+284|porch_sunset|NARR34,MILLER|peaceful|T
+285|porch_sunset|NONE|peaceful|T
+286|train_1946|NARR21|reflective|R
+287|porch_sunset|NARR34,WIFE|grateful|T
+288|porch_sunset|NARR34|proud, moved|R
+289|porch_sunset|NONE|golden, final|T
+290|porch_sunset|TOMMY,SUSIE,DANNY|golden, final|T
+291|porch_sunset|NARR34|inviting|Q
+292|porch_sunset|NARR34|reflective|R
+293|porch_sunset|NARR34,WIFE|warm, certain|T
+294|porch_sunset|NARR34|inviting|Q
+295|porch_sunset|NARR34|warm, final|Q

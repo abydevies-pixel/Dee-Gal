@@ -1,0 +1,1003 @@
+beat,start,end,duration_s,motion,scene,image,script_segment
+1,00:00:00.000,00:00:04.167,4.167,push,factory_gate,images/beat_001.png,It's a Friday afternoon in 1950. I'm 25 years old.
+2,00:00:04.167,00:00:07.500,3.333,pan,factory_gate,images/beat_002.png,"I live in a small town in Ohio,"
+3,00:00:07.500,00:00:10.833,3.333,push,factory_gate,images/beat_003.png,and the whistle at the factory where I
+4,00:00:10.833,00:00:14.166,3.333,pull,factory_gate,images/beat_004.png,work has just blown at five o'clock sharp.
+5,00:00:14.166,00:00:18.749,4.583,push,pay_window,images/beat_005.png,"I line up with the other men at a small window,"
+6,00:00:18.749,00:00:23.332,4.583,push,pay_window,images/beat_006.png,and a woman in glasses hands me a brown paper envelope.
+7,00:00:23.332,00:00:27.915,4.583,pan,pay_window,images/beat_007.png,Inside is my pay for the week. Cash. About sixty dollars.
+8,00:00:27.915,00:00:32.082,4.167,push,town_street,images/beat_008.png,"I fold the envelope, put it in my jacket pocket,"
+9,00:00:32.082,00:00:33.332,1.25,pull,town_street,images/beat_009.png,and walk home.
+10,00:00:33.332,00:00:36.665,3.333,push,town_street,images/beat_010.png,"Now, sixty dollars might not sound like much."
+11,00:00:36.665,00:00:40.415,3.75,push,town_street,images/beat_011.png,"But in 1950, it goes a very long way."
+12,00:00:40.415,00:00:44.165,3.75,fade,town_street,images/beat_012.png,"To understand just how far, let's follow that envelope."
+13,00:00:44.165,00:00:46.248,2.083,push,corner_store,images/beat_013.png,"First stop, the corner store."
+14,00:00:46.248,00:00:50.831,4.583,pull,corner_store,images/beat_014.png,I buy a bottle of Coca-Cola for a nickel. Five cents.
+15,00:00:50.831,00:00:55.831,5.0,push,corner_store,images/beat_015.png,A candy bar costs the same. A newspaper costs a few pennies.
+16,00:00:55.831,00:01:00.831,5.0,push,corner_store,images/beat_016.png,"I buy two candy bars for the kids, a paper for myself,"
+17,00:01:00.831,00:01:04.164,3.333,pan,corner_store,images/beat_017.png,and a packet of gum for my wife.
+18,00:01:04.164,00:01:07.081,2.917,push,corner_store,images/beat_018.png,"I hand over a single dollar bill,"
+19,00:01:07.081,00:01:11.248,4.167,pull,corner_store,images/beat_019.png,and the store owner gives me back most of it.
+20,00:01:11.248,00:01:13.331,2.083,push,gas_station,images/beat_020.png,"Second stop, the gas station."
+21,00:01:13.331,00:01:17.498,4.167,push,gas_station,images/beat_021.png,A man in a clean uniform and a little cap
+22,00:01:17.498,00:01:21.248,3.75,pan,gas_station,images/beat_022.png,comes running out before I've even stopped the car.
+23,00:01:21.248,00:01:26.248,5.0,push,gas_station,images/beat_023.png,He fills my tank. He checks my oil. He washes my windshield.
+24,00:01:26.248,00:01:31.248,5.0,pull,gas_station,images/beat_024.png,He checks the air in my tyres. I never leave my seat.
+25,00:01:31.248,00:01:34.581,3.333,push,gas_station,images/beat_025.png,A gallon of gas costs about twenty-seven cents.
+26,00:01:34.581,00:01:38.748,4.167,fade,gas_station,images/beat_026.png,"I fill the whole tank for less than five dollars,"
+27,00:01:38.748,00:01:42.498,3.75,pan,gas_station,images/beat_027.png,"and he says, thank you for your business, sir."
+28,00:01:42.498,00:01:46.665,4.167,push,grocery,images/beat_028.png,"On Saturday morning, my wife and I go grocery shopping."
+29,00:01:46.665,00:01:51.248,4.583,pull,grocery,images/beat_029.png,She has a list written on the back of an envelope.
+30,00:01:51.248,00:01:56.248,5.0,push,grocery,images/beat_030.png,"A loaf of bread, fourteen cents. A dozen eggs, about sixty cents."
+31,00:01:56.248,00:01:59.165,2.917,push,grocery,images/beat_031.png,"A pound of hamburger, around fifty cents."
+32,00:01:59.165,00:02:02.082,2.917,pan,grocery,images/beat_032.png,"A gallon of milk, about eighty cents,"
+33,00:02:02.082,00:02:04.999,2.917,push,grocery,images/beat_033.png,though most weeks the milkman brings it
+34,00:02:04.999,00:02:09.999,5.0,pull,grocery,images/beat_034.png,straight to my door in glass bottles. A whole chicken. Potatoes. Coffee.
+35,00:02:09.999,00:02:14.999,5.0,push,grocery,images/beat_035.png,Flour. Sugar. Cans of soup. A box of cereal for the kids.
+36,00:02:14.999,00:02:18.332,3.333,fade,grocery,images/beat_036.png,I load the car with enough food to
+37,00:02:18.332,00:02:21.665,3.333,pan,grocery,images/beat_037.png,feed a family of four for a week.
+38,00:02:21.665,00:02:24.582,2.917,push,grocery,images/beat_038.png,The bill comes to about fifteen dollars.
+39,00:02:24.582,00:02:28.749,4.167,pull,movies,images/beat_039.png,"On Saturday night, I take my wife to the movies."
+40,00:02:28.749,00:02:33.749,5.0,shake,movies,images/beat_040.png,The tickets cost less than fifty cents each. Popcorn is a dime.
+41,00:02:33.749,00:02:37.082,3.333,push,kitchen,images/beat_041.png,And there's still money left in the envelope.
+42,00:02:37.082,00:02:40.832,3.75,pan,kitchen,images/beat_042.png,"Here's the part that would shock you the most,"
+43,00:02:40.832,00:02:42.915,2.083,shake,kitchen,images/beat_043.png,if you're listening in 2026.
+44,00:02:42.915,00:02:47.915,5.0,pull,kitchen,images/beat_044.png,I am the only one in my house who works for money.
+45,00:02:47.915,00:02:50.415,2.5,shake,kitchen,images/beat_045.png,Just me. One job. One paycheck.
+46,00:02:50.415,00:02:55.415,5.0,push,home_ext,images/beat_046.png,And that one paycheck pays for everything. The house payment. The car.
+47,00:02:55.415,00:02:59.998,4.583,pan,home_ext,images/beat_047.png,The food. The electricity. The doctor when the kids get sick.
+48,00:02:59.998,00:03:02.081,2.083,push,home_ext,images/beat_048.png,Clothes for school. Birthday presents.
+49,00:03:02.081,00:03:05.414,3.333,shake,home_ext,images/beat_049.png,A week at a lake cabin every summer.
+50,00:03:05.414,00:03:08.331,2.917,push,kitchen,images/beat_050.png,My wife stays home with the children.
+51,00:03:08.331,00:03:13.331,5.0,push,kitchen,images/beat_051.png,"That's her choice, and it's the choice most women make in 1950,"
+52,00:03:13.331,00:03:15.831,2.5,pan,kitchen,images/beat_052.png,because most families can afford it.
+53,00:03:15.831,00:03:18.748,2.917,push,kitchen,images/beat_053.png,Nobody on my street works two jobs.
+54,00:03:18.748,00:03:22.915,4.167,pull,kitchen,images/beat_054.png,Nobody takes a night shift just to cover the rent.
+55,00:03:22.915,00:03:25.832,2.917,push,kitchen,images/beat_055.png,"At home, my wife keeps the family's"
+56,00:03:25.832,00:03:28.749,2.917,push,kitchen,images/beat_056.png,money in envelopes in the kitchen drawer.
+57,00:03:28.749,00:03:33.749,5.0,pan,kitchen,images/beat_057.png,One envelope for the house payment. One for food. One for bills.
+58,00:03:33.749,00:03:34.999,1.25,push,kitchen,images/beat_058.png,One for savings.
+59,00:03:34.999,00:03:39.999,5.0,pull,kitchen,images/beat_059.png,"Every Friday, I hand her my pay, and she divides it up,"
+60,00:03:39.999,00:03:41.249,1.25,push,kitchen,images/beat_060.png,envelope by envelope.
+61,00:03:41.249,00:03:43.749,2.5,push,kitchen,images/beat_061.png,"At the end of the month,"
+62,00:03:43.749,00:03:47.499,3.75,pan,kitchen,images/beat_062.png,there's almost always something left in the savings envelope.
+63,00:03:47.499,00:03:48.749,1.25,push,bank,images/beat_063.png,"When there's enough,"
+64,00:03:48.749,00:03:53.749,5.0,pull,bank,images/beat_064.png,she walks to the bank and puts it into a savings account.
+65,00:03:53.749,00:03:58.749,5.0,push,bank,images/beat_065.png,"Or she buys a savings bond for the kids. Twenty-five dollars now,"
+66,00:03:58.749,00:04:03.749,5.0,push,bank,images/beat_066.png,and the government promises to pay us back more in ten years.
+67,00:04:03.749,00:04:06.249,2.5,pan,town_street,images/beat_067.png,There are almost no credit cards.
+68,00:04:06.249,00:04:11.249,5.0,push,town_street,images/beat_068.png,"The very first one, the Diners Club card, only appears in 1950,"
+69,00:04:11.249,00:04:14.999,3.75,pull,town_street,images/beat_069.png,and it's for rich businessmen eating in fancy restaurants.
+70,00:04:14.999,00:04:18.332,3.333,push,town_street,images/beat_070.png,Normal families don't borrow money to buy things.
+71,00:04:18.332,00:04:22.499,4.167,push,town_street,images/beat_071.png,"If we want something big, we save up for it."
+72,00:04:22.499,00:04:24.166,1.667,pan,town_street,images/beat_072.png,Or we use layaway.
+73,00:04:24.166,00:04:27.916,3.75,fade,town_street,images/beat_073.png,"We pay the store a little bit every week,"
+74,00:04:27.916,00:04:32.083,4.167,pull,town_street,images/beat_074.png,"and when it's fully paid for, we take it home."
+75,00:04:32.083,00:04:34.583,2.5,push,living,images/beat_075.png,"When we want a new coat,"
+76,00:04:34.583,00:04:39.583,5.0,push,living,images/beat_076.png,"or a new toy for my son, we open the Sears catalogue."
+77,00:04:39.583,00:04:44.583,5.0,pan,living,images/beat_077.png,It's as thick as a telephone book. It has everything. Clothes. Tools.
+78,00:04:44.583,00:04:49.166,4.583,push,living,images/beat_078.png,"Furniture. Toys. Bicycles. We fill in the order form, mail it,"
+79,00:04:49.166,00:04:53.749,4.583,pull,living,images/beat_079.png,"and a few weeks later, a package arrives at our door."
+80,00:04:53.749,00:04:55.416,1.667,push,christmas,images/beat_080.png,"At Christmas in 1951,"
+81,00:04:55.416,00:04:59.166,3.75,push,christmas,images/beat_081.png,I open the savings envelope and count it at
+82,00:04:59.166,00:05:03.333,4.167,pan,christmas,images/beat_082.png,the kitchen table after the kids are asleep. There's enough.
+83,00:05:03.333,00:05:07.916,4.583,push,christmas,images/beat_083.png,"On Christmas morning, Tommy finds a red bicycle under the tree"
+84,00:05:07.916,00:05:10.833,2.917,pull,christmas,images/beat_084.png,with a big bow on the handlebars.
+85,00:05:10.833,00:05:14.583,3.75,shake,christmas,images/beat_085.png,Susie gets a doll with a real porcelain face
+86,00:05:14.583,00:05:17.916,3.333,push,christmas,images/beat_086.png,and a little stroller to push it in.
+87,00:05:17.916,00:05:21.249,3.333,pan,christmas,images/beat_087.png,My wife gets a new winter coat she's
+88,00:05:21.249,00:05:24.582,3.333,push,christmas,images/beat_088.png,been admiring in a shop window for months.
+89,00:05:24.582,00:05:27.915,3.333,pull,christmas,images/beat_089.png,And nobody had to borrow a single cent.
+90,00:05:27.915,00:05:32.498,4.583,push,town_street_winter,images/beat_090.png,Tommy rides the bike up and down the frozen street in
+91,00:05:32.498,00:05:36.665,4.167,push,town_street_winter,images/beat_091.png,his pyjamas until his mother drags him inside for breakfast.
+92,00:05:36.665,00:05:39.582,2.917,pan,corner_store,images/beat_092.png,Prices barely change from year to year.
+93,00:05:39.582,00:05:42.915,3.333,push,corner_store,images/beat_093.png,"A candy bar costs a nickel in 1950,"
+94,00:05:42.915,00:05:46.248,3.333,pull,corner_store,images/beat_094.png,and it still costs a nickel years later.
+95,00:05:46.248,00:05:51.248,5.0,push,corner_store,images/beat_095.png,"I can plan my life, because I know what things will cost."
+96,00:05:51.248,00:05:54.998,3.75,push,car_lot,images/beat_096.png,And a brand new car? About fifteen hundred dollars.
+97,00:05:54.998,00:05:58.748,3.75,pan,car_lot,images/beat_097.png,About half of what I earn in a year.
+98,00:05:58.748,00:06:02.915,4.167,push,modern2026,images/beat_098.png,"I hear that now, in 2026, a new car often"
+99,00:06:02.915,00:06:06.665,3.75,pull,modern2026,images/beat_099.png,"costs close to a full year's pay, or more."
+100,00:06:06.665,00:06:09.582,2.917,push,modern2026,images/beat_100.png,That a week of groceries for a
+101,00:06:09.582,00:06:12.499,2.917,push,modern2026,images/beat_101.png,family can cost a whole day's wages.
+102,00:06:12.499,00:06:16.666,4.167,pan,modern2026,images/beat_102.png,"And that in most families, both parents work full time,"
+103,00:06:16.666,00:06:20.416,3.75,push,modern2026,images/beat_103.png,and many still struggle to save anything at all.
+104,00:06:20.416,00:06:24.166,3.75,pull,home_ext,images/beat_104.png,"In 1950, I don't think I'm rich. I'm not."
+105,00:06:24.166,00:06:28.749,4.583,push,home_ext,images/beat_105.png,I live in a small house. I drive a normal car.
+106,00:06:28.749,00:06:30.832,2.083,push,home_ext,images/beat_106.png,I eat meatloaf on Tuesdays.
+107,00:06:30.832,00:06:33.749,2.917,pan,bedroom_night,images/beat_107.png,But I never lie awake at night
+108,00:06:33.749,00:06:36.249,2.5,push,bedroom_night,images/beat_108.png,wondering how I'll pay the bills.
+109,00:06:36.249,00:06:39.582,3.333,pull,home_ext,images/beat_109.png,"I'm normal. And in 1950, normal is enough."
+110,00:06:39.582,00:06:42.082,2.5,push,train_1946,images/beat_110.png,"Let's go back a few years,"
+111,00:06:42.082,00:06:47.082,5.0,push,train_1946,images/beat_111.png,to the week I came home from the war. I was 21.
+112,00:06:47.082,00:06:50.415,3.333,pan,train_1946,images/beat_112.png,"I'd spent three years in France and Germany,"
+113,00:06:50.415,00:06:53.748,3.333,push,train_1946,images/beat_113.png,"and I'd seen things I'll never talk about,"
+114,00:06:53.748,00:06:56.248,2.5,pull,train_1946,images/beat_114.png,not even to my own children.
+115,00:06:56.248,00:06:59.165,2.917,push,train_1946,images/beat_115.png,"In 1946, millions of young men are"
+116,00:06:59.165,00:07:03.748,4.583,push,train_1946,images/beat_116.png,returning home at the same time. Everyone wonders the same thing.
+117,00:07:03.748,00:07:05.831,2.083,pan,train_1946,images/beat_117.png,Will there be enough jobs?
+118,00:07:05.831,00:07:07.914,2.083,push,factory_gate,images/beat_118.png,There are more than enough.
+119,00:07:07.914,00:07:12.081,4.167,fade,factory_line,images/beat_119.png,America is booming. Factories that built tanks and planes during
+120,00:07:12.081,00:07:16.664,4.583,shake,factory_line,images/beat_120.png,"the war are now building cars, refrigerators, washing machines, and televisions."
+121,00:07:16.664,00:07:18.331,1.667,shake,factory_line,images/beat_121.png,And everybody wants them.
+122,00:07:18.331,00:07:22.498,4.167,pan,factory_line,images/beat_122.png,"After years of war and rationing, people have saved money,"
+123,00:07:22.498,00:07:24.998,2.5,push,factory_line,images/beat_123.png,and they're ready to spend it.
+124,00:07:24.998,00:07:27.498,2.5,pull,factory_office,images/beat_124.png,"Two weeks after I get home,"
+125,00:07:27.498,00:07:30.415,2.917,push,factory_office,images/beat_125.png,my uncle takes me to the car
+126,00:07:30.415,00:07:35.415,5.0,push,factory_office,images/beat_126.png,parts factory on the edge of town. I walk into the office.
+127,00:07:35.415,00:07:39.165,3.75,pan,factory_office,images/beat_127.png,"A man in a short-sleeved shirt shakes my hand,"
+128,00:07:39.165,00:07:43.332,4.167,push,factory_office,images/beat_128.png,"asks if I served, asks if I can start Monday."
+129,00:07:43.332,00:07:45.832,2.5,pull,factory_office,images/beat_129.png,That's it. That's the whole interview.
+130,00:07:45.832,00:07:50.415,4.583,push,factory_office,images/beat_130.png,No resume. No application form online. No five rounds of interviews.
+131,00:07:50.415,00:07:54.998,4.583,push,factory_office,images/beat_131.png,"A firm handshake, a clean shirt, and a willingness to work."
+132,00:07:54.998,00:07:56.665,1.667,pan,factory_office,images/beat_132.png,That's all it takes.
+133,00:07:56.665,00:07:59.998,3.333,push,factory_line,images/beat_133.png,I didn't go to college. Most people didn't.
+134,00:07:59.998,00:08:04.998,5.0,pull,factory_line,images/beat_134.png,"In 1950, only about one in three Americans has even finished high"
+135,00:08:04.998,00:08:09.581,4.583,push,factory_line,images/beat_135.png,"school, and fewer than one in ten has a college degree."
+136,00:08:09.581,00:08:11.248,1.667,push,factory_line,images/beat_136.png,I don't need one.
+137,00:08:11.248,00:08:15.415,4.167,pan,factory_line,images/beat_137.png,The factory will teach me everything I need to know.
+138,00:08:15.415,00:08:18.332,2.917,push,college,images/beat_138.png,"Now, I could have gone to college."
+139,00:08:18.332,00:08:20.832,2.5,pull,college,images/beat_139.png,"Because I served in the war,"
+140,00:08:20.832,00:08:23.749,2.917,push,college,images/beat_140.png,the government offers to pay for it.
+141,00:08:23.749,00:08:27.916,4.167,push,college,images/beat_141.png,It's part of a new law called the G.I. Bill.
+142,00:08:27.916,00:08:29.999,2.083,pan,college,images/beat_142.png,"It pays for tuition, books,"
+143,00:08:29.999,00:08:34.582,4.583,push,college,images/beat_143.png,and even gives me money to live on while I study.
+144,00:08:34.582,00:08:37.082,2.5,pull,college,images/beat_144.png,Millions of veterans take the offer.
+145,00:08:37.082,00:08:40.415,3.333,push,college,images/beat_145.png,My friend from the army becomes an engineer.
+146,00:08:40.415,00:08:42.498,2.083,push,college,images/beat_146.png,My cousin becomes a teacher.
+147,00:08:42.498,00:08:46.248,3.75,pan,factory_gate,images/beat_147.png,"But I have a girl I want to marry,"
+148,00:08:46.248,00:08:51.248,5.0,push,factory_gate,images/beat_148.png,and I want to start earning. So I take the factory job.
+149,00:08:51.248,00:08:52.915,1.667,pull,factory_line,images/beat_149.png,"On my first day,"
+150,00:08:52.915,00:08:57.915,5.0,push,factory_line,images/beat_150.png,I'm put on the assembly line next to a man named Frank.
+151,00:08:57.915,00:08:59.582,1.667,push,factory_line,images/beat_151.png,Frank is about fifty.
+152,00:08:59.582,00:09:03.749,4.167,pan,factory_line,images/beat_152.png,"He has a grey crew cut, forearms like tree trunks,"
+153,00:09:03.749,00:09:07.499,3.75,push,factory_line,images/beat_153.png,and a laugh you can hear over the machines.
+154,00:09:07.499,00:09:10.832,3.333,pull,factory_line,images/beat_154.png,He's worked at the factory for twenty-two years.
+155,00:09:10.832,00:09:15.415,4.583,push,factory_line,images/beat_155.png,"He never finished high school. And yet, Frank owns a house."
+156,00:09:15.415,00:09:20.415,5.0,push,factory_line,images/beat_156.png,Two cars. A little fishing boat. He's putting his daughter through college.
+157,00:09:20.415,00:09:24.165,3.75,pan,factory_break,images/beat_157.png,"On my lunch break, sitting on an upturned crate,"
+158,00:09:24.165,00:09:27.082,2.917,push,factory_break,images/beat_158.png,I ask him how he did it.
+159,00:09:27.082,00:09:31.249,4.167,pull,factory_break,images/beat_159.png,Frank just shrugs and takes a bite of his sandwich.
+160,00:09:31.249,00:09:35.832,4.583,push,factory_break,images/beat_160.png,"You show up, kid, he says. You just keep showing up."
+161,00:09:35.832,00:09:38.749,2.917,push,factory_line,images/beat_161.png,That's how it works in the 1950s.
+162,00:09:38.749,00:09:41.666,2.917,pan,factory_line,images/beat_162.png,"You get a job, you work hard,"
+163,00:09:41.666,00:09:44.583,2.917,push,factory_line,images/beat_163.png,and the company takes care of you.
+164,00:09:44.583,00:09:47.500,2.917,pull,factory_line,images/beat_164.png,"Once I'm hired, I'm expected to stay."
+165,00:09:47.500,00:09:51.667,4.167,push,factory_line,images/beat_165.png,"Many men work for the same company for twenty, thirty,"
+166,00:09:51.667,00:09:52.917,1.25,push,factory_line,images/beat_166.png,even forty years.
+167,00:09:52.917,00:09:57.084,4.167,pan,factory_line,images/beat_167.png,Some families have three generations working at the same factory.
+168,00:09:57.084,00:10:00.834,3.75,push,factory_line,images/beat_168.png,"Grandfather, father, and son, all punching the same clock."
+169,00:10:00.834,00:10:05.834,5.0,pull,factory_line,images/beat_169.png,And the company rewards that loyalty. It pays for my health insurance.
+170,00:10:05.834,00:10:09.167,3.333,push,factory_line,images/beat_170.png,"When I get sick, I still get paid."
+171,00:10:09.167,00:10:14.167,5.0,push,factory_line,images/beat_171.png,"Every summer, I get a paid vacation. And when I finally retire,"
+172,00:10:14.167,00:10:17.917,3.75,pan,factory_line,images/beat_172.png,the company will send me a pension check every
+173,00:10:17.917,00:10:21.250,3.333,push,factory_line,images/beat_173.png,single month for the rest of my life.
+174,00:10:21.250,00:10:26.250,5.0,pull,factory_line,images/beat_174.png,I never have to worry about saving for retirement on my own.
+175,00:10:26.250,00:10:27.917,1.667,push,factory_line,images/beat_175.png,It's taken care of.
+176,00:10:27.917,00:10:32.500,4.583,push,union_hall,images/beat_176.png,"About one in three workers in America belongs to a union,"
+177,00:10:32.500,00:10:36.667,4.167,pan,union_hall,images/beat_177.png,"and my factory is a union shop. Every few years,"
+178,00:10:36.667,00:10:41.667,5.0,push,union_hall,images/beat_178.png,the union sits down with the company and negotiates a new contract.
+179,00:10:41.667,00:10:45.834,4.167,shake,union_hall,images/beat_179.png,"Every time, my pay goes up. My benefits get better."
+180,00:10:45.834,00:10:47.917,2.083,push,union_hall,images/beat_180.png,My hours stay the same.
+181,00:10:47.917,00:10:51.667,3.75,push,factory_gate,images/beat_181.png,I work forty hours a week. Monday to Friday.
+182,00:10:51.667,00:10:53.334,1.667,pan,factory_gate,images/beat_182.png,Eight hours a day.
+183,00:10:53.334,00:10:57.084,3.75,push,factory_gate,images/beat_183.png,"When the whistle blows at five, I go home."
+184,00:10:57.084,00:11:02.084,5.0,pull,factory_gate,images/beat_184.png,Nobody calls me in the evening. Nobody sends me messages at midnight.
+185,00:11:02.084,00:11:05.001,2.917,push,factory_gate,images/beat_185.png,"There are no emails, no work phones,"
+186,00:11:05.001,00:11:07.501,2.5,push,factory_gate,images/beat_186.png,no checking in from the beach.
+187,00:11:07.501,00:11:11.668,4.167,pan,factory_gate,images/beat_187.png,"When I leave the factory, work stays at the factory."
+188,00:11:11.668,00:11:16.668,5.0,push,factory_line,images/beat_188.png,"If the factory needs extra help, I can work overtime on Saturday,"
+189,00:11:16.668,00:11:20.001,3.333,pull,factory_line,images/beat_189.png,and I get paid time and a half.
+190,00:11:20.001,00:11:25.001,5.0,push,factory_line,images/beat_190.png,"Most months, I say yes. That's the money for the lake cabin."
+191,00:11:25.001,00:11:28.751,3.75,push,town_street,images/beat_191.png,"Unemployment in the 1950s is low. In some years,"
+192,00:11:28.751,00:11:33.751,5.0,pan,town_street,images/beat_192.png,only about three out of every hundred workers can't find a job.
+193,00:11:33.751,00:11:36.251,2.5,push,town_street,images/beat_193.png,"If a man gets laid off,"
+194,00:11:36.251,00:11:40.418,4.167,pull,town_street,images/beat_194.png,he can usually find another job within weeks. Sometimes days.
+195,00:11:40.418,00:11:44.585,4.167,push,office_downtown,images/beat_195.png,"And it's not just factories. Offices are growing fast, too."
+196,00:11:44.585,00:11:48.752,4.167,push,office_downtown,images/beat_196.png,"Companies need clerks, typists, salesmen, managers. Department stores need clerks."
+197,00:11:48.752,00:11:52.919,4.167,pan,office_downtown,images/beat_197.png,"Banks need tellers. New towns need teachers, mailmen, policemen, nurses."
+198,00:11:52.919,00:11:55.836,2.917,push,office_downtown,images/beat_198.png,My sister gets a job as a
+199,00:11:55.836,00:11:58.336,2.5,pull,office_downtown,images/beat_199.png,"secretary at an insurance company downtown,"
+200,00:11:58.336,00:12:01.253,2.917,push,office_downtown,images/beat_200.png,typing letters on a big black typewriter.
+201,00:12:01.253,00:12:05.003,3.75,push,soda_fountain,images/beat_201.png,"Teenagers work, too. My nephew pumps gas every summer."
+202,00:12:05.003,00:12:09.586,4.583,pan,soda_fountain,images/beat_202.png,"My neighbour's daughter works behind the counter at the soda fountain,"
+203,00:12:09.586,00:12:11.669,2.083,push,soda_fountain,images/beat_203.png,making milkshakes and banana splits.
+204,00:12:11.669,00:12:15.002,3.333,pull,soda_fountain,images/beat_204.png,They save their money for cars and college.
+205,00:12:15.002,00:12:18.752,3.75,push,company_picnic,images/beat_205.png,"Every year, the company holds a summer picnic for"
+206,00:12:18.752,00:12:21.252,2.5,push,company_picnic,images/beat_206.png,all the workers and their families.
+207,00:12:21.252,00:12:25.419,4.167,pan,company_picnic,images/beat_207.png,"There are hot dogs and potato salad, a three-legged race,"
+208,00:12:25.419,00:12:26.669,1.25,fade,company_picnic,images/beat_208.png,a pie-eating contest.
+209,00:12:26.669,00:12:31.669,5.0,pull,company_picnic,images/beat_209.png,"The boss himself stands behind the grill, flipping burgers in an apron."
+210,00:12:31.669,00:12:35.419,3.75,push,company_picnic,images/beat_210.png,He knows my name. He knows my wife's name.
+211,00:12:35.419,00:12:38.336,2.917,push,company_picnic,images/beat_211.png,He asks how my kids are doing.
+212,00:12:38.336,00:12:43.336,5.0,pan,modern2026,images/beat_212.png,"I hear that now, in 2026, people change jobs every few years,"
+213,00:12:43.336,00:12:45.836,2.5,push,modern2026,images/beat_213.png,and some change careers several times.
+214,00:12:45.836,00:12:48.753,2.917,pull,modern2026,images/beat_214.png,That a college degree often comes with
+215,00:12:48.753,00:12:51.670,2.917,push,modern2026,images/beat_215.png,tens of thousands of dollars in debt.
+216,00:12:51.670,00:12:55.837,4.167,push,modern2026,images/beat_216.png,"That pensions are rare, many jobs don't include health insurance,"
+217,00:12:55.837,00:12:59.170,3.333,pan,modern2026,images/beat_217.png,and work follows people home on their phones.
+218,00:12:59.170,00:13:02.087,2.917,push,home_ext,images/beat_218.png,"In 1950, I don't update my resume."
+219,00:13:02.087,00:13:05.420,3.333,fade,home_ext,images/beat_219.png,I don't scroll job websites late at night.
+220,00:13:05.420,00:13:10.420,5.0,push,home_ext,images/beat_220.png,I don't worry that a machine or a computer will replace me.
+221,00:13:10.420,00:13:12.087,1.667,push,factory_gate,images/beat_221.png,I just show up.
+222,00:13:12.087,00:13:15.837,3.75,pan,factory_gate,images/beat_222.png,Work is steady. Work is simple. Work is safe.
+223,00:13:15.837,00:13:20.837,5.0,push,inlaws,images/beat_223.png,"When I first get married, in 1947, I don't have a house."
+224,00:13:20.837,00:13:22.920,2.083,pull,inlaws,images/beat_224.png,Almost nobody my age does.
+225,00:13:22.920,00:13:26.670,3.75,push,town_street,images/beat_225.png,"During the war, hardly any new homes were built."
+226,00:13:26.670,00:13:31.670,5.0,push,town_street,images/beat_226.png,"Now, millions of soldiers are coming home, getting married, and starting families,"
+227,00:13:31.670,00:13:36.253,4.583,pan,town_street,images/beat_227.png,all at the same time. There's nowhere for them to live.
+228,00:13:36.253,00:13:39.170,2.917,push,inlaws,images/beat_228.png,"So, like millions of other young couples,"
+229,00:13:39.170,00:13:42.087,2.917,pull,inlaws,images/beat_229.png,we move in with my wife's parents.
+230,00:13:42.087,00:13:44.587,2.5,push,inlaws,images/beat_230.png,"I sleep in her old bedroom,"
+231,00:13:44.587,00:13:48.754,4.167,push,inlaws,images/beat_231.png,with her childhood dolls still lined up on the shelf.
+232,00:13:48.754,00:13:53.754,5.0,fade,inlaws,images/beat_232.png,Her father snores so loudly I can hear it through the wall.
+233,00:13:53.754,00:13:57.087,3.333,push,inlaws,images/beat_233.png,Her mother checks what time we come home.
+234,00:13:57.087,00:14:01.254,4.167,pull,inlaws,images/beat_234.png,"Every morning, I wait in line for the one bathroom."
+235,00:14:01.254,00:14:05.004,3.75,push,inlaws,images/beat_235.png,I love them. But we need our own place.
+236,00:14:05.004,00:14:10.004,5.0,push,kitchen_inlaws,images/beat_236.png,"Then, in 1949, my wife shows me an advertisement in the newspaper."
+237,00:14:10.004,00:14:15.004,5.0,pan,newspaper,images/beat_237.png,Brand new homes. Just outside of town. No money down for veterans.
+238,00:14:15.004,00:14:18.754,3.75,push,car_road,images/beat_238.png,"That Sunday, we drive out to take a look."
+239,00:14:18.754,00:14:22.504,3.75,pull,construction,images/beat_239.png,"A year ago, the land was a potato farm."
+240,00:14:22.504,00:14:25.421,2.917,shake,construction,images/beat_240.png,"Now, as far as I can see,"
+241,00:14:25.421,00:14:30.421,5.0,push,construction,images/beat_241.png,there are rows and rows of small new houses. Some are finished.
+242,00:14:30.421,00:14:32.504,2.083,pan,construction,images/beat_242.png,Some are just wooden frames.
+243,00:14:32.504,00:14:37.087,4.583,push,construction,images/beat_243.png,"Trucks are driving in and out, carrying lumber, bricks and pipes."
+244,00:14:37.087,00:14:40.420,3.333,pull,construction,images/beat_244.png,"There are men everywhere, hammering, painting, laying sidewalks."
+245,00:14:40.420,00:14:44.170,3.75,push,construction,images/beat_245.png,"The builders have turned house-building into an assembly line,"
+246,00:14:44.170,00:14:47.920,3.75,push,construction,images/beat_246.png,just like my factory. One team pours the concrete.
+247,00:14:47.920,00:14:52.920,5.0,pan,construction,images/beat_247.png,The next team builds the walls. The next team does the roof.
+248,00:14:52.920,00:14:55.837,2.917,push,construction,images/beat_248.png,"Then the plumbers, the electricians, the painters."
+249,00:14:55.837,00:14:59.170,3.333,pull,construction,images/beat_249.png,"In the most famous of these new towns,"
+250,00:14:59.170,00:15:02.087,2.917,push,construction,images/beat_250.png,"a place called Levittown in New York,"
+251,00:15:02.087,00:15:06.254,4.167,push,construction,images/beat_251.png,the builders are finishing a new house every sixteen minutes.
+252,00:15:06.254,00:15:10.421,4.167,pan,construction,images/beat_252.png,This new kind of neighbourhood has a name. A suburb.
+253,00:15:10.421,00:15:15.421,5.0,push,model_home,images/beat_253.png,A salesman in a straw hat shows me around the model home.
+254,00:15:15.421,00:15:17.921,2.5,pull,model_home,images/beat_254.png,It's small. Two bedrooms. One bathroom.
+255,00:15:17.921,00:15:20.838,2.917,push,model_home,images/beat_255.png,A living room with a big window.
+256,00:15:20.838,00:15:25.838,5.0,push,model_home,images/beat_256.png,A kitchen with a brand new refrigerator and a stove already installed.
+257,00:15:25.838,00:15:30.838,5.0,pan,model_home,images/beat_257.png,A little attic we could turn into a third bedroom one day.
+258,00:15:30.838,00:15:32.921,2.083,push,model_home,images/beat_258.png,"A lawn in the front,"
+259,00:15:32.921,00:15:37.921,5.0,pull,model_home,images/beat_259.png,and a yard in the back big enough for a swing set.
+260,00:15:37.921,00:15:42.088,4.167,push,model_home,images/beat_260.png,"To my wife and me, it looks like a palace."
+261,00:15:42.088,00:15:45.005,2.917,push,model_home,images/beat_261.png,Then the salesman tells me the price.
+262,00:15:45.005,00:15:47.505,2.5,pan,model_home,images/beat_262.png,"About seven thousand, five hundred dollars."
+263,00:15:47.505,00:15:50.422,2.917,push,model_home,images/beat_263.png,I do the maths in my head.
+264,00:15:50.422,00:15:53.755,3.333,pull,model_home,images/beat_264.png,I earn about three thousand dollars a year.
+265,00:15:53.755,00:15:57.088,3.333,push,model_home,images/beat_265.png,That means the whole house costs about two
+266,00:15:57.088,00:16:00.005,2.917,push,model_home,images/beat_266.png,and a half years of my pay.
+267,00:16:00.005,00:16:03.755,3.75,pan,model_home,images/beat_267.png,Not ten years. Not twenty. Two and a half.
+268,00:16:03.755,00:16:07.505,3.75,push,bank,images/beat_268.png,"And because I served in the war, the G.I."
+269,00:16:07.505,00:16:11.672,4.167,pull,bank,images/beat_269.png,"Bill helps me again. The government guarantees my home loan,"
+270,00:16:11.672,00:16:16.672,5.0,push,bank,images/beat_270.png,so the bank will lend me the money with almost nothing down.
+271,00:16:16.672,00:16:20.005,3.333,push,bank,images/beat_271.png,My monthly payment will be about sixty dollars.
+272,00:16:20.005,00:16:23.338,3.333,pan,bank,images/beat_272.png,That's less than a lot of people pay
+273,00:16:23.338,00:16:26.671,3.333,push,bank,images/beat_273.png,to rent a cramped apartment in the city.
+274,00:16:26.671,00:16:29.171,2.5,pull,bank,images/beat_274.png,I sign the papers that afternoon.
+275,00:16:29.171,00:16:32.088,2.917,push,bank,images/beat_275.png,My wife's hand is shaking so much
+276,00:16:32.088,00:16:34.588,2.5,shake,bank,images/beat_276.png,she can barely write her name.
+277,00:16:34.588,00:16:37.505,2.917,pan,home_ext,images/beat_277.png,"Three months later, I get the keys."
+278,00:16:37.505,00:16:41.672,4.167,push,truck,images/beat_278.png,I drive out on a sunny Saturday with everything we
+279,00:16:41.672,00:16:46.255,4.583,pull,truck,images/beat_279.png,own packed into the back of a borrowed truck. A bed.
+280,00:16:46.255,00:16:48.338,2.083,push,truck,images/beat_280.png,A kitchen table. Four chairs.
+281,00:16:48.338,00:16:52.921,4.583,shake,truck,images/beat_281.png,A box of dishes that were a wedding present. A radio.
+282,00:16:52.921,00:16:54.588,1.667,pan,truck,images/beat_282.png,My wife's sewing machine.
+283,00:16:54.588,00:16:56.255,1.667,push,truck,images/beat_283.png,That's it. That's everything.
+284,00:16:56.255,00:16:59.588,3.333,pull,kitchen_empty,images/beat_284.png,The house is so empty our voices echo.
+285,00:16:59.588,00:17:03.338,3.75,push,kitchen_empty,images/beat_285.png,"That first night, we don't even have a sofa."
+286,00:17:03.338,00:17:06.255,2.917,push,kitchen_empty,images/beat_286.png,So my wife and I sit on
+287,00:17:06.255,00:17:11.255,5.0,pan,kitchen_empty,images/beat_287.png,"the kitchen floor with the windows open, eating sandwiches off a plate,"
+288,00:17:11.255,00:17:15.005,3.75,push,kitchen_empty,images/beat_288.png,listening to the crickets in the brand new lawn.
+289,00:17:15.005,00:17:20.005,5.0,pull,kitchen_empty,images/beat_289.png,"She leans her head on my shoulder and says, this is ours."
+290,00:17:20.005,00:17:24.588,4.583,push,home_ext,images/beat_290.png,My parents never owned a home. They rented their whole lives.
+291,00:17:24.588,00:17:28.755,4.167,shake,home_ext,images/beat_291.png,My grandparents lived in a crowded apartment above a shop.
+292,00:17:28.755,00:17:31.672,2.917,pan,home_ext,images/beat_292.png,"And here I am, 24 years old,"
+293,00:17:31.672,00:17:36.672,5.0,push,home_ext,images/beat_293.png,"a factory worker with no college degree, and I own a house."
+294,00:17:36.672,00:17:41.672,5.0,pull,suburb_street,images/beat_294.png,"Within weeks, the street fills up. Every house gets a new family."
+295,00:17:41.672,00:17:45.839,4.167,shake,suburb_street,images/beat_295.png,And they're all just like me. Young veterans. Young wives.
+296,00:17:45.839,00:17:50.006,4.167,push,suburb_street,images/beat_296.png,"Babies on the way. Everybody is starting from scratch, together."
+297,00:17:50.006,00:17:53.756,3.75,pan,suburb_street,images/beat_297.png,"On weekends, the whole street works on their houses."
+298,00:17:53.756,00:17:58.756,5.0,push,suburb_street,images/beat_298.png,I plant a tree in the front yard. I build a fence.
+299,00:17:58.756,00:18:01.673,2.917,pull,suburb_street,images/beat_299.png,"I help my neighbour paint his garage,"
+300,00:18:01.673,00:18:06.256,4.583,push,suburb_street,images/beat_300.png,and he helps me lay a path to my front door.
+301,00:18:06.256,00:18:10.006,3.75,fade,suburb_street,images/beat_301.png,Nobody hires anyone. We all just help each other.
+302,00:18:10.006,00:18:12.089,2.083,pan,home_ext,images/beat_302.png,"Over the next few years,"
+303,00:18:12.089,00:18:16.256,4.167,push,home_ext,images/beat_303.png,I turn the attic into a bedroom for the kids.
+304,00:18:16.256,00:18:20.839,4.583,pull,home_ext,images/beat_304.png,I build a little patio out back with my own hands.
+305,00:18:20.839,00:18:24.589,3.75,push,home_ext,images/beat_305.png,I plant roses along the fence for my wife.
+306,00:18:24.589,00:18:29.589,5.0,push,kitchen,images/beat_306.png,"And slowly, the house fills up. Furniture. Toys. Pictures on the walls."
+307,00:18:29.589,00:18:32.089,2.5,pan,kitchen,images/beat_307.png,"Pencil marks on the kitchen doorframe,"
+308,00:18:32.089,00:18:35.006,2.917,push,kitchen,images/beat_308.png,showing how tall the kids are getting.
+309,00:18:35.006,00:18:37.923,2.917,pull,suburb_street,images/beat_309.png,"By 1960, about six out of every"
+310,00:18:37.923,00:18:42.923,5.0,fade,suburb_street,images/beat_310.png,ten American families own their home. More than ever before in history.
+311,00:18:42.923,00:18:45.006,2.083,push,kitchen,images/beat_311.png,And there's one more thing.
+312,00:18:45.006,00:18:50.006,5.0,pan,kitchen,images/beat_312.png,A home loan in the 1950s usually lasts twenty or twenty-five years.
+313,00:18:50.006,00:18:52.089,2.083,push,kitchen,images/beat_313.png,"So if I keep paying,"
+314,00:18:52.089,00:18:55.422,3.333,pull,kitchen,images/beat_314.png,"by the time I'm in my late forties,"
+315,00:18:55.422,00:19:00.005,4.583,push,kitchen,images/beat_315.png,the house will be completely paid off. No more payments. Ever.
+316,00:19:00.005,00:19:04.588,4.583,push,kitchen,images/beat_316.png,"I'll own it outright, before my kids have even finished college."
+317,00:19:04.588,00:19:09.171,4.583,pan,kitchen,images/beat_317.png,My wife has already decided what she'll do on that day.
+318,00:19:09.171,00:19:12.088,2.917,push,kitchen,images/beat_318.png,She's going to frame the last payment
+319,00:19:12.088,00:19:15.005,2.917,pull,kitchen,images/beat_319.png,"slip and hang it in the kitchen,"
+320,00:19:15.005,00:19:18.755,3.75,push,kitchen,images/beat_320.png,right next to the pencil marks on the doorframe.
+321,00:19:18.755,00:19:23.338,4.583,push,modern2026,images/beat_321.png,"I hear that now, in 2026, in many parts of America,"
+322,00:19:23.338,00:19:25.421,2.083,pan,modern2026,images/beat_322.png,"a house costs five, six,"
+323,00:19:25.421,00:19:28.754,3.333,push,modern2026,images/beat_323.png,even seven years of an average family's income.
+324,00:19:28.754,00:19:33.754,5.0,pull,modern2026,images/beat_324.png,"That many young people can't buy their first home until their thirties,"
+325,00:19:33.754,00:19:36.671,2.917,push,modern2026,images/beat_325.png,"if they can buy one at all,"
+326,00:19:36.671,00:19:40.838,4.167,push,modern2026,images/beat_326.png,and that rent takes a huge part of every paycheck.
+327,00:19:40.838,00:19:45.838,5.0,pan,suburb_street,images/beat_327.png,"In 1950, a young man with a high school diploma and a"
+328,00:19:45.838,00:19:50.005,4.167,push,suburb_street,images/beat_328.png,factory job can buy a house before his 26th birthday.
+329,00:19:50.005,00:19:54.588,4.583,pull,home_ext,images/beat_329.png,My parents never owned a home. I own one at 24.
+330,00:19:54.588,00:19:59.588,5.0,push,townhall,images/beat_330.png,"I meet my wife at a dance, in the summer of 1946."
+331,00:19:59.588,00:20:03.755,4.167,push,townhall,images/beat_331.png,"It's at the town hall, on a warm Saturday night."
+332,00:20:03.755,00:20:08.755,5.0,fade,townhall,images/beat_332.png,There's a band playing swing music. Paper lanterns hang from the ceiling.
+333,00:20:08.755,00:20:11.672,2.917,push,townhall,images/beat_333.png,Half the young men in the room
+334,00:20:11.672,00:20:14.172,2.5,pull,townhall,images/beat_334.png,"are still wearing their army uniforms,"
+335,00:20:14.172,00:20:17.505,3.333,push,townhall,images/beat_335.png,because they don't own any other nice clothes.
+336,00:20:17.505,00:20:22.505,5.0,push,townhall,images/beat_336.png,"She's standing by the punch bowl with her friends, laughing at something."
+337,00:20:22.505,00:20:27.088,4.583,pan,townhall,images/beat_337.png,She has a blue dress and a ribbon in her hair.
+338,00:20:27.088,00:20:30.838,3.75,fade,townhall,images/beat_338.png,I watch her for twenty minutes before I finally
+339,00:20:30.838,00:20:34.171,3.333,pull,townhall,images/beat_339.png,find the courage to ask her to dance.
+340,00:20:34.171,00:20:38.754,4.583,push,townhall,images/beat_340.png,I'm a terrible dancer. I step on her feet three times.
+341,00:20:38.754,00:20:42.087,3.333,push,townhall,images/beat_341.png,She laughs and tells me to keep trying.
+342,00:20:42.087,00:20:46.670,4.583,pan,townhall,images/beat_342.png,I ask if I can see her again. She says yes.
+343,00:20:46.670,00:20:49.170,2.5,push,living,images/beat_343.png,"In the 1950s, dating has rules."
+344,00:20:49.170,00:20:52.087,2.917,pull,inlaws_porch,images/beat_344.png,I call her on the telephone in
+345,00:20:52.087,00:20:57.087,5.0,push,inlaws_porch,images/beat_345.png,"the hallway of her parents' house, knowing her whole family is listening."
+346,00:20:57.087,00:21:02.087,5.0,push,inlaws_porch,images/beat_346.png,"On my first date, I pick her up at the front door,"
+347,00:21:02.087,00:21:04.587,2.5,pan,inlaws_porch,images/beat_347.png,and I shake her father's hand.
+348,00:21:04.587,00:21:08.754,4.167,push,inlaws_porch,images/beat_348.png,"He looks me up and down, asks where I work,"
+349,00:21:08.754,00:21:12.921,4.167,pull,inlaws_porch,images/beat_349.png,and tells me to have her home by ten o'clock.
+350,00:21:12.921,00:21:15.838,2.917,push,soda_fountain,images/beat_350.png,"I take her to a soda fountain,"
+351,00:21:15.838,00:21:19.588,3.75,push,soda_fountain,images/beat_351.png,and we share a chocolate milkshake with two straws.
+352,00:21:19.588,00:21:24.171,4.583,pan,soda_fountain,images/beat_352.png,"The next week, I take her to the drive-in movie theatre."
+353,00:21:24.171,00:21:27.088,2.917,push,soda_fountain,images/beat_353.png,"The week after, we go roller skating,"
+354,00:21:27.088,00:21:30.838,3.75,pull,soda_fountain,images/beat_354.png,and she holds my arm so she doesn't fall.
+355,00:21:30.838,00:21:35.838,5.0,push,inlaws_porch,images/beat_355.png,"Six months later, I ask her father for permission to marry her."
+356,00:21:35.838,00:21:40.421,4.583,push,inlaws_porch,images/beat_356.png,"Then I get down on one knee on her front porch,"
+357,00:21:40.421,00:21:44.588,4.167,pan,inlaws_porch,images/beat_357.png,with a small ring I saved for months to buy.
+358,00:21:44.588,00:21:48.338,3.75,push,inlaws_porch,images/beat_358.png,She says yes before I've even finished the question.
+359,00:21:48.338,00:21:53.338,5.0,pull,church,images/beat_359.png,"We get married in 1947, in the church where she was baptised."
+360,00:21:53.338,00:21:57.505,4.167,push,church,images/beat_360.png,The whole town comes. Her mother cries. My mother cries.
+361,00:21:57.505,00:22:01.255,3.75,push,church,images/beat_361.png,My father gives a speech that's much too long.
+362,00:22:01.255,00:22:04.588,3.333,pan,church,images/beat_362.png,"There's cake and punch in the church basement,"
+363,00:22:04.588,00:22:09.171,4.583,push,church,images/beat_363.png,and a band plays the same song we first danced to.
+364,00:22:09.171,00:22:13.338,4.167,pull,niagara,images/beat_364.png,"For our honeymoon, we take a train to Niagara Falls,"
+365,00:22:13.338,00:22:16.255,2.917,push,niagara,images/beat_365.png,like almost every young couple in America.
+366,00:22:16.255,00:22:21.255,5.0,fade,niagara,images/beat_366.png,"We stand at the railing in raincoats, getting soaked by the spray,"
+367,00:22:21.255,00:22:22.505,1.25,pan,niagara,images/beat_367.png,laughing like children.
+368,00:22:22.505,00:22:24.172,1.667,push,niagara,images/beat_368.png,I'm 22. She's 20.
+369,00:22:24.172,00:22:29.172,5.0,pull,town_street,images/beat_369.png,"In 1950, that's completely normal. The average man marries at around 23."
+370,00:22:29.172,00:22:33.339,4.167,push,town_street,images/beat_370.png,"The average woman, around 20. Nobody thinks it's too young."
+371,00:22:33.339,00:22:37.089,3.75,push,town_street,images/beat_371.png,We don't wait until we have everything figured out.
+372,00:22:37.089,00:22:39.172,2.083,pan,town_street,images/beat_372.png,We figure it out together.
+373,00:22:39.172,00:22:43.339,4.167,fade,church,images/beat_373.png,"And most marriages last. In the 1950s, divorce is rare,"
+374,00:22:43.339,00:22:47.922,4.583,pull,church,images/beat_374.png,and many people think of marriage as a promise for life.
+375,00:22:47.922,00:22:52.922,5.0,push,church,images/beat_375.png,"When couples have problems, they don't give up easily. Their families help."
+376,00:22:52.922,00:22:55.422,2.5,push,church,images/beat_376.png,Their church helps. Their neighbours help.
+377,00:22:55.422,00:22:59.589,4.167,pan,kitchen,images/beat_377.png,My son is born in 1948. My daughter in 1950.
+378,00:22:59.589,00:23:02.089,2.5,push,kitchen,images/beat_378.png,And a second son in 1953.
+379,00:23:02.089,00:23:03.339,1.25,pull,suburb_street,images/beat_379.png,I'm not special.
+380,00:23:03.339,00:23:07.506,4.167,push,suburb_street,images/beat_380.png,"Every couple on my street has two, three, four kids."
+381,00:23:07.506,00:23:12.506,5.0,push,suburb_street,images/beat_381.png,"Between 1946 and 1964, around seventy-six million babies are born in America."
+382,00:23:12.506,00:23:17.089,4.583,pan,suburb_street,images/beat_382.png,More than ever before. The newspapers call it the Baby Boom.
+383,00:23:17.089,00:23:20.006,2.917,push,kitchen,images/beat_383.png,"In my house, everyone has a role."
+384,00:23:20.006,00:23:23.339,3.333,pull,kitchen,images/beat_384.png,My wife runs the home like a general.
+385,00:23:23.339,00:23:26.672,3.333,push,kitchen,images/beat_385.png,"She cooks, she cleans, she manages the money,"
+386,00:23:26.672,00:23:31.672,5.0,push,kitchen,images/beat_386.png,she knows where everything is and when every school play is happening.
+387,00:23:31.672,00:23:36.672,5.0,pan,kitchen,images/beat_387.png,"I go to work, I mow the lawn, I fix whatever breaks,"
+388,00:23:36.672,00:23:39.589,2.917,push,kitchen,images/beat_388.png,and I carve the turkey at Thanksgiving.
+389,00:23:39.589,00:23:42.506,2.917,pull,kitchen,images/beat_389.png,Not every couple wants it that way.
+390,00:23:42.506,00:23:45.839,3.333,push,kitchen,images/beat_390.png,But most of the women on my street
+391,00:23:45.839,00:23:48.756,2.917,push,kitchen,images/beat_391.png,"wouldn't trade places with their own mothers,"
+392,00:23:48.756,00:23:53.756,5.0,pan,kitchen,images/beat_392.png,who scrubbed laundry by hand and worried about money every single day.
+393,00:23:53.756,00:23:58.756,5.0,push,dining,images/beat_393.png,"Every evening at six o'clock, the family sits down to dinner together."
+394,00:23:58.756,00:24:03.339,4.583,pull,dining,images/beat_394.png,Meatloaf. Pot roast. Fried chicken. Tuna casserole on Fridays. No television.
+395,00:24:03.339,00:24:07.922,4.583,push,dining,images/beat_395.png,"No phones. Just the five of us, talking about our day."
+396,00:24:07.922,00:24:12.505,4.583,push,dining,images/beat_396.png,"The kids tell me about school. I tell them about Frank,"
+397,00:24:12.505,00:24:15.838,3.333,pan,dining,images/beat_397.png,who fell asleep on his lunch break and
+398,00:24:15.838,00:24:18.755,2.917,push,dining,images/beat_398.png,got his tie glued to the bench.
+399,00:24:18.755,00:24:23.338,4.583,pull,porch,images/beat_399.png,"After dinner, my wife and I sit on the front porch"
+400,00:24:23.338,00:24:26.671,3.333,push,porch,images/beat_400.png,while the kids chase fireflies in the yard.
+401,00:24:26.671,00:24:31.254,4.583,push,porch,images/beat_401.png,We talk about the future. The kids' college. A bigger car.
+402,00:24:31.254,00:24:34.171,2.917,pan,porch,images/beat_402.png,A trip to the ocean one day.
+403,00:24:34.171,00:24:37.088,2.917,push,townhall,images/beat_403.png,"On my tenth wedding anniversary, in 1957,"
+404,00:24:37.088,00:24:40.005,2.917,pull,townhall,images/beat_404.png,I take her back to the same
+405,00:24:40.005,00:24:45.005,5.0,push,townhall,images/beat_405.png,town hall where we first met. It's a Saturday night dance again.
+406,00:24:45.005,00:24:47.922,2.917,push,townhall,images/beat_406.png,The band even plays the same song.
+407,00:24:47.922,00:24:52.505,4.583,pan,townhall,images/beat_407.png,I'm still a terrible dancer. I still step on her feet.
+408,00:24:52.505,00:24:56.255,3.75,push,townhall,images/beat_408.png,She still laughs and tells me to keep trying.
+409,00:24:56.255,00:24:59.588,3.333,pull,kitchen,images/beat_409.png,Life isn't perfect. We argue about money sometimes.
+410,00:24:59.588,00:25:02.921,3.333,push,kitchen,images/beat_410.png,"We argue about her mother, quite a lot."
+411,00:25:02.921,00:25:07.921,5.0,push,kitchen,images/beat_411.png,"But at the end of every day, we're on the same side."
+412,00:25:07.921,00:25:10.004,2.083,pan,porch,images/beat_412.png,It feels like a team.
+413,00:25:10.004,00:25:12.087,2.083,push,world_map,images/beat_413.png,"In the summer of 1950,"
+414,00:25:12.087,00:25:16.670,4.583,pull,world_map,images/beat_414.png,"a war breaks out on the other side of the world,"
+415,00:25:16.670,00:25:18.753,2.083,push,world_map,images/beat_415.png,in a country called Korea.
+416,00:25:18.753,00:25:20.836,2.083,push,train_station,images/beat_416.png,America sends soldiers to help.
+417,00:25:20.836,00:25:25.419,4.583,pan,train_station,images/beat_417.png,"One of them is my younger cousin, Billy. He's only 19."
+418,00:25:25.419,00:25:30.419,5.0,push,train_station,images/beat_418.png,"My whole family goes to the train station to see him off,"
+419,00:25:30.419,00:25:33.336,2.917,pull,train_station,images/beat_419.png,and I remember my own mother crying
+420,00:25:33.336,00:25:35.836,2.5,push,train_station,images/beat_420.png,on a platform four years earlier.
+421,00:25:35.836,00:25:39.586,3.75,push,kitchen,images/beat_421.png,"For three years, I read the newspaper every morning,"
+422,00:25:39.586,00:25:43.753,4.167,pan,kitchen,images/beat_422.png,"afraid to see his name. In 1953, the fighting stops."
+423,00:25:43.753,00:25:48.753,5.0,push,kitchen,images/beat_423.png,"Billy comes home. He's thinner and quieter than before, but he's home."
+424,00:25:48.753,00:25:52.086,3.333,pull,classroom,images/beat_424.png,The war in Korea is a reminder that
+425,00:25:52.086,00:25:55.003,2.917,push,classroom,images/beat_425.png,the world is still a dangerous place.
+426,00:25:55.003,00:25:59.170,4.167,push,classroom,images/beat_426.png,"America and the Soviet Union are locked in a long,"
+427,00:25:59.170,00:26:03.753,4.583,pan,classroom,images/beat_427.png,tense standoff called the Cold War. Both sides have nuclear bombs.
+428,00:26:03.753,00:26:06.670,2.917,push,classroom,images/beat_428.png,"At school, my kids practise hiding under"
+429,00:26:06.670,00:26:09.587,2.917,pull,classroom,images/beat_429.png,their desks in case of an attack.
+430,00:26:09.587,00:26:12.504,2.917,push,town_street,images/beat_430.png,"But at home, something else is happening."
+431,00:26:12.504,00:26:16.254,3.75,push,town_street,images/beat_431.png,"Something that might seem strange to you, in 2026."
+432,00:26:16.254,00:26:17.921,1.667,pan,town_street,images/beat_432.png,People trust their leaders.
+433,00:26:17.921,00:26:22.921,5.0,push,tv_news,images/beat_433.png,"In 1952, America chooses a new president. His name is Dwight D."
+434,00:26:22.921,00:26:25.421,2.5,pull,tv_news,images/beat_434.png,"Eisenhower, but everyone calls him Ike."
+435,00:26:25.421,00:26:29.588,4.167,push,tv_news,images/beat_435.png,"I know who Ike is. Everyone does. During the war,"
+436,00:26:29.588,00:26:33.755,4.167,push,tv_news,images/beat_436.png,"he was the general in charge of the D-Day invasion,"
+437,00:26:33.755,00:26:37.922,4.167,pan,tv_news,images/beat_437.png,when thousands of Allied soldiers stormed the beaches of France.
+438,00:26:37.922,00:26:42.089,4.167,push,tv_news,images/beat_438.png,"To the men who fought in Europe, men like me,"
+439,00:26:42.089,00:26:43.756,1.667,pull,tv_news,images/beat_439.png,Ike is a hero.
+440,00:26:43.756,00:26:47.923,4.167,push,rally,images/beat_440.png,"He's calm. He's steady. He has a big, warm smile."
+441,00:26:47.923,00:26:50.423,2.5,push,rally,images/beat_441.png,He talks like a normal person.
+442,00:26:50.423,00:26:55.423,5.0,pan,rally,images/beat_442.png,"All over the country, people wear buttons that say, I Like Ike."
+443,00:26:55.423,00:26:59.590,4.167,push,town_street,images/beat_443.png,I vote for him. So does most of my street.
+444,00:26:59.590,00:27:04.590,5.0,pull,living,images/beat_444.png,"And for the first time, I watch the political conventions on television."
+445,00:27:04.590,00:27:08.757,4.167,push,living,images/beat_445.png,The whole family gathers around the new set in the
+446,00:27:08.757,00:27:12.507,3.75,push,living,images/beat_446.png,"living room to watch men in suits give speeches,"
+447,00:27:12.507,00:27:15.007,2.5,pan,living,images/beat_447.png,and crowds wave signs and balloons.
+448,00:27:15.007,00:27:18.757,3.75,push,tv_news,images/beat_448.png,"Ike wins easily. Four years later, he wins again."
+449,00:27:18.757,00:27:20.424,1.667,pull,town_street,images/beat_449.png,"In the late 1950s,"
+450,00:27:20.424,00:27:24.591,4.167,push,town_street,images/beat_450.png,when people are asked if they trust the government in
+451,00:27:24.591,00:27:28.758,4.167,push,town_street,images/beat_451.png,"Washington to do what is right most of the time,"
+452,00:27:28.758,00:27:32.508,3.75,pan,town_street,images/beat_452.png,about three out of every four Americans say yes.
+453,00:27:32.508,00:27:35.008,2.5,push,modern2026,images/beat_453.png,"I hear that now, in 2026,"
+454,00:27:35.008,00:27:38.341,3.333,pull,modern2026,images/beat_454.png,that number is closer to one in five.
+455,00:27:38.341,00:27:42.091,3.75,push,highway,images/beat_455.png,"And Ike does something that will change my life,"
+456,00:27:42.091,00:27:44.174,2.083,push,highway,images/beat_456.png,"and the whole country, forever."
+457,00:27:44.174,00:27:47.924,3.75,pan,highway,images/beat_457.png,"During the war, he saw the German autobahns, wide,"
+458,00:27:47.924,00:27:50.841,2.917,push,highway,images/beat_458.png,fast roads that could move an army
+459,00:27:50.841,00:27:53.341,2.5,pull,highway,images/beat_459.png,across the country in a day.
+460,00:27:53.341,00:27:56.674,3.333,push,highway,images/beat_460.png,He wants America to have something even better.
+461,00:27:56.674,00:28:01.674,5.0,push,highway,images/beat_461.png,"In 1956, he signs a law to build the Interstate Highway System."
+462,00:28:01.674,00:28:05.841,4.167,pan,highway,images/beat_462.png,"More than forty thousand miles of smooth, fast, divided highways,"
+463,00:28:05.841,00:28:10.424,4.583,push,highway,images/beat_463.png,"stretching from coast to coast, connecting every major city in America."
+464,00:28:10.424,00:28:14.591,4.167,pull,highway,images/beat_464.png,It's one of the biggest building projects in human history.
+465,00:28:14.591,00:28:17.508,2.917,push,highway,images/beat_465.png,"And suddenly, the whole country opens up."
+466,00:28:17.508,00:28:21.258,3.75,push,car_road,images/beat_466.png,I can drive to the ocean for a vacation.
+467,00:28:21.258,00:28:24.175,2.917,pan,car_road,images/beat_467.png,I can visit my wife's sister three
+468,00:28:24.175,00:28:26.675,2.5,push,car_road,images/beat_468.png,states away in a single day.
+469,00:28:26.675,00:28:30.425,3.75,pull,car_road,images/beat_469.png,Trucks can carry goods from one side of the
+470,00:28:30.425,00:28:35.425,5.0,push,car_road,images/beat_470.png,"country to the other in a few days. New towns, new businesses,"
+471,00:28:35.425,00:28:39.175,3.75,push,car_road,images/beat_471.png,and new jobs spring up along every new road.
+472,00:28:39.175,00:28:41.675,2.5,pan,tv_news,images/beat_472.png,"Of course, politics still has arguments."
+473,00:28:41.675,00:28:46.675,5.0,push,tv_news,images/beat_473.png,"Democrats and Republicans still disagree about taxes, about unions, about foreign policy."
+474,00:28:46.675,00:28:50.008,3.333,pull,tv_news,images/beat_474.png,There are scandals and shouting matches in Congress.
+475,00:28:50.008,00:28:53.758,3.75,push,tv_news,images/beat_475.png,"But most people believe their leaders, on both sides,"
+476,00:28:53.758,00:28:56.258,2.5,push,tv_news,images/beat_476.png,want what's best for the country.
+477,00:28:56.258,00:29:00.425,4.167,pan,tv_news,images/beat_477.png,Many big laws are passed with votes from both parties.
+478,00:29:00.425,00:29:01.675,1.25,push,polling,images/beat_478.png,"On election day,"
+479,00:29:01.675,00:29:06.258,4.583,pull,polling,images/beat_479.png,I walk to the elementary school with my neighbours to vote.
+480,00:29:06.258,00:29:10.841,4.583,push,polling,images/beat_480.png,"I stand in line, I chat about baseball and the weather."
+481,00:29:10.841,00:29:15.424,4.583,push,polling,images/beat_481.png,"I cast my vote in a little booth with a curtain,"
+482,00:29:15.424,00:29:17.091,1.667,pan,polling,images/beat_482.png,and I walk home.
+483,00:29:17.091,00:29:20.424,3.333,push,backyard_bbq,images/beat_483.png,Some of my neighbours voted the other way.
+484,00:29:20.424,00:29:24.591,4.167,pull,backyard_bbq,images/beat_484.png,I still invite them over for a barbecue on Saturday.
+485,00:29:24.591,00:29:27.924,3.333,push,backyard_bbq,images/beat_485.png,Nobody stops speaking to anybody over an election.
+486,00:29:27.924,00:29:32.924,5.0,push,living,images/beat_486.png,"The news comes on television once in the evening, for fifteen minutes."
+487,00:29:32.924,00:29:37.091,4.167,pan,living,images/beat_487.png,A calm man in a suit reads the day's headlines.
+488,00:29:37.091,00:29:39.174,2.083,push,living,images/beat_488.png,"Then the show is over,"
+489,00:29:39.174,00:29:42.507,3.333,pull,living,images/beat_489.png,and the family goes back to their evening.
+490,00:29:42.507,00:29:45.840,3.333,push,living,images/beat_490.png,Nobody carries the news around in their pocket.
+491,00:29:45.840,00:29:50.007,4.167,push,living,images/beat_491.png,"There's no endless stream of arguments, outrage, and breaking alerts."
+492,00:29:50.007,00:29:54.174,4.167,pan,living,images/beat_492.png,"There's the morning newspaper, the evening news, and the radio."
+493,00:29:54.174,00:29:57.091,2.917,push,bedroom_night,images/beat_493.png,"When I go to bed at night,"
+494,00:29:57.091,00:30:00.424,3.333,pull,bedroom_night,images/beat_494.png,I don't lie awake worrying about the news.
+495,00:30:00.424,00:30:04.591,4.167,push,backyard_night,images/beat_495.png,"In October 1957, something happens that shocks the whole country."
+496,00:30:04.591,00:30:08.341,3.75,push,backyard_night,images/beat_496.png,The Soviet Union launches the first satellite into space.
+497,00:30:08.341,00:30:12.924,4.583,pan,backyard_night,images/beat_497.png,"A small metal ball called Sputnik. It circles the earth, beeping."
+498,00:30:12.924,00:30:16.674,3.75,push,backyard_night,images/beat_498.png,I can even hear its signal on certain radios.
+499,00:30:16.674,00:30:21.674,5.0,pull,town_street,images/beat_499.png,"Americans are frightened. If the Soviets can put a satellite in space,"
+500,00:30:21.674,00:30:23.757,2.083,push,town_street,images/beat_500.png,what else can they do?
+501,00:30:23.757,00:30:27.090,3.333,push,classroom,images/beat_501.png,But America doesn't panic. It gets to work.
+502,00:30:27.090,00:30:30.423,3.333,pan,classroom,images/beat_502.png,The government pours money into science and education.
+503,00:30:30.423,00:30:33.756,3.333,push,classroom,images/beat_503.png,It creates a new space agency called NASA.
+504,00:30:33.756,00:30:37.923,4.167,pull,classroom,images/beat_504.png,Schools across the country add more science and maths classes.
+505,00:30:37.923,00:30:41.673,3.75,push,classroom,images/beat_505.png,My son's school suddenly has a new chemistry lab.
+506,00:30:41.673,00:30:45.006,3.333,push,kitchen,images/beat_506.png,My son comes home one day and announces
+507,00:30:45.006,00:30:48.339,3.333,pan,kitchen,images/beat_507.png,that he wants to be a rocket scientist.
+508,00:30:48.339,00:30:52.506,4.167,push,kitchen,images/beat_508.png,"For the first time, I believe he actually could be."
+509,00:30:52.506,00:30:55.006,2.5,pull,kitchen,images/beat_509.png,It's a Saturday morning in 1956.
+510,00:30:55.006,00:30:58.339,3.333,push,kitchen,images/beat_510.png,"My oldest son, Tommy, is eight years old."
+511,00:30:58.339,00:31:02.922,4.583,push,living,images/beat_511.png,"He wakes up at seven, pulls on his jeans and sneakers,"
+512,00:31:02.922,00:31:06.255,3.333,pan,living,images/beat_512.png,and eats a bowl of cereal in front
+513,00:31:06.255,00:31:09.588,3.333,push,living,images/beat_513.png,of the television while the cartoons are on.
+514,00:31:09.588,00:31:12.921,3.333,pull,living,images/beat_514.png,"Then he grabs his baseball glove, yells goodbye,"
+515,00:31:12.921,00:31:15.421,2.5,push,living,images/beat_515.png,and runs out the back door.
+516,00:31:15.421,00:31:20.004,4.583,push,kitchen,images/beat_516.png,I won't see him again until lunch. Maybe not until dinner.
+517,00:31:20.004,00:31:22.504,2.5,pan,suburb_street,images/beat_517.png,That's completely normal in the 1950s.
+518,00:31:22.504,00:31:25.837,3.333,push,vacant_lot,images/beat_518.png,"On Saturdays, the kids of my street disappear."
+519,00:31:25.837,00:31:28.754,2.917,pull,vacant_lot,images/beat_519.png,They ride their bikes all over town.
+520,00:31:28.754,00:31:31.671,2.917,push,vacant_lot,images/beat_520.png,They play baseball in the empty lot
+521,00:31:31.671,00:31:36.254,4.583,push,vacant_lot,images/beat_521.png,"at the end of the road, using old sacks for bases."
+522,00:31:36.254,00:31:41.254,5.0,pan,vacant_lot,images/beat_522.png,They build forts in the woods out of branches and stolen blankets.
+523,00:31:41.254,00:31:44.587,3.333,push,vacant_lot,images/beat_523.png,They catch frogs and crayfish in the creek
+524,00:31:44.587,00:31:47.504,2.917,pull,vacant_lot,images/beat_524.png,and bring them home in jam jars.
+525,00:31:47.504,00:31:50.837,3.333,push,vacant_lot,images/beat_525.png,"They dig holes, climb trees, scrape their knees,"
+526,00:31:50.837,00:31:53.337,2.5,push,vacant_lot,images/beat_526.png,and come home covered in mud.
+527,00:31:53.337,00:31:56.670,3.333,pan,suburb_street,images/beat_527.png,Nobody knows exactly where they are. Nobody worries.
+528,00:31:56.670,00:32:01.253,4.583,push,suburb_street,images/beat_528.png,There's only one rule. Be home when the streetlights come on.
+529,00:32:01.253,00:32:03.336,2.083,pull,suburb_street,images/beat_529.png,"And somehow, they always are."
+530,00:32:03.336,00:32:06.253,2.917,push,living,images/beat_530.png,"There are no screens in their lives,"
+531,00:32:06.253,00:32:09.586,3.333,push,living,images/beat_531.png,except the one television in the living room.
+532,00:32:09.586,00:32:13.336,3.75,pan,living,images/beat_532.png,There are no video games. No phones. No tablets.
+533,00:32:13.336,00:32:16.669,3.333,push,living,images/beat_533.png,"There are no playdates planned weeks in advance,"
+534,00:32:16.669,00:32:19.586,2.917,pull,living,images/beat_534.png,no schedules full of lessons and activities.
+535,00:32:19.586,00:32:22.086,2.5,push,suburb_street,images/beat_535.png,"There's just the street, the neighbourhood,"
+536,00:32:22.086,00:32:25.003,2.917,push,suburb_street,images/beat_536.png,and a gang of kids who've known
+537,00:32:25.003,00:32:27.503,2.5,pan,suburb_street,images/beat_537.png,each other since they were babies.
+538,00:32:27.503,00:32:32.503,5.0,push,living,images/beat_538.png,"When it rains, they play board games on the living room floor."
+539,00:32:32.503,00:32:36.670,4.167,pull,living,images/beat_539.png,Monopoly. Scrabble. Clue. They read comic books. Superman. Batman. Archie.
+540,00:32:36.670,00:32:40.003,3.333,push,living,images/beat_540.png,They listen to adventure shows on the radio.
+541,00:32:40.003,00:32:43.336,3.333,push,living,images/beat_541.png,"They build model aeroplanes at the kitchen table,"
+542,00:32:43.336,00:32:46.253,2.917,pan,living,images/beat_542.png,and the whole house smells of glue.
+543,00:32:46.253,00:32:47.503,1.25,push,matinee,images/beat_543.png,"Every Saturday afternoon,"
+544,00:32:47.503,00:32:51.670,4.167,pull,matinee,images/beat_544.png,they go to the local movie theatre for the matinee.
+545,00:32:51.670,00:32:56.670,5.0,push,matinee,images/beat_545.png,"For a quarter, they get a cartoon, a newsreel, a cowboy movie,"
+546,00:32:56.670,00:32:58.753,2.083,push,matinee,images/beat_546.png,and a box of popcorn.
+547,00:32:58.753,00:33:02.920,4.167,pan,matinee,images/beat_547.png,"They cheer for the heroes and boo at the villains,"
+548,00:33:02.920,00:33:06.253,3.333,push,matinee,images/beat_548.png,so loudly the usher has to shush them.
+549,00:33:06.253,00:33:07.920,1.667,pull,playground,images/beat_549.png,"And every few years,"
+550,00:33:07.920,00:33:11.670,3.75,push,playground,images/beat_550.png,a new craze sweeps through every playground in America.
+551,00:33:11.670,00:33:13.753,2.083,push,suburb_street,images/beat_551.png,"In 1955, it's Davy Crockett."
+552,00:33:13.753,00:33:17.920,4.167,pan,suburb_street,images/beat_552.png,A TV show about a frontier hero becomes so popular
+553,00:33:17.920,00:33:22.087,4.167,push,suburb_street,images/beat_553.png,"that every boy in the country wants a coonskin cap,"
+554,00:33:22.087,00:33:25.837,3.75,pull,suburb_street,images/beat_554.png,the furry hat with a tail on the back.
+555,00:33:25.837,00:33:28.754,2.917,push,suburb_street,images/beat_555.png,Tommy begs me for one for weeks.
+556,00:33:28.754,00:33:31.254,2.5,push,suburb_street,images/beat_556.png,Shops can't make enough of them.
+557,00:33:31.254,00:33:33.754,2.5,pan,backyard,images/beat_557.png,"In 1958, it's the hula hoop."
+558,00:33:33.754,00:33:37.921,4.167,push,backyard,images/beat_558.png,A simple plastic ring that you spin around your waist.
+559,00:33:37.921,00:33:42.504,4.583,pull,backyard,images/beat_559.png,"Within a few months, tens of millions of them are sold."
+560,00:33:42.504,00:33:46.671,4.167,push,backyard,images/beat_560.png,My daughter Susie can keep hers spinning for twenty minutes.
+561,00:33:46.671,00:33:50.838,4.167,push,backyard,images/beat_561.png,She makes me try it. I last about four seconds.
+562,00:33:50.838,00:33:53.755,2.917,pan,backyard,images/beat_562.png,The whole family laughs until they cry.
+563,00:33:53.755,00:33:56.672,2.917,push,suburb_street,images/beat_563.png,"Kids in the 1950s have jobs, too."
+564,00:33:56.672,00:34:00.005,3.333,pull,suburb_street,images/beat_564.png,They mow the neighbours' lawns for a quarter.
+565,00:34:00.005,00:34:03.338,3.333,push,suburb_street,images/beat_565.png,They shovel snow in winter. They deliver newspapers.
+566,00:34:03.338,00:34:07.088,3.75,push,suburb_street,images/beat_566.png,"When Tommy turns ten, he gets a paper route."
+567,00:34:07.088,00:34:09.588,2.5,pan,suburb_street,images/beat_567.png,"Every morning at six, before school,"
+568,00:34:09.588,00:34:13.338,3.75,push,suburb_street,images/beat_568.png,"he rides his bike up and down the street,"
+569,00:34:13.338,00:34:15.838,2.5,pull,suburb_street,images/beat_569.png,throwing rolled-up newspapers onto every porch.
+570,00:34:15.838,00:34:20.421,4.583,push,suburb_street,images/beat_570.png,"Once a week, he knocks on doors to collect the money."
+571,00:34:20.421,00:34:23.754,3.333,push,bedroom_kids,images/beat_571.png,He's saving up for a new baseball glove.
+572,00:34:23.754,00:34:27.921,4.167,pan,bedroom_kids,images/beat_572.png,"When he finally buys it, with money he earned himself,"
+573,00:34:27.921,00:34:30.838,2.917,push,bedroom_kids,images/beat_573.png,he sleeps with it under his pillow.
+574,00:34:30.838,00:34:33.338,2.5,pull,living,images/beat_574.png,"In the 1950s, parenting is simpler."
+575,00:34:33.338,00:34:38.338,5.0,push,kitchen,images/beat_575.png,Parents aren't expected to be perfect. Nobody reads stacks of parenting books.
+576,00:34:38.338,00:34:42.505,4.167,push,kitchen,images/beat_576.png,Nobody worries that every mistake will ruin their children forever.
+577,00:34:42.505,00:34:45.422,2.917,pan,kitchen,images/beat_577.png,I feed my kids. I love them.
+578,00:34:45.422,00:34:49.172,3.75,push,kitchen,images/beat_578.png,"I teach them to say please and thank you,"
+579,00:34:49.172,00:34:53.755,4.583,pull,kitchen,images/beat_579.png,"to look people in the eye, and to respect their elders."
+580,00:34:53.755,00:34:58.338,4.583,push,kitchen,images/beat_580.png,And I let them figure out the rest on their own.
+581,00:34:58.338,00:35:01.671,3.333,push,kitchen,images/beat_581.png,"If Tommy gets into a fight at school,"
+582,00:35:01.671,00:35:05.838,4.167,pan,kitchen,images/beat_582.png,he knows he'll be in even more trouble at home.
+583,00:35:05.838,00:35:10.421,4.583,push,kitchen,images/beat_583.png,"If Susie talks back to a teacher, the teacher calls me,"
+584,00:35:10.421,00:35:12.921,2.5,pull,kitchen,images/beat_584.png,and I take the teacher's side.
+585,00:35:12.921,00:35:16.254,3.333,push,classroom,images/beat_585.png,"Schools are crowded, because of the Baby Boom."
+586,00:35:16.254,00:35:20.421,4.167,push,classroom,images/beat_586.png,Towns are building new schools as fast as they can.
+587,00:35:20.421,00:35:23.338,2.917,pan,classroom,images/beat_587.png,Some classes have forty kids in them.
+588,00:35:23.338,00:35:27.921,4.583,push,classroom,images/beat_588.png,"But the kids learn to read, write, and do their sums,"
+589,00:35:27.921,00:35:31.254,3.333,pull,classroom,images/beat_589.png,and they learn to sit still and listen.
+590,00:35:31.254,00:35:34.171,2.917,push,suburb_street,images/beat_590.png,But not everything in childhood is easy.
+591,00:35:34.171,00:35:39.171,5.0,push,suburb_street,images/beat_591.png,"For years, there's one fear that hangs over every parent in America."
+592,00:35:39.171,00:35:40.838,1.667,pan,suburb_street,images/beat_592.png,A disease called polio.
+593,00:35:40.838,00:35:45.421,4.583,push,hospital,images/beat_593.png,"Polio mostly attacks children. It can paralyse their legs, their arms,"
+594,00:35:45.421,00:35:48.338,2.917,pull,hospital,images/beat_594.png,even the muscles they need to breathe.
+595,00:35:48.338,00:35:52.088,3.75,push,hospital,images/beat_595.png,"Some children end up in machines called iron lungs,"
+596,00:35:52.088,00:35:55.005,2.917,push,hospital,images/beat_596.png,huge metal tubes that breathe for them.
+597,00:35:55.005,00:35:58.338,3.333,pan,hospital,images/beat_597.png,Thousands of children are struck down every year.
+598,00:35:58.338,00:36:02.921,4.583,push,pool_closed,images/beat_598.png,"Every summer, when polio season arrives, parents panic. Swimming pools close."
+599,00:36:02.921,00:36:06.254,3.333,pull,pool_closed,images/beat_599.png,Summer camps are cancelled. Movie theatres empty out.
+600,00:36:06.254,00:36:08.754,2.5,push,pool_closed,images/beat_600.png,"Parents keep their kids inside, terrified."
+601,00:36:08.754,00:36:12.921,4.167,push,bedroom_kids,images/beat_601.png,"I lie awake some nights, listening to my children breathe."
+602,00:36:12.921,00:36:15.004,2.083,pan,tv_news,images/beat_602.png,"Then, on April 12th, 1955,"
+603,00:36:15.004,00:36:19.587,4.583,push,tv_news,images/beat_603.png,a scientist named Jonas Salk announces that his polio vaccine works.
+604,00:36:19.587,00:36:24.170,4.583,pull,town_street,images/beat_604.png,The news spreads across the country like wildfire. Church bells ring.
+605,00:36:24.170,00:36:27.503,3.333,push,town_street,images/beat_605.png,Car horns blare. People cry in the streets.
+606,00:36:27.503,00:36:32.086,4.583,push,town_street,images/beat_606.png,"Shopkeepers put signs in their windows saying, Thank You, Dr. Salk."
+607,00:36:32.086,00:36:37.086,5.0,pan,tv_news,images/beat_607.png,"When a reporter asks Salk who owns the patent on his vaccine,"
+608,00:36:37.086,00:36:41.669,4.583,push,tv_news,images/beat_608.png,he says there is no patent. Could you patent the sun?
+609,00:36:41.669,00:36:45.419,3.75,pull,school_gym,images/beat_609.png,My kids line up in the school gym with
+610,00:36:45.419,00:36:50.002,4.583,push,school_gym,images/beat_610.png,every other child in town to get their shot. Susie cries.
+611,00:36:50.002,00:36:53.752,3.75,push,school_gym,images/beat_611.png,Tommy pretends he doesn't care. Then he cries too.
+612,00:36:53.752,00:36:56.252,2.5,pan,pool,images/beat_612.png,"That summer, for the first time,"
+613,00:36:56.252,00:36:59.169,2.917,push,pool,images/beat_613.png,"I take them to the swimming pool,"
+614,00:36:59.169,00:37:02.919,3.75,pull,pool,images/beat_614.png,and I let them jump in without being afraid.
+615,00:37:02.919,00:37:06.669,3.75,push,pool,images/beat_615.png,"Within a few years, polio almost disappears from America."
+616,00:37:06.669,00:37:09.169,2.5,push,modern2026,images/beat_616.png,"I hear that now, in 2026,"
+617,00:37:09.169,00:37:12.502,3.333,pan,modern2026,images/beat_617.png,"many children spend hours every day on screens,"
+618,00:37:12.502,00:37:16.252,3.75,push,modern2026,images/beat_618.png,and rarely play outside without an adult watching them.
+619,00:37:16.252,00:37:19.169,2.917,pull,modern2026,images/beat_619.png,That parents feel enormous pressure to schedule
+620,00:37:19.169,00:37:21.669,2.5,push,modern2026,images/beat_620.png,every minute and get everything right.
+621,00:37:21.669,00:37:26.252,4.583,push,suburb_street,images/beat_621.png,"In the 1950s, childhood is simple. Bikes. Baseball. Mud. Comic books."
+622,00:37:26.252,00:37:29.585,3.333,pan,suburb_street,images/beat_622.png,And being home when the streetlights come on.
+623,00:37:29.585,00:37:34.585,5.0,push,main_street,images/beat_623.png,"In 1951, my wife's brother, Walt, does something everybody thinks is crazy."
+624,00:37:34.585,00:37:39.585,5.0,pull,main_street,images/beat_624.png,He quits his job at the bank. He takes out a loan.
+625,00:37:39.585,00:37:43.335,3.75,push,main_street,images/beat_625.png,And he opens a hardware store on Main Street.
+626,00:37:43.335,00:37:46.252,2.917,push,hardware,images/beat_626.png,I help him paint the sign myself.
+627,00:37:46.252,00:37:48.752,2.5,pan,hardware,images/beat_627.png,"Walt's Hardware, in big red letters."
+628,00:37:48.752,00:37:52.919,4.167,push,hardware,images/beat_628.png,"In the 1950s, starting a small business is surprisingly simple."
+629,00:37:52.919,00:37:56.669,3.75,pull,hardware,images/beat_629.png,You don't need a website. You don't need investors.
+630,00:37:56.669,00:38:00.002,3.333,push,hardware,images/beat_630.png,You don't need a hundred pages of paperwork.
+631,00:38:00.002,00:38:05.002,5.0,push,hardware,images/beat_631.png,"You need a good location, some savings, a reputation for being honest,"
+632,00:38:05.002,00:38:08.335,3.333,pan,hardware,images/beat_632.png,and a small loan from the local bank.
+633,00:38:08.335,00:38:11.668,3.333,push,bank,images/beat_633.png,And the local bank manager knows my family.
+634,00:38:11.668,00:38:14.585,2.917,pull,bank,images/beat_634.png,He went to school with Walt's father.
+635,00:38:14.585,00:38:17.918,3.333,push,bank,images/beat_635.png,"He reads Walt's plan, asks a few questions,"
+636,00:38:17.918,00:38:21.251,3.333,push,bank,images/beat_636.png,and gives him the loan with a handshake.
+637,00:38:21.251,00:38:25.418,4.167,pan,hardware,images/beat_637.png,"Walt works twelve hours a day, six days a week."
+638,00:38:25.418,00:38:30.001,4.583,push,hardware,images/beat_638.png,"He knows every nail, every screw, every tool in the shop."
+639,00:38:30.001,00:38:33.751,3.75,pull,hardware,images/beat_639.png,"When a customer comes in with a broken tap,"
+640,00:38:33.751,00:38:37.084,3.333,push,hardware,images/beat_640.png,Walt doesn't just sell him a new part.
+641,00:38:37.084,00:38:40.001,2.917,push,hardware,images/beat_641.png,He shows him how to fix it.
+642,00:38:40.001,00:38:43.334,3.333,pan,hardware,images/beat_642.png,"When a young couple can't afford a lawnmower,"
+643,00:38:43.334,00:38:48.334,5.0,push,hardware,images/beat_643.png,"he lets them pay a little every week. When kids come in,"
+644,00:38:48.334,00:38:51.667,3.333,pull,hardware,images/beat_644.png,he gives them a free piece of candy
+645,00:38:51.667,00:38:55.000,3.333,push,hardware,images/beat_645.png,from a big glass jar by the till.
+646,00:38:55.000,00:38:56.250,1.25,push,hardware,images/beat_646.png,"On Saturday mornings,"
+647,00:38:56.250,00:39:00.833,4.583,pan,hardware,images/beat_647.png,"the men of the town stand around the counter for hours,"
+648,00:39:00.833,00:39:05.416,4.583,push,hardware,images/beat_648.png,"drinking coffee and talking about baseball, fishing, and nothing at all."
+649,00:39:05.416,00:39:08.749,3.333,pull,hardware,images/beat_649.png,Walt's Hardware becomes the heart of Main Street.
+650,00:39:08.749,00:39:09.999,1.25,push,main_street,images/beat_650.png,Walt isn't alone.
+651,00:39:09.999,00:39:14.582,4.583,push,main_street,images/beat_651.png,"All over America, Main Streets are full of small family businesses."
+652,00:39:14.582,00:39:19.582,5.0,pan,main_street,images/beat_652.png,The bakery. The barber shop. The shoe repair man. The soda fountain.
+653,00:39:19.582,00:39:24.582,5.0,push,main_street,images/beat_653.png,The little grocery store. The gas station. The owners live in town.
+654,00:39:24.582,00:39:29.582,5.0,pull,main_street,images/beat_654.png,They know my name. Their kids go to school with my kids.
+655,00:39:29.582,00:39:33.332,3.75,push,main_street,images/beat_655.png,And the 1950s are also the decade when some
+656,00:39:33.332,00:39:37.082,3.75,push,main_street,images/beat_656.png,of the most famous businesses in history are born.
+657,00:39:37.082,00:39:40.832,3.75,pan,motel,images/beat_657.png,"In 1952, a man named Kemmons Wilson takes his"
+658,00:39:40.832,00:39:44.582,3.75,push,motel,images/beat_658.png,family on a road trip and is annoyed by
+659,00:39:44.582,00:39:49.582,5.0,pull,motel,images/beat_659.png,how expensive and dirty the motels are. So he builds his own.
+660,00:39:49.582,00:39:52.915,3.333,push,motel,images/beat_660.png,Clean rooms. Free parking. Kids stay for free.
+661,00:39:52.915,00:39:56.665,3.75,push,motel,images/beat_661.png,"He calls it Holiday Inn. Within a few years,"
+662,00:39:56.665,00:40:00.415,3.75,pan,motel,images/beat_662.png,there are Holiday Inns along highways all over America.
+663,00:40:00.415,00:40:03.332,2.917,push,living,images/beat_663.png,"In 1953, a company called Swanson starts"
+664,00:40:03.332,00:40:05.832,2.5,pull,living,images/beat_664.png,selling frozen dinners in aluminium trays.
+665,00:40:05.832,00:40:09.165,3.333,push,living,images/beat_665.png,"Turkey, peas, and mashed potatoes, all in one."
+666,00:40:09.165,00:40:12.082,2.917,push,living,images/beat_666.png,You heat it in the oven and
+667,00:40:12.082,00:40:14.999,2.917,pan,living,images/beat_667.png,eat it in front of the television.
+668,00:40:14.999,00:40:17.499,2.5,push,living,images/beat_668.png,They call it the TV dinner.
+669,00:40:17.499,00:40:21.666,4.167,pull,living,images/beat_669.png,My kids think it's the most exciting food ever invented.
+670,00:40:21.666,00:40:26.666,5.0,push,burger_stand,images/beat_670.png,"In 1955, a milkshake machine salesman named Ray Kroc visits a busy"
+671,00:40:26.666,00:40:31.249,4.583,push,burger_stand,images/beat_671.png,little hamburger stand in California run by two brothers named McDonald.
+672,00:40:31.249,00:40:34.582,3.333,pan,burger_stand,images/beat_672.png,He's amazed at how fast they make food.
+673,00:40:34.582,00:40:37.915,3.333,push,burger_stand,images/beat_673.png,He convinces them to let him open more
+674,00:40:37.915,00:40:40.832,2.917,pull,burger_stand,images/beat_674.png,restaurants using their name and their system.
+675,00:40:40.832,00:40:45.832,5.0,push,burger_stand,images/beat_675.png,"That spring, he opens his first McDonald's in a town near Chicago."
+676,00:40:45.832,00:40:47.915,2.083,push,burger_stand,images/beat_676.png,A hamburger costs fifteen cents.
+677,00:40:47.915,00:40:50.415,2.5,pan,disneyland,images/beat_677.png,"That same summer, in July 1955,"
+678,00:40:50.415,00:40:53.748,3.333,push,disneyland,images/beat_678.png,a cartoonist named Walt Disney opens a theme
+679,00:40:53.748,00:40:58.331,4.583,pull,disneyland,images/beat_679.png,park in an orange grove in California. He calls it Disneyland.
+680,00:40:58.331,00:41:03.331,5.0,push,disneyland,images/beat_680.png,"On opening day, the rides break down, the paint is still wet,"
+681,00:41:03.331,00:41:05.831,2.5,push,disneyland,images/beat_681.png,and the drinking fountains don't work.
+682,00:41:05.831,00:41:10.831,5.0,pan,disneyland,images/beat_682.png,"But within weeks, millions of families are lining up to get in."
+683,00:41:10.831,00:41:14.998,4.167,push,main_street,images/beat_683.png,Each of these businesses starts with one location. One idea.
+684,00:41:14.998,00:41:17.915,2.917,pull,main_street,images/beat_684.png,One person willing to take a chance.
+685,00:41:17.915,00:41:19.165,1.25,push,shopping_centre,images/beat_685.png,"Across the country,"
+686,00:41:19.165,00:41:23.332,4.167,push,shopping_centre,images/beat_686.png,shopping centres start appearing at the edges of new suburbs.
+687,00:41:23.332,00:41:25.832,2.5,pan,shopping_centre,images/beat_687.png,"Big stores with big car parks,"
+688,00:41:25.832,00:41:29.165,3.333,push,shopping_centre,images/beat_688.png,where families can buy everything in one trip.
+689,00:41:29.165,00:41:32.498,3.333,pull,shopping_centre,images/beat_689.png,"And slowly, a new idea called franchising spreads."
+690,00:41:32.498,00:41:36.665,4.167,push,shopping_centre,images/beat_690.png,You can buy the right to open a restaurant or
+691,00:41:36.665,00:41:40.832,4.167,push,shopping_centre,images/beat_691.png,a store using a famous name and a proven system.
+692,00:41:40.832,00:41:44.582,3.75,pan,main_street,images/beat_692.png,"But in my town, Main Street still comes first."
+693,00:41:44.582,00:41:46.249,1.667,push,hardware,images/beat_693.png,"Ten years after opening,"
+694,00:41:46.249,00:41:50.416,4.167,pull,hardware,images/beat_694.png,Walt opens a second store in the next town over.
+695,00:41:50.416,00:41:54.999,4.583,push,hardware,images/beat_695.png,"A few years later, a third. He buys a bigger house."
+696,00:41:54.999,00:41:59.999,5.0,push,hardware,images/beat_696.png,He takes his family to Disneyland. He sends his kids to college.
+697,00:41:59.999,00:42:04.166,4.167,pan,dining,images/beat_697.png,"At Thanksgiving dinner, he raises a glass and reminds everybody"
+698,00:42:04.166,00:42:06.666,2.5,push,dining,images/beat_698.png,that they all called him crazy.
+699,00:42:06.666,00:42:09.166,2.5,pull,modern2026,images/beat_699.png,"I hear that now, in 2026,"
+700,00:42:09.166,00:42:14.166,5.0,push,modern2026,images/beat_700.png,"starting a business often means competing with giant companies and online stores,"
+701,00:42:14.166,00:42:17.499,3.333,push,modern2026,images/beat_701.png,"that rents on main streets can be enormous,"
+702,00:42:17.499,00:42:20.832,3.333,pan,modern2026,images/beat_702.png,and that many small shops struggle to survive.
+703,00:42:20.832,00:42:24.999,4.167,push,main_street,images/beat_703.png,"In the 1950s, if you had an idea, worked hard,"
+704,00:42:24.999,00:42:28.332,3.333,pull,main_street,images/beat_704.png,"and treated people fairly, the door was open."
+705,00:42:28.332,00:42:33.332,5.0,push,living,images/beat_705.png,"In 1950, only about one in ten American homes has a television."
+706,00:42:33.332,00:42:36.665,3.333,push,living,images/beat_706.png,"By 1960, almost nine out of ten do."
+707,00:42:36.665,00:42:38.332,1.667,pan,living,images/beat_707.png,"In a single decade,"
+708,00:42:38.332,00:42:42.915,4.583,push,living,images/beat_708.png,television goes from a luxury to something almost every family owns.
+709,00:42:42.915,00:42:45.415,2.5,pull,living,images/beat_709.png,And my family is no different.
+710,00:42:45.415,00:42:48.332,2.917,push,living,images/beat_710.png,I buy my first television in 1953.
+711,00:42:48.332,00:42:52.915,4.583,push,living,images/beat_711.png,"It's a heavy wooden cabinet, almost as big as a dishwasher,"
+712,00:42:52.915,00:42:56.248,3.333,pan,living,images/beat_712.png,"with a small, round-cornered screen in the middle."
+713,00:42:56.248,00:43:01.248,5.0,push,living,images/beat_713.png,The picture is black and white. There are only a few channels.
+714,00:43:01.248,00:43:06.248,5.0,pull,living,images/beat_714.png,"To change the channel, I get up and turn a big knob."
+715,00:43:06.248,00:43:08.331,2.083,push,living,images/beat_715.png,"If the picture goes fuzzy,"
+716,00:43:08.331,00:43:12.081,3.75,push,living,images/beat_716.png,"I climb onto the roof and twist the antenna,"
+717,00:43:12.081,00:43:16.664,4.583,pan,living,images/beat_717.png,"while my wife shouts through the window, better, worse, better, stop!"
+718,00:43:16.664,00:43:21.664,5.0,push,living,images/beat_718.png,"The day it arrives, half the street comes over to see it."
+719,00:43:21.664,00:43:26.247,4.583,pull,living,images/beat_719.png,Kids sit cross-legged on the floor. Adults stand at the back.
+720,00:43:26.247,00:43:29.580,3.333,push,living,images/beat_720.png,"Everybody watches in silence, as if it's magic."
+721,00:43:29.580,00:43:32.080,2.5,push,living,images/beat_721.png,"And in a way, it is."
+722,00:43:32.080,00:43:36.247,4.167,pan,living,images/beat_722.png,"On Monday nights, the whole country watches I Love Lucy,"
+723,00:43:36.247,00:43:40.414,4.167,push,living,images/beat_723.png,a comedy about a scatterbrained housewife always getting into trouble.
+724,00:43:40.414,00:43:44.581,4.167,pull,living,images/beat_724.png,"When Lucy has a baby on the show, in 1953,"
+725,00:43:44.581,00:43:48.748,4.167,push,living,images/beat_725.png,more people tune in than watch the new president's inauguration.
+726,00:43:48.748,00:43:53.748,5.0,push,living,images/beat_726.png,"On Sunday nights, we watch The Ed Sullivan Show. In September 1956,"
+727,00:43:53.748,00:43:58.748,5.0,pan,living,images/beat_727.png,a young singer from Mississippi named Elvis Presley appears on the show.
+728,00:43:58.748,00:44:02.915,4.167,push,living,images/beat_728.png,He shakes his hips. The girls in the audience scream.
+729,00:44:02.915,00:44:07.498,4.583,pull,living,images/beat_729.png,My daughter screams at the television. My wife covers her eyes.
+730,00:44:07.498,00:44:12.081,4.583,push,living,images/beat_730.png,"I pretend to be shocked, but secretly, I tap my foot."
+731,00:44:12.081,00:44:15.831,3.75,push,kitchen,images/beat_731.png,"And it's not just television. All through the 1950s,"
+732,00:44:15.831,00:44:19.164,3.333,pan,kitchen,images/beat_732.png,my house fills up with machines that would
+733,00:44:19.164,00:44:22.081,2.917,push,kitchen,images/beat_733.png,have seemed like miracles to my grandparents.
+734,00:44:22.081,00:44:25.414,3.333,pull,kitchen,images/beat_734.png,"A refrigerator that keeps food cold for days,"
+735,00:44:25.414,00:44:30.414,5.0,push,kitchen,images/beat_735.png,"so my wife doesn't have to shop every morning. A washing machine,"
+736,00:44:30.414,00:44:34.997,4.583,push,kitchen,images/beat_736.png,so she no longer scrubs clothes by hand on a washboard.
+737,00:44:34.997,00:44:39.580,4.583,pan,kitchen,images/beat_737.png,A vacuum cleaner. An electric toaster. A mixer. A record player.
+738,00:44:39.580,00:44:42.913,3.333,push,kitchen,images/beat_738.png,An air conditioner for the hot summer nights.
+739,00:44:42.913,00:44:44.996,2.083,pull,kitchen,images/beat_739.png,"My mother, visiting one day,"
+740,00:44:44.996,00:44:48.746,3.75,push,kitchen,images/beat_740.png,watches the washing machine spin and shakes her head.
+741,00:44:48.746,00:44:53.746,5.0,push,kitchen,images/beat_741.png,She spent every Monday of her married life washing clothes by hand.
+742,00:44:53.746,00:44:57.913,4.167,pan,kitchen,images/beat_742.png,She says my wife doesn't know how lucky she is.
+743,00:44:57.913,00:45:00.413,2.5,push,driveway,images/beat_743.png,And then there are the cars.
+744,00:45:00.413,00:45:03.746,3.333,pull,driveway,images/beat_744.png,"In 1955, I buy a brand new car."
+745,00:45:03.746,00:45:07.913,4.167,push,driveway,images/beat_745.png,"It's two-tone, cream and turquoise, with white-walled tyres, gleaming chrome,"
+746,00:45:07.913,00:45:12.913,5.0,push,driveway,images/beat_746.png,"and big pointed tail fins at the back, like a rocket ship."
+747,00:45:12.913,00:45:16.663,3.75,pan,driveway,images/beat_747.png,"Cars in the 1950s are big, shiny, and proud."
+748,00:45:16.663,00:45:21.246,4.583,push,driveway,images/beat_748.png,"They have names like the Bel Air, the Thunderbird, the Fairlane."
+749,00:45:21.246,00:45:26.246,5.0,pull,car_road,images/beat_749.png,"On Sunday afternoons, families go for drives just for fun. No destination."
+750,00:45:26.246,00:45:30.829,4.583,push,car_road,images/beat_750.png,"Just the open road, the windows down, and the radio playing."
+751,00:45:30.829,00:45:32.079,1.25,push,drivein,images/beat_751.png,"On Friday nights,"
+752,00:45:32.079,00:45:36.246,4.167,pan,drivein,images/beat_752.png,I take the whole family to the drive-in movie theatre.
+753,00:45:36.246,00:45:40.829,4.583,push,drivein,images/beat_753.png,I park in a huge field facing a giant outdoor screen.
+754,00:45:40.829,00:45:44.579,3.75,pull,drivein,images/beat_754.png,I hang a little speaker on my car window.
+755,00:45:44.579,00:45:49.162,4.583,push,drivein,images/beat_755.png,The kids fall asleep in the back seat in their pyjamas.
+756,00:45:49.162,00:45:50.829,1.667,push,drivein,images/beat_756.png,"By the late 1950s,"
+757,00:45:50.829,00:45:54.579,3.75,pan,drivein,images/beat_757.png,there are around four thousand drive-in theatres across America.
+758,00:45:54.579,00:45:56.246,1.667,push,suburb_street,images/beat_758.png,And music changes forever.
+759,00:45:56.246,00:46:00.829,4.583,pull,beach,images/beat_759.png,"In 1954, a new gadget goes on sale. The transistor radio."
+760,00:46:00.829,00:46:05.829,5.0,push,beach,images/beat_760.png,A small radio that runs on batteries and fits in your pocket.
+761,00:46:05.829,00:46:10.412,4.583,push,beach,images/beat_761.png,"For the first time, teenagers can carry their music with them."
+762,00:46:10.412,00:46:14.995,4.583,pan,beach,images/beat_762.png,To the beach. To the park. Under their bedsheets at night.
+763,00:46:14.995,00:46:19.162,4.167,push,diner_jukebox,images/beat_763.png,And the music they're listening to is something brand new.
+764,00:46:19.162,00:46:22.912,3.75,pull,diner_jukebox,images/beat_764.png,Rock and roll. Chuck Berry. Little Richard. Buddy Holly.
+765,00:46:22.912,00:46:27.079,4.167,push,diner_jukebox,images/beat_765.png,"And, of course, Elvis. Parents think it's noisy and dangerous."
+766,00:46:27.079,00:46:30.829,3.75,push,diner_jukebox,images/beat_766.png,Teenagers think it's the best thing that's ever happened.
+767,00:46:30.829,00:46:33.746,2.917,pan,airport,images/beat_767.png,"In 1958, the first big American passenger"
+768,00:46:33.746,00:46:36.246,2.5,push,airport,images/beat_768.png,"jet, the Boeing 707, starts flying."
+769,00:46:36.246,00:46:39.996,3.75,pull,airport,images/beat_769.png,"Suddenly, you can fly from New York to London"
+770,00:46:39.996,00:46:43.329,3.333,push,airport,images/beat_770.png,in hours instead of days on a ship.
+771,00:46:43.329,00:46:47.079,3.75,push,living,images/beat_771.png,"Everywhere I look, people are talking about the future."
+772,00:46:47.079,00:46:51.246,4.167,pan,living,images/beat_772.png,Magazines are full of drawings of the home of tomorrow.
+773,00:46:51.246,00:46:54.996,3.75,push,living,images/beat_773.png,Kitchens that cook by themselves. Robot maids. Flying cars.
+774,00:46:54.996,00:46:56.663,1.667,pull,living,images/beat_774.png,Cities on the moon.
+775,00:46:56.663,00:47:00.413,3.75,push,living,images/beat_775.png,Nobody knows exactly what the future will look like.
+776,00:47:00.413,00:47:04.580,4.167,push,living,images/beat_776.png,"But in the 1950s, everybody is sure of one thing."
+777,00:47:04.580,00:47:06.663,2.083,pan,living,images/beat_777.png,It's going to be amazing.
+778,00:47:06.663,00:47:08.746,2.083,push,home_ext,images/beat_778.png,Every year brings something new.
+779,00:47:08.746,00:47:12.496,3.75,pull,home_ext,images/beat_779.png,"And every year, life gets a little bit easier."
+780,00:47:12.496,00:47:16.663,4.167,push,suburb_street,images/beat_780.png,I know the name of every family on my street.
+781,00:47:16.663,00:47:20.413,3.75,push,suburb_street,images/beat_781.png,"The Millers at number twelve, with four red-headed boys."
+782,00:47:20.413,00:47:22.496,2.083,pan,suburb_street,images/beat_782.png,"The Johnsons across the road,"
+783,00:47:22.496,00:47:26.663,4.167,push,suburb_street,images/beat_783.png,who own the only boat on the block. Old Mrs.
+784,00:47:26.663,00:47:31.663,5.0,pull,suburb_street,images/beat_784.png,"Kowalski on the corner, who lost her husband in the war and"
+785,00:47:31.663,00:47:36.663,5.0,push,suburb_street,images/beat_785.png,"bakes bread for the whole street every Saturday. Frank from the factory,"
+786,00:47:36.663,00:47:39.580,2.917,push,suburb_street,images/beat_786.png,who lives two blocks over and comes
+787,00:47:39.580,00:47:42.497,2.917,pan,suburb_street,images/beat_787.png,by every Sunday to argue about baseball.
+788,00:47:42.497,00:47:46.664,4.167,push,suburb_street,images/beat_788.png,"In the 1950s, people don't just live near each other."
+789,00:47:46.664,00:47:48.747,2.083,pull,suburb_street,images/beat_789.png,They live with each other.
+790,00:47:48.747,00:47:51.664,2.917,push,suburb_street,images/beat_790.png,My week is full of other people.
+791,00:47:51.664,00:47:55.414,3.75,push,church,images/beat_791.png,"On Sunday morning, I put on my best suit,"
+792,00:47:55.414,00:47:58.747,3.333,pan,church,images/beat_792.png,"my wife puts on her hat and gloves,"
+793,00:47:58.747,00:48:02.914,4.167,push,church,images/beat_793.png,and the whole family goes to church. I'm not alone.
+794,00:48:02.914,00:48:07.081,4.167,pull,church,images/beat_794.png,"In the 1950s, nearly half of all Americans go to"
+795,00:48:07.081,00:48:09.998,2.917,push,church,images/beat_795.png,church or synagogue in a typical week.
+796,00:48:09.998,00:48:14.165,4.167,push,church,images/beat_796.png,"After the service, everyone stands around on the steps, talking."
+797,00:48:14.165,00:48:16.665,2.5,pan,church,images/beat_797.png,The kids run around the churchyard.
+798,00:48:16.665,00:48:19.582,2.917,push,church,images/beat_798.png,The adults make plans for the week.
+799,00:48:19.582,00:48:23.332,3.75,pull,bowling,images/beat_799.png,"On Tuesday nights, I go bowling with my league."
+800,00:48:23.332,00:48:25.415,2.083,push,bowling,images/beat_800.png,"Six men from the factory,"
+801,00:48:25.415,00:48:29.998,4.583,push,bowling,images/beat_801.png,in matching shirts with our team name stitched on the back.
+802,00:48:29.998,00:48:34.581,4.583,pan,bowling,images/beat_802.png,I'm terrible. I don't care. It's the highlight of my week.
+803,00:48:34.581,00:48:38.331,3.75,push,pta,images/beat_803.png,"On Wednesday nights, my wife goes to the P.T.A."
+804,00:48:38.331,00:48:43.331,5.0,pull,pta,images/beat_804.png,"meeting at the school, where the parents and teachers plan bake sales,"
+805,00:48:43.331,00:48:45.831,2.5,push,pta,images/beat_805.png,"school plays, and new playground equipment."
+806,00:48:45.831,00:48:50.831,5.0,push,pta,images/beat_806.png,"On Thursday, she plays cards with the other women on the street."
+807,00:48:50.831,00:48:53.748,2.917,pan,elks,images/beat_807.png,"I join a club called the Elks,"
+808,00:48:53.748,00:48:57.498,3.75,push,elks,images/beat_808.png,"where men from all over town meet for dinners,"
+809,00:48:57.498,00:49:01.665,4.167,pull,elks,images/beat_809.png,"raise money for charity, and argue about politics over cigars."
+810,00:49:01.665,00:49:03.748,2.083,push,elks,images/beat_810.png,Walt joins the Rotary Club.
+811,00:49:03.748,00:49:07.915,4.167,push,elks,images/beat_811.png,My kids join the Boy Scouts and the Girl Scouts.
+812,00:49:07.915,00:49:12.082,4.167,pan,elks,images/beat_812.png,My son learns to tie knots and start a campfire.
+813,00:49:12.082,00:49:14.999,2.917,push,elks,images/beat_813.png,My daughter sells cookies door to door.
+814,00:49:14.999,00:49:19.999,5.0,pull,town_street,images/beat_814.png,"In the 1950s, Americans join clubs, groups, and organisations like never before."
+815,00:49:19.999,00:49:23.332,3.333,push,town_street,images/beat_815.png,"Churches, unions, bowling leagues, veterans' groups, charities, choirs."
+816,00:49:23.332,00:49:25.415,2.083,push,town_street,images/beat_816.png,Almost everyone belongs to something.
+817,00:49:25.415,00:49:27.915,2.5,pan,suburb_street,images/beat_817.png,And then there are the neighbours.
+818,00:49:27.915,00:49:30.832,2.917,push,suburb_street,images/beat_818.png,"When someone on my street gets sick,"
+819,00:49:30.832,00:49:33.332,2.5,pull,suburb_street,images/beat_819.png,casseroles start appearing on their doorstep.
+820,00:49:33.332,00:49:37.915,4.583,push,suburb_street,images/beat_820.png,"When a new baby is born, the women organise a schedule,"
+821,00:49:37.915,00:49:42.915,5.0,push,suburb_street,images/beat_821.png,"and for two weeks, the family never has to cook. When Mr."
+822,00:49:42.915,00:49:46.248,3.333,pan,suburb_street,images/beat_822.png,"Miller breaks his leg falling off a ladder,"
+823,00:49:46.248,00:49:51.248,5.0,push,suburb_street,images/beat_823.png,the men of the street take turns mowing his lawn all summer.
+824,00:49:51.248,00:49:56.248,5.0,pull,suburb_street,images/beat_824.png,"When I need a tool, I walk next door and borrow it."
+825,00:49:56.248,00:49:59.165,2.917,push,suburb_street,images/beat_825.png,"When my neighbour runs out of sugar,"
+826,00:49:59.165,00:50:01.665,2.5,push,suburb_street,images/beat_826.png,she knocks on my kitchen door.
+827,00:50:01.665,00:50:04.582,2.917,pan,suburb_street,images/beat_827.png,Many people never lock their front doors.
+828,00:50:04.582,00:50:07.499,2.917,push,suburb_street,images/beat_828.png,Some leave the keys in their cars.
+829,00:50:07.499,00:50:11.666,4.167,pull,suburb_street,images/beat_829.png,My kids can knock on any door on the street
+830,00:50:11.666,00:50:15.416,3.75,push,suburb_street,images/beat_830.png,and get a glass of lemonade and a cookie.
+831,00:50:15.416,00:50:20.416,5.0,push,suburb_street,images/beat_831.png,And every adult on the street keeps an eye on every child.
+832,00:50:20.416,00:50:23.333,2.917,pan,suburb_street,images/beat_832.png,"If my son misbehaves three blocks away,"
+833,00:50:23.333,00:50:27.916,4.583,push,suburb_street,images/beat_833.png,his friend's mother will tell him off. Then she'll call me.
+834,00:50:27.916,00:50:32.083,4.167,pull,suburb_street,images/beat_834.png,Then I'll tell him off again when he gets home.
+835,00:50:32.083,00:50:35.000,2.917,push,suburb_street,images/beat_835.png,The milkman knows my family by name.
+836,00:50:35.000,00:50:38.333,3.333,push,suburb_street,images/beat_836.png,He leaves fresh milk on my step every
+837,00:50:38.333,00:50:41.666,3.333,pan,suburb_street,images/beat_837.png,morning and sometimes a lollipop for the kids.
+838,00:50:41.666,00:50:45.833,4.167,push,suburb_street,images/beat_838.png,"The mailman stops to chat. When the kids get sick,"
+839,00:50:45.833,00:50:50.833,5.0,pull,suburb_street,images/beat_839.png,"the family doctor comes to my house with his little black bag,"
+840,00:50:50.833,00:50:55.416,4.583,push,suburb_street,images/beat_840.png,"sits on the edge of the bed, and takes their temperature."
+841,00:50:55.416,00:50:59.999,4.583,push,block_party,images/beat_841.png,"Every Fourth of July, the whole street throws a block party."
+842,00:50:59.999,00:51:03.749,3.75,pan,block_party,images/beat_842.png,Tables are dragged into the middle of the road.
+843,00:51:03.749,00:51:08.332,4.583,push,block_party,images/beat_843.png,Every family brings a dish. Potato salad. Deviled eggs. Apple pie.
+844,00:51:08.332,00:51:12.915,4.583,pull,block_party,images/beat_844.png,Jell-O moulds in every colour. The dads argue over the grill.
+845,00:51:12.915,00:51:17.082,4.167,push,block_party,images/beat_845.png,"The kids run through sprinklers. Someone brings a record player,"
+846,00:51:17.082,00:51:20.415,3.333,push,block_party,images/beat_846.png,and the old couples dance in the street.
+847,00:51:20.415,00:51:22.082,1.667,pan,block_party_night,images/beat_847.png,"When the fireworks start,"
+848,00:51:22.082,00:51:25.832,3.75,push,block_party_night,images/beat_848.png,"the whole street lies on blankets on the grass,"
+849,00:51:25.832,00:51:28.332,2.5,pull,block_party_night,images/beat_849.png,looking up at the sky together.
+850,00:51:28.332,00:51:32.082,3.75,push,porch,images/beat_850.png,"And in the evenings, when the dishes are done,"
+851,00:51:32.082,00:51:34.582,2.5,push,porch,images/beat_851.png,people sit on their front porches.
+852,00:51:34.582,00:51:37.499,2.917,pan,porch,images/beat_852.png,They wave to neighbours walking their dogs.
+853,00:51:37.499,00:51:40.832,3.333,push,porch,images/beat_853.png,"Sometimes a neighbour stops, leans on the fence,"
+854,00:51:40.832,00:51:44.582,3.75,pull,porch,images/beat_854.png,and talks for an hour about nothing at all.
+855,00:51:44.582,00:51:47.082,2.5,push,modern2026,images/beat_855.png,"I hear that now, in 2026,"
+856,00:51:47.082,00:51:49.999,2.917,push,modern2026,images/beat_856.png,many people barely know their neighbours' names.
+857,00:51:49.999,00:51:53.749,3.75,pan,modern2026,images/beat_857.png,"That many spend their evenings alone, looking at screens."
+858,00:51:53.749,00:51:56.666,2.917,push,modern2026,images/beat_858.png,That loneliness has become one of the
+859,00:51:56.666,00:51:59.583,2.917,pull,modern2026,images/beat_859.png,biggest health problems in the modern world.
+860,00:51:59.583,00:52:04.583,5.0,push,suburb_street,images/beat_860.png,"Years later, my kids will grow up and move to big cities."
+861,00:52:04.583,00:52:08.333,3.75,push,suburb_street,images/beat_861.png,"They'll live in apartment buildings with hundreds of people,"
+862,00:52:08.333,00:52:13.333,5.0,pan,suburb_street,images/beat_862.png,"and barely know anyone. And every time they come home for Thanksgiving,"
+863,00:52:13.333,00:52:16.666,3.333,push,suburb_street,images/beat_863.png,they'll walk down my street and see Mr.
+864,00:52:16.666,00:52:19.166,2.5,pull,suburb_street,images/beat_864.png,"Miller watering his roses, and Mrs."
+865,00:52:19.166,00:52:23.749,4.583,push,suburb_street,images/beat_865.png,"Kowalski waving from her window, and they'll say the same thing."
+866,00:52:23.749,00:52:25.416,1.667,push,suburb_street,images/beat_866.png,Nothing here ever changes.
+867,00:52:25.416,00:52:27.916,2.5,pan,suburb_street,images/beat_867.png,They'll mean it as a joke.
+868,00:52:27.916,00:52:32.916,5.0,push,suburb_street,images/beat_868.png,But they'll also mean it as the nicest thing they can say.
+869,00:52:32.916,00:52:34.999,2.083,pull,porch,images/beat_869.png,"In 1950, I'm never lonely."
+870,00:52:34.999,00:52:38.332,3.333,push,porch,images/beat_870.png,"There's always somewhere to go, something to do,"
+871,00:52:38.332,00:52:41.665,3.333,push,porch,images/beat_871.png,and someone who is happy to see me.
+872,00:52:41.665,00:52:44.165,2.5,pan,factory_gate,images/beat_872.png,So how did it all happen?
+873,00:52:44.165,00:52:49.165,5.0,push,factory_gate,images/beat_873.png,"How could one factory worker afford a house, a car, a family,"
+874,00:52:49.165,00:52:52.498,3.333,pull,factory_gate,images/beat_874.png,"and a summer vacation, all on one paycheck?"
+875,00:52:52.498,00:52:54.998,2.5,push,world_map,images/beat_875.png,Here's the secret behind the 1950s.
+876,00:52:54.998,00:52:58.331,3.333,push,ruins_europe,images/beat_876.png,"When the Second World War ended in 1945,"
+877,00:52:58.331,00:53:01.248,2.917,pan,ruins_europe,images/beat_877.png,much of the world was in ruins.
+878,00:53:01.248,00:53:06.248,5.0,push,ruins_europe,images/beat_878.png,"In Europe, great cities had been bombed flat. London. Berlin. Warsaw. Rotterdam."
+879,00:53:06.248,00:53:10.415,4.167,pull,ruins_europe,images/beat_879.png,Factories were rubble. Bridges were broken. Railways were torn apart.
+880,00:53:10.415,00:53:13.748,3.333,push,ruins_europe,images/beat_880.png,"Millions of people were homeless, living in camps,"
+881,00:53:13.748,00:53:16.248,2.5,push,ruins_europe,images/beat_881.png,with barely enough food to survive.
+882,00:53:16.248,00:53:20.415,4.167,pan,ruins_asia,images/beat_882.png,"In Asia, Japan had been devastated. Its cities were burned."
+883,00:53:20.415,00:53:23.748,3.333,push,ruins_asia,images/beat_883.png,"Its factories were destroyed. China, the Soviet Union,"
+884,00:53:23.748,00:53:28.748,5.0,pull,ruins_asia,images/beat_884.png,and much of Eastern Europe had lost tens of millions of people.
+885,00:53:28.748,00:53:30.415,1.667,push,world_map,images/beat_885.png,But America was different.
+886,00:53:30.415,00:53:35.415,5.0,push,factory_line,images/beat_886.png,No bombs fell on American cities. No armies marched across American farms.
+887,00:53:35.415,00:53:37.915,2.5,pan,factory_line,images/beat_887.png,American factories were not just untouched.
+888,00:53:37.915,00:53:41.248,3.333,push,factory_line,images/beat_888.png,"They were bigger and more powerful than ever,"
+889,00:53:41.248,00:53:45.831,4.583,pull,factory_line,images/beat_889.png,because they had spent four years building weapons for the war.
+890,00:53:45.831,00:53:49.998,4.167,push,world_map,images/beat_890.png,"So when the war ended, America was standing almost alone."
+891,00:53:49.998,00:53:51.665,1.667,push,factory_line,images/beat_891.png,"For a few years,"
+892,00:53:51.665,00:53:55.832,4.167,pan,factory_line,images/beat_892.png,the United States becomes the factory of the entire world.
+893,00:53:55.832,00:53:59.999,4.167,push,factory_line,images/beat_893.png,America has only about six percent of the world's population.
+894,00:53:59.999,00:54:03.332,3.333,pull,factory_line,images/beat_894.png,"But in the years right after the war,"
+895,00:54:03.332,00:54:08.332,5.0,push,factory_line,images/beat_895.png,it produces close to half of everything the world manufactures. Cars. Steel.
+896,00:54:08.332,00:54:09.999,1.667,push,factory_line,images/beat_896.png,Machines. Oil. Chemicals. Food.
+897,00:54:09.999,00:54:14.999,5.0,pan,docks,images/beat_897.png,"If a country anywhere in the world wants to buy a tractor,"
+898,00:54:14.999,00:54:17.916,2.917,push,docks,images/beat_898.png,"a truck, a refrigerator, or a bulldozer,"
+899,00:54:17.916,00:54:21.249,3.333,pull,docks,images/beat_899.png,there's a good chance it's made in America.
+900,00:54:21.249,00:54:24.166,2.917,push,factory_line,images/beat_900.png,That's why my factory is always hiring.
+901,00:54:24.166,00:54:27.083,2.917,push,factory_line,images/beat_901.png,That's why my paycheck keeps going up.
+902,00:54:27.083,00:54:30.416,3.333,pan,factory_line,images/beat_902.png,That's why my company can afford to pay
+903,00:54:30.416,00:54:33.333,2.917,push,factory_line,images/beat_903.png,for my health care and my pension.
+904,00:54:33.333,00:54:35.416,2.083,pull,docks,images/beat_904.png,And America does something remarkable.
+905,00:54:35.416,00:54:39.166,3.75,push,docks,images/beat_905.png,"Instead of just taking advantage of the world's ruins,"
+906,00:54:39.166,00:54:41.249,2.083,push,docks,images/beat_906.png,it helps to rebuild them.
+907,00:54:41.249,00:54:44.582,3.333,pan,docks,images/beat_907.png,"In 1948, the government launches a plan named"
+908,00:54:44.582,00:54:48.749,4.167,push,docks,images/beat_908.png,"after the Secretary of State, George Marshall. The Marshall Plan."
+909,00:54:48.749,00:54:53.749,5.0,pull,docks,images/beat_909.png,"Over four years, America sends billions of dollars in aid to Europe."
+910,00:54:53.749,00:54:56.249,2.5,push,docks,images/beat_910.png,Money for food. Money for factories.
+911,00:54:56.249,00:55:01.249,5.0,push,docks,images/beat_911.png,"Money for roads, bridges, and power plants. Even to Germany and Italy,"
+912,00:55:01.249,00:55:05.832,4.583,pan,docks,images/beat_912.png,countries that had been America's enemies just a few years earlier.
+913,00:55:05.832,00:55:07.499,1.667,push,world_map,images/beat_913.png,The idea is simple.
+914,00:55:07.499,00:55:12.499,5.0,pull,world_map,images/beat_914.png,"If Europe is poor and desperate, it might fall into another war."
+915,00:55:12.499,00:55:14.999,2.5,push,world_map,images/beat_915.png,"If Europe is rich and stable,"
+916,00:55:14.999,00:55:17.916,2.917,push,world_map,images/beat_916.png,it will become America's friend and customer.
+917,00:55:17.916,00:55:19.116,1.2,pan,world_map,images/beat_917.png,It works.
+918,00:55:19.116,00:55:23.699,4.583,push,japan_factory,images/beat_918.png,"By the end of the 1950s, Western Europe is booming again."
+919,00:55:23.699,00:55:28.699,5.0,pull,japan_factory,images/beat_919.png,West Germany's economy grows so fast people call it an economic miracle.
+920,00:55:28.699,00:55:32.032,3.333,push,japan_factory,images/beat_920.png,"In Japan, with American help, factories are rebuilt,"
+921,00:55:32.032,00:55:36.199,4.167,push,japan_factory,images/beat_921.png,and a small company called Sony starts making transistor radios.
+922,00:55:36.199,00:55:39.116,2.917,pan,japan_factory,images/beat_922.png,"Another company, Toyota, starts making small cars."
+923,00:55:39.116,00:55:42.866,3.75,push,japan_factory,images/beat_923.png,Nobody in America takes them very seriously. Not yet.
+924,00:55:42.866,00:55:47.449,4.583,pull,world_map,images/beat_924.png,"All around the world, countries are building. New roads. New schools."
+925,00:55:47.449,00:55:50.366,2.917,push,world_map,images/beat_925.png,"New hospitals. Old empires are breaking apart,"
+926,00:55:50.366,00:55:54.533,4.167,push,world_map,images/beat_926.png,and new countries are being born in Africa and Asia.
+927,00:55:54.533,00:55:58.700,4.167,pan,world_map,images/beat_927.png,Air travel is connecting continents. Trade is growing every year.
+928,00:55:58.700,00:56:02.867,4.167,push,factory_line,images/beat_928.png,"Back in Ohio, my factory ships car parts to Europe,"
+929,00:56:02.867,00:56:06.617,3.75,pull,factory_line,images/beat_929.png,"to South America, to Asia. The orders never stop."
+930,00:56:06.617,00:56:11.617,5.0,push,factory_line,images/beat_930.png,My boss says the company has more work than it can handle.
+931,00:56:11.617,00:56:14.534,2.917,push,factory_line,images/beat_931.png,He's been saying it for ten years.
+932,00:56:14.534,00:56:17.034,2.5,pan,porch,images/beat_932.png,I don't know much about economics.
+933,00:56:17.034,00:56:19.951,2.917,push,porch,images/beat_933.png,I've never read a book about it.
+934,00:56:19.951,00:56:24.951,5.0,pull,porch,images/beat_934.png,"I just know that every year, my pay goes up a little,"
+935,00:56:24.951,00:56:27.451,2.5,push,porch,images/beat_935.png,"my life gets a little better,"
+936,00:56:27.451,00:56:31.201,3.75,push,porch,images/beat_936.png,and my kids will have more than I did.
+937,00:56:31.201,00:56:34.951,3.75,pan,porch,images/beat_937.png,And I expect it to keep getting better. Forever.
+938,00:56:34.951,00:56:38.284,3.333,push,town_street,images/beat_938.png,I'm living in the middle of the greatest
+939,00:56:38.284,00:56:41.201,2.917,pull,town_street,images/beat_939.png,economic boom the world has ever seen.
+940,00:56:41.201,00:56:44.951,3.75,push,porch,images/beat_940.png,And here's the part I didn't see back then.
+941,00:56:44.951,00:56:49.118,4.167,push,porch,images/beat_941.png,The part I couldn't see from my little front porch.
+942,00:56:49.118,00:56:53.285,4.167,pan,suburb_street,images/beat_942.png,The 1950s were golden. But they weren't golden for everyone.
+943,00:56:53.285,00:56:57.452,4.167,push,segregation,images/beat_943.png,Many Black families were shut out of the new suburbs.
+944,00:56:57.452,00:57:00.785,3.333,pull,segregation,images/beat_944.png,"In Levittown, the most famous suburb of all,"
+945,00:57:00.785,00:57:04.118,3.333,push,segregation,images/beat_945.png,homes could not be sold to Black buyers.
+946,00:57:04.118,00:57:07.868,3.75,push,segregation,images/beat_946.png,"Banks often refused to lend money in Black neighbourhoods,"
+947,00:57:07.868,00:57:11.618,3.75,pan,segregation,images/beat_947.png,a practice later known as redlining. And the G.I.
+948,00:57:11.618,00:57:16.201,4.583,push,segregation,images/beat_948.png,"Bill, which gave so many veterans their homes and their educations,"
+949,00:57:16.201,00:57:20.368,4.167,pull,segregation,images/beat_949.png,often failed Black veterans who had served just as bravely.
+950,00:57:20.368,00:57:23.701,3.333,push,segregation,images/beat_950.png,"In many parts of the country, schools, restaurants,"
+951,00:57:23.701,00:57:27.868,4.167,push,segregation,images/beat_951.png,buses and even drinking fountains were still separated by race.
+952,00:57:27.868,00:57:32.451,4.583,pan,office_downtown,images/beat_952.png,"Many women had very few choices. If they wanted a career,"
+953,00:57:32.451,00:57:37.451,5.0,push,office_downtown,images/beat_953.png,they were often expected to give it up when they got married.
+954,00:57:37.451,00:57:38.701,1.25,pull,office_downtown,images/beat_954.png,"In many places,"
+955,00:57:38.701,00:57:42.868,4.167,push,office_downtown,images/beat_955.png,a woman couldn't get a bank loan or a credit
+956,00:57:42.868,00:57:47.035,4.167,push,office_downtown,images/beat_956.png,card without a husband or father to sign for her.
+957,00:57:47.035,00:57:50.368,3.333,pan,classroom,images/beat_957.png,"And beneath all the sunshine, there was fear."
+958,00:57:50.368,00:57:54.118,3.75,push,classroom,images/beat_958.png,Fear of the Soviet Union. Fear of nuclear war.
+959,00:57:54.118,00:57:56.618,2.5,pull,classroom,images/beat_959.png,Children practised hiding under their desks.
+960,00:57:56.618,00:58:00.368,3.75,push,classroom,images/beat_960.png,Some families built bomb shelters in their back yards.
+961,00:58:00.368,00:58:03.285,2.917,push,classroom,images/beat_961.png,And a senator named Joseph McCarthy ruined
+962,00:58:03.285,00:58:05.785,2.5,pan,classroom,images/beat_962.png,"thousands of lives by accusing people,"
+963,00:58:05.785,00:58:09.118,3.333,push,classroom,images/beat_963.png,"often with no proof, of being secret communists."
+964,00:58:09.118,00:58:12.868,3.75,pull,suburb_street,images/beat_964.png,"For millions of Americans, the 1950s opened every door."
+965,00:58:12.868,00:58:16.201,3.333,push,suburb_street,images/beat_965.png,"For millions of others, those doors stayed locked."
+966,00:58:16.201,00:58:21.201,5.0,push,suburb_street,images/beat_966.png,"And it would take years of struggle, in the decades that followed,"
+967,00:58:21.201,00:58:22.451,1.25,pan,suburb_street,images/beat_967.png,to open them.
+968,00:58:22.451,00:58:25.368,2.917,push,home_ext,images/beat_968.png,"But let's go back, one last time,"
+969,00:58:25.368,00:58:28.701,3.333,pull,home_ext,images/beat_969.png,to the little house with the green lawn.
+970,00:58:28.701,00:58:32.868,4.167,push,porch_sunset,images/beat_970.png,It's a summer evening in 1959. I'm 34 years old.
+971,00:58:32.868,00:58:37.868,5.0,push,porch_sunset,images/beat_971.png,"I'm sitting on my front porch, in the chair I built myself."
+972,00:58:37.868,00:58:42.035,4.167,pan,porch_sunset,images/beat_972.png,"My wife is beside me, with a glass of lemonade."
+973,00:58:42.035,00:58:46.618,4.583,push,porch_sunset,images/beat_973.png,The sun is going down. The sky is orange and pink.
+974,00:58:46.618,00:58:48.285,1.667,pull,porch_sunset,images/beat_974.png,Tommy is eleven now.
+975,00:58:48.285,00:58:53.285,5.0,push,porch_sunset,images/beat_975.png,"He's at the end of the street, playing baseball with his friends,"
+976,00:58:53.285,00:58:56.618,3.333,push,porch_sunset,images/beat_976.png,shouting about a foul ball. Susie is nine.
+977,00:58:56.618,00:59:01.201,4.583,pan,porch_sunset,images/beat_977.png,"She's sitting on the front step, reading a book about astronauts."
+978,00:59:01.201,00:59:03.701,2.5,push,porch_sunset,images/beat_978.png,"The little one, Danny, is six."
+979,00:59:03.701,00:59:08.701,5.0,pull,porch_sunset,images/beat_979.png,"He's running around the yard with a jar, trying to catch fireflies."
+980,00:59:08.701,00:59:12.868,4.167,push,porch_sunset,images/beat_980.png,"Next door, Mr. Miller is watering his roses. He waves."
+981,00:59:12.868,00:59:14.118,1.25,push,porch_sunset,images/beat_981.png,I wave back.
+982,00:59:14.118,00:59:15.368,1.25,pan,porch_sunset,images/beat_982.png,"Across the road,"
+983,00:59:15.368,00:59:19.535,4.167,push,porch_sunset,images/beat_983.png,the Johnsons' radio is playing Elvis through an open window.
+984,00:59:19.535,00:59:24.535,5.0,pull,train_1946,images/beat_984.png,"I think about the day I stepped off that train in 1946,"
+985,00:59:24.535,00:59:27.035,2.5,push,train_1946,images/beat_985.png,"in a uniform that didn't fit,"
+986,00:59:27.035,00:59:29.952,2.917,push,train_1946,images/beat_986.png,with nothing but a duffle bag and
+987,00:59:29.952,00:59:32.452,2.5,pan,train_1946,images/beat_987.png,a few dollars in my pocket.
+988,00:59:32.452,00:59:37.452,5.0,push,porch_sunset,images/beat_988.png,"Thirteen years later, I have a house. A car. A steady job."
+989,00:59:37.452,00:59:40.369,2.917,pull,porch_sunset,images/beat_989.png,Three healthy kids. Money in the bank.
+990,00:59:40.369,00:59:44.119,3.75,push,porch_sunset,images/beat_990.png,A wife who still laughs at my terrible dancing.
+991,00:59:44.119,00:59:47.452,3.333,push,porch_sunset,images/beat_991.png,And it was all possible on one paycheck.
+992,00:59:47.452,00:59:49.119,1.667,pan,porch_sunset,images/beat_992.png,The streetlights flicker on.
+993,00:59:49.119,00:59:52.452,3.333,push,porch_sunset,images/beat_993.png,"One by one, the kids come running home."
+994,00:59:52.452,00:59:56.619,4.167,pull,porch_sunset,images/beat_994.png,"So, were the 1950s really the best time to live?"
+995,00:59:56.619,00:59:59.536,2.917,push,porch_sunset,images/beat_995.png,Maybe it depends on who you were.
+996,00:59:59.536,01:00:03.286,3.75,push,porch_sunset,images/beat_996.png,And maybe it depends on what you're looking for.
+997,01:00:03.286,01:00:07.453,4.167,pan,porch_sunset,images/beat_997.png,"But for me, and my family, in one little house,"
+998,01:00:07.453,01:00:10.786,3.333,push,porch_sunset,images/beat_998.png,"in one small town, the answer was yes."
+999,01:00:10.786,01:00:13.703,2.917,pull,porch_sunset,images/beat_999.png,Now I want to hear from you.
+1000,01:00:13.703,01:00:18.703,5.0,push,porch_sunset,images/beat_1000.png,"If you could come back and live in my time, would you?"
+1001,01:00:18.703,01:00:22.870,4.167,push,porch_sunset,images/beat_1001.png,"Or would you stay right where you are, in 2026?"
+1002,01:00:22.870,01:00:24.953,2.083,pan,porch_sunset,images/beat_1002.png,Tell me in the comments.
