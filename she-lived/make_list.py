@@ -191,6 +191,111 @@ CULT = [
 ("C52","Medieval Wales","Era","The laws of Hywel Dda gave women divorce and property rights ahead of England."),
 ("C53","Joseon Korea","Era","Women hid under cloaks in public, yet some ran businesses behind the scenes."),
 ]
+
+S = [
+("S1","Shackleton's Endurance (1914–16)","Wow","Ship crushed by Antarctic ice, yet all 28 men survived; the wreck was found in 2022."),
+("S2","Juliane Koepcke (Peru, 1971)","Wow","At 17, fell about 3 km from a plane strapped to her seat, then survived 11 days alone in the Amazon."),
+("S3","Tsutomu Yamaguchi (Japan, 1945)","Wow","Survived the Hiroshima bomb, went home to Nagasaki, and survived that one too."),
+("S4","Stanislav Petrov (USSR, 1983)","Wow","Judged incoming-missile alerts a false alarm and may have prevented nuclear war."),
+("S5","Vasili Arkhipov (1962)","Wow","Soviet submarine officer who refused to approve a nuclear torpedo launch in the Cuban Missile Crisis."),
+("S6","Nicholas Winton (1939)","Wow","Rescued 669 children from Nazi-occupied Czechoslovakia; surprised on live TV in 1988 by those he saved."),
+("S7","Chiune Sugihara (Lithuania, 1940)","Wow","Japanese diplomat who hand-wrote visas for thousands of Jewish refugees, against orders."),
+("S8","The Thai cave rescue (2018)","Wow","Twelve boys and their coach trapped for 18 days in a flooded cave."),
+("S9","Ada Blackjack (Wrangel Island, 1923)","Wow","Iñupiat woman who was the sole survivor of an Arctic expedition, alone for months."),
+("S10","The Lost Boys of Sudan","Wow","About 20,000 boys walked hundreds of miles to escape civil war."),
+("S11","William Kamkwamba (Malawi)","Wow","At 14, built a windmill from scrap using a library book and powered his family's home."),
+("S12","Ruby Bridges (USA, 1960)","Wow","At 6, walked into an all-white school past screaming crowds, escorted by federal marshals."),
+("S13","Louis Braille (France)","Wow","Blinded as a child, invented his reading system at 15."),
+("S14","Onesimus (Boston, 1721)","Wow","Enslaved African man who taught Boston how to inoculate against smallpox."),
+("S15","Mansa Musa's pilgrimage (1324)","Wow","Handed out so much gold in Cairo that its value there fell for years."),
+("S16","Eratosthenes (about 240 BC)","Wow","Measured the size of the Earth with shadows and a stick, and came remarkably close."),
+("S17","Zheng He's treasure fleet (China, 1400s)","Wow","Giant ships that sailed to Africa decades before Columbus."),
+("S18","Ibn Battuta","Wow","Travelled roughly 120,000 km across the medieval world."),
+("S19","The Timbuktu manuscripts (Mali, 2012)","Wow","Librarians smuggled hundreds of thousands of manuscripts out under the noses of militants."),
+("S20","The Haitian Revolution","Wow","Enslaved people overthrew their rulers and founded a nation."),
+("S21","The Navajo Code Talkers (WWII)","Wow","A code based on their language that was never broken."),
+("S22","The Christmas Truce (1914)","Wow","Enemy soldiers stopped fighting, sang carols and met in no man's land."),
+("S23","Wojtek the bear (WWII)","Wow","A real bear enlisted in the Polish army who carried artillery shells."),
+("S24","Violet Jessop","Wow","Survived the Titanic sinking, the Britannic sinking and a collision on the Olympic."),
+("S25","Lascaux (France, 1940)","Found by accident","Teenagers chasing their dog found 17,000-year-old cave paintings."),
+("S26","The Terracotta Army (China, 1974)","Found by accident","Farmers digging a well found an army of about 8,000 clay soldiers."),
+("S27","The Dead Sea Scrolls (1940s)","Found by accident","A shepherd threw a stone into a cave and heard pottery break."),
+("S28","Sutton Hoo (England, 1939)","Found by accident","A self-taught local digger found an Anglo-Saxon king's ship burial."),
+("S29","Richard III (2012)","Found by accident","A lost English king, found under a car park."),
+("S30","The Antikythera mechanism","Found by accident","A 2,000-year-old 'computer' pulled from a shipwreck."),
+("S31","The Congo Free State","Oh no","King Leopold II's colony, where workers' hands were cut off for missing rubber quotas."),
+("S32","The Tuskegee study (USA, 1932–72)","Oh no","Black men with syphilis left untreated for decades to be observed."),
+("S33","Ota Benga (1906)","Oh no","A Congolese man put on display in the Bronx Zoo."),
+("S34","The orphan trains (USA, 1854–1929)","Oh no","About 200,000 children shipped west and handed out at train stations."),
+("S35","The Triangle Shirtwaist fire (1911)","Oh no","Locked doors, and 146 garment workers dead."),
+("S36","Aberfan (Wales, 1966)","Oh no","A coal-waste tip slid onto a school; 116 children died."),
+("S37","Ignaz Semmelweis","Oh no","Proved handwashing saved mothers' lives, was mocked, and died in an asylum."),
+("S38","The Great Stink (London, 1858)","Oh no","The Thames smelled so bad Parliament finally built the sewers."),
+("S39","John Snow (London, 1854)","Oh no","Traced a cholera outbreak to one water pump and removed its handle."),
+("S40","The dancing plague (Strasbourg, 1518)","What the","Hundreds danced for days, and some reportedly died."),
+("S41","The Tanganyika laughter epidemic (1962)","What the","Laughter spread so badly that schools had to close."),
+("S42","The Great Molasses Flood (Boston, 1919)","What the","A wave of syrup swept through the streets and killed 21 people."),
+("S43","The Great Emu War (Australia, 1932)","What the","The army fought emus with machine guns, and the emus won."),
+("S44","The War of Jenkins' Ear (1739)","What the","Britain and Spain went to war partly over a sea captain's severed ear."),
+("S45","The Pig War (1859)","What the","The USA and Britain nearly went to war over a shot pig, the only casualty."),
+("S46","The Anglo-Zanzibar War (1896)","What the","The shortest war in history, under 45 minutes."),
+("S47","The Football War (1969)","What the","Honduras and El Salvador fought a short war that boiled over after football matches."),
+("S48","The Cadaver Synod (897)","What the","A pope dug up his dead predecessor and put the corpse on trial."),
+("S49","Hiroo Onoda","What the","Kept fighting WWII in a Philippine jungle until 1974 because no one ordered him to stop."),
+("S50","Phineas Gage (1848)","What the","An iron rod shot through his skull; he survived, but his personality changed."),
+("S51","Tarrare (France, 1790s)","What the","A man with an endless appetite, recorded by army doctors."),
+("S52","Charles II of Spain","What the","Generations of royal inbreeding and its result."),
+("S53","Operation Mincemeat (1943)","What the","The British used a dead man with fake papers to fool the Nazis."),
+("S54","The Ghost Army (WWII)","What the","Inflatable tanks and fake radio chatter to trick the enemy."),
+("S55","The Carrington Event (1859)","What the","A solar storm set telegraph lines sparking; some worked with batteries unplugged."),
+("S56","The Year Without a Summer (1816)","What the","A volcano changed the weather worldwide, and gave us Frankenstein."),
+("S57","Krakatoa (1883)","What the","An eruption heard about 4,800 km away."),
+("S58","The Halifax Explosion (1917)","What the","One of the largest man-made explosions before the atomic bomb."),
+("S59","Dyatlov Pass (1959)","What the","Nine hikers died mysteriously; scientists offered an answer in 2021."),
+("S60","Cahokia (about 1250)","What the","A North American city about as big as London at the time, which then vanished."),
+]
+L = [
+("S61","Derinkuyu (Turkey)","Landmarks and architecture","In 1963 a man knocked through a wall while renovating and found an underground city for about 20,000 people."),
+("S62","Kailasa temple, Ellora (India)","Landmarks and architecture","Carved top-down out of a single rock; nothing added, everything cut away."),
+("S63","Lalibela churches (Ethiopia)","Landmarks and architecture","Eleven churches carved straight down into solid rock about 800 years ago."),
+("S64","Great Mosque of Djenné (Mali)","Landmarks and architecture","The world's largest mud building, re-plastered by the whole town every year in a festival."),
+("S65","Great Zimbabwe","Landmarks and architecture","A vast stone city colonial authorities refused to believe Africans built."),
+("S66","Nan Madol (Micronesia)","Landmarks and architecture","A city of huge basalt columns built on a coral reef."),
+("S67","Göbekli Tepe (Turkey)","Landmarks and architecture","Carved stone temples built about 6,000 years before Stonehenge, before farming."),
+("S68","Longyou Caves (China)","Landmarks and architecture","Found in 1992 when villagers pumped out ponds: huge carved halls with no record of who made them."),
+("S69","Chand Baori (India)","Landmarks and architecture","A stepwell with about 3,500 steps dug deep to store water."),
+("S70","The Hanging Temple (China)","Landmarks and architecture","A temple pinned to a cliff face for about 1,500 years."),
+("S71","Palais Idéal (France)","Landmarks and architecture","A village postman spent 33 years building a palace from stones picked up on his rounds."),
+("S72","Watts Towers (Los Angeles)","Landmarks and architecture","One immigrant labourer spent 33 years building towers from scrap, glass and shells."),
+("S73","Kowloon Walled City (Hong Kong)","Landmarks and architecture","The densest place on Earth, lawless and unplanned, demolished in 1993."),
+("S74","Hashima, 'Battleship Island' (Japan)","Landmarks and architecture","A crowded mining island abandoned in 1974, with a dark history of forced labour."),
+("S75","Kolmanskop (Namibia)","Landmarks and architecture","A diamond-rush town now filled with desert sand up to its windows."),
+("S76","The Great Hedge of India","Landmarks and architecture","A living customs barrier thousands of km long, built to tax salt, then forgotten."),
+("S77","The Eiffel Tower","Landmarks and architecture","Meant to be torn down after 20 years, saved because it made a good radio antenna."),
+("S78","The Brooklyn Bridge","Landmarks and architecture","When the chief engineer fell ill, his wife Emily Roebling effectively ran construction."),
+("S79","The French Panama Canal","Landmarks and architecture","France's first attempt cost around 20,000 lives and failed."),
+("S80","Petra (Jordan)","Landmarks and architecture","A Swiss explorer reached it in disguise in 1812, and Europeans learned of it again."),
+("S81","Witold Pilecki (Poland)","Forgotten people","Volunteered to be sent to Auschwitz to report from inside, then escaped."),
+("S82","Juan Pujol García, 'Garbo' (Spain)","Forgotten people","Double agent who invented a network of fake spies, decorated by both Germany and Britain."),
+("S83","Dashrath Manjhi (India)","Forgotten people","After his wife died far from a hospital, spent 22 years cutting a road through a hill by hand."),
+("S84","Nakahama Manjirō (Japan)","Forgotten people","Shipwrecked fisher boy rescued by an American whaler in 1841, one of the first Japanese people in the USA."),
+("S85","Sequoyah (Cherokee)","Forgotten people","Created a whole writing system on his own; his people became literate within a few years."),
+("S86","Matthew Henson","Forgotten people","Black explorer on the first expedition claimed to reach the North Pole; Peary took the credit."),
+("S87","Ona Judge","Forgotten people","Escaped George Washington's household; he hunted her for years."),
+("S88","Garrett Morgan (1916)","Forgotten people","Wore his own early gas mask to rescue trapped workers from a tunnel under Lake Erie."),
+("S89","Cher Ami (WWI)","Forgotten people","A pigeon that, though shot, carried a message that saved nearly 200 trapped soldiers."),
+("S90","Father Damien and Kalaupapa (Hawaii)","Forgotten people","A colony where people with leprosy were exiled for life."),
+("S91","Lake Peigneur (USA, 1980)","Strange places and events","A drilling rig punched into a salt mine; the lake drained into it and the river ran backwards."),
+("S92","Centralia (USA)","Strange places and events","A coal-mine fire has burned under the town since 1962; the town was abandoned."),
+("S93","The Door to Hell (Turkmenistan)","Strange places and events","A gas crater that has burned for decades."),
+("S94","The Kola Superdeep Borehole (Russia)","Strange places and events","The deepest hole humans have dug, over 12 km."),
+("S95","The Wilhelm Gustloff (1945)","Strange places and events","The deadliest ship sinking in history, far worse than the Titanic, and barely known."),
+("S96","The Batavia (1629)","Strange places and events","A Dutch shipwreck where a mutineer ruled the survivors' island by massacre."),
+("S97","St Kilda (Scotland)","Strange places and events","A remote island whose people lived by their own rules until they left in 1930."),
+("S98","The Tristan da Cunha evacuation (1961)","Strange places and events","The world's most remote community fled a volcano to England, then chose to go back."),
+("S99","The Great Trigonometrical Survey (India)","Strange places and events","A decades-long effort to map India that measured Everest."),
+("S100","Tambora's famine (1816–17)","Strange places and events","The eruption behind S56 also caused famine across Europe and Asia; could be folded into S56."),
+]
 PICKS=[1,2,3,11,20,22,24,27,28,33,37,38,42,45,48,49,51,53,54,57,62,66,67,68,71,75,76,77,79,80,82,88,89,90,92,93,94,99,100]
 BACK=[n for n in W if n not in PICKS]
 PLUM=RGBColor(0x6B,0x2D,0x5C)
@@ -209,7 +314,7 @@ def table(nums):
     for row in t.rows:
         for c,w in zip(row.cells,[Cm(1.1),Cm(3.8),Cm(3.6),Cm(9.0)]): c.width=w
 h=d.add_heading('She Lived — Story List',0); h.runs[0].font.color.rgb=PLUM
-d.add_paragraph('Numbers stay fixed, so you can ask for any woman by number. Legends and debated stories are marked in the angle.')
+d.add_paragraph('Five lists: 1 chosen women, 2 backlog women, 3 cultures, eras and dynasties (women), 4 real stories about everyone, 5 landmarks, forgotten people and strange events. Numbers stay fixed, so you can ask for anything by number. Legends and debated stories are marked in the angle.')
 x=d.add_heading(f'List 1: Chosen ({len(PICKS)} women)',1); x.runs[0].font.color.rgb=PLUM
 table(PICKS)
 d.add_page_break()
@@ -225,4 +330,17 @@ for n,topic,react,hook in CULT:
     row=t.add_row().cells; row[0].text=n; row[1].text=''; rr=row[1].paragraphs[0].add_run(topic); rr.bold=True; row[2].text=react; row[3].text=hook
 for row in t.rows:
     for c,w in zip(row.cells,[Cm(1.2),Cm(4.6),Cm(2.0),Cm(9.7)]): c.width=w
-d.save('/home/user/Dee-Gal/she-lived/She_Lived_Women_List.docx'); print(len(PICKS),len(BACK),len(CULT))
+def gen(title,note,rows,heads,widths):
+    d.add_page_break()
+    x=d.add_heading(title,1); x.runs[0].font.color.rgb=PLUM
+    if note: d.add_paragraph(note)
+    t=d.add_table(rows=1,cols=4); t.style='Table Grid'; t.alignment=WD_TABLE_ALIGNMENT.CENTER
+    for c,h in zip(t.rows[0].cells,heads):
+        c.text=''; r=c.paragraphs[0].add_run(h); r.bold=True; r.font.color.rgb=RGBColor(255,255,255); shade(c,'6B2D5C')
+    for a,b,cc,dd in rows:
+        row=t.add_row().cells; row[0].text=a; row[1].text=''; rr=row[1].paragraphs[0].add_run(b); rr.bold=True; row[2].text=cc; row[3].text=dd
+    for row in t.rows:
+        for c,w in zip(row.cells,widths): c.width=w
+gen(f'List 4: Real stories about everyone ({len(S)} stories)','Men, women and children from every era. All real and well documented. Type: Wow, Found by accident, Oh no, What the.',S,["#","Story","Type","Hook"],[Cm(1.2),Cm(4.6),Cm(2.4),Cm(9.3)])
+gen(f'List 5: Landmarks, forgotten people and strange events ({len(L)} stories)','Less-covered stories: architecture and landmarks, forgotten people, and strange places and happenings.',L,["#","Story","Category","Hook"],[Cm(1.2),Cm(4.6),Cm(3.0),Cm(8.7)])
+d.save('/home/user/Dee-Gal/she-lived/She_Lived_Women_List.docx'); print(len(PICKS),len(BACK),len(CULT),len(S),len(L))
